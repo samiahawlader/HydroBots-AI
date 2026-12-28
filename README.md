@@ -11,13 +11,13 @@ The AI model, controller simulations and software deployment preparation have be
 | Bottle detection | YOLO11n, 960-pixel selected v4 model |
 | Published inland-water test set | 85.11% mAP50, 40.64% mAP50–95 |
 | NCNN deployment export | 84.90% mAP50, 40.90% mAP50–95 |
-| FloW video replay | Detector and target-tracking pipeline evaluated on recorded footage; expanded evaluation in progress |
+| FloW video replay | 70/70 recordings, 7,704 frames; confirmed targets in 55 videos at 960 pixels |
 | Controller simulation | 26/26 checks passed |
 | Closed-loop simulation | 9/9 scenarios passed; 7 simulated collections and 2 controlled fault stops |
 | Pi–ESP32 software protocol | 21/21 checks passed in MangoLab and locally |
 | ESP32-S3 bench firmware | Successfully compiled for generic ESP32S3 Dev Module, no hardware flashing yet |
 
-Video replay metrics describe qualitative tracking continuity because FloW video recordings lack labelled bottle identities. The 85.11% mAP50 is measured detection average precision on the published inland-water image test set. Autonomous collection and regional field performance require physical validation.
+All 70 FloW recordings were decoded completely. The selected 960-pixel policy confirmed a target in 55 videos and 1,240 frames. An experimental 1280-pixel fallback confirmed targets in 61 videos and 1,652 frames, with almost identical labelled detection accuracy on 703 validation images. The 960-pixel policy remains the deployment default. Video replay metrics describe predicted tracking continuity because the recordings lack labelled bottle identities. The 85.11% mAP50 is measured detection average precision on the published inland-water image test set. Autonomous collection and regional field performance require physical validation.
 
 ## Repository map
 
@@ -35,6 +35,7 @@ Video replay metrics describe qualitative tracking continuity because FloW video
 | `training/` | Colab notebooks and MangoLab training/evaluation sources |
 | `data/` | Dataset provenance, annotation template and backup integrity records |
 | `results/` | Recorded metrics, per-frame replay results, simulations and CPU measurements |
+| `training/mango_flow70_runner.py` | Full-frame replay and adaptive-resolution policy benchmark |
 | `docs/` | Deployment report, physical validation protocol and recovery instructions |
 
 ## 1. Quick software test on any computer
@@ -106,7 +107,7 @@ Live hardware deployment requires an implementation of the physical motor and se
 
 ### Video replay and tracking evaluation
 
-The batch replay utility processes FloW recordings one video at a time and writes resumable tracking results. Unlabelled videos support qualitative testing; quantitative tracking evaluation requires independently annotated bottle identities and positions.
+The batch replay utility processes FloW recordings one video at a time and writes resumable tracking results. See [the full-video validation report](docs/FloW_Validation_Report.md) and [the recorded measurements](results/flow70/aggregate.json). Unlabelled videos support qualitative testing; quantitative tracking evaluation requires independently annotated bottle identities and positions.
 
 ```bash
 python hydrobots_flow_zip_replay.py --archives /path/to/flow_videos.zip --output runs/flow_inventory --list-only
@@ -143,3 +144,4 @@ See [training restoration instructions](docs/Training_and_Backup_Restore.md) and
 - [Ultralytics Raspberry Pi deployment guide](https://docs.ultralytics.com/guides/raspberry-pi)
 
 Review dataset source permissions and applicable software and model licenses before external distribution or publication.
+

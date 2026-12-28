@@ -1,0 +1,26 @@
+{
+  "video": "Sequence_139.avi",
+  "frames": 100,
+  "expected_frames": 100,
+  "fps": 20.0,
+  "fallback_inference_frames": 84,
+  "elapsed_seconds": 2.491,
+  "baseline": {
+    "detection_frames": 38,
+    "observed_target_frames": 15,
+    "confirmed_target_frames": 0,
+    "longest_observed_run": 4,
+    "unique_track_ids": 4,
+    "motion_commands": 0
+  },
+  "fallback": {
+    "detection_frames": 51,
+    "observed_target_frames": 36,
+    "confirmed_target_frames": 10,
+    "longest_observed_run": 17,
+    "unique_track_ids": 4,
+    "motion_commands": 0
+  },
+  "source_crc32": "3d37e308",
+  "source_bytes": 38049364
+}

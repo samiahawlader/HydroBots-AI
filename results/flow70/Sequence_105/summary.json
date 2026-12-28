@@ -1,0 +1,26 @@
+{
+  "video": "Sequence_105.avi",
+  "frames": 99,
+  "expected_frames": 99,
+  "fps": 20.0,
+  "fallback_inference_frames": 82,
+  "elapsed_seconds": 2.469,
+  "baseline": {
+    "detection_frames": 47,
+    "observed_target_frames": 18,
+    "confirmed_target_frames": 0,
+    "longest_observed_run": 4,
+    "unique_track_ids": 3,
+    "motion_commands": 0
+  },
+  "fallback": {
+    "detection_frames": 75,
+    "observed_target_frames": 52,
+    "confirmed_target_frames": 13,
+    "longest_observed_run": 11,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "source_crc32": "612c4a61",
+  "source_bytes": 38059628
+}
