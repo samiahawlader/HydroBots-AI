@@ -1,0 +1,17 @@
+[
+  {
+    "video": "Sequence_102.avi",
+    "frames": 48,
+    "frames_with_prediction": 1
+  },
+  {
+    "video": "Sequence_24.avi",
+    "frames": 37,
+    "frames_with_prediction": 2
+  },
+  {
+    "video": "Sequence_85.avi",
+    "frames": 129,
+    "frames_with_prediction": 52
+  }
+]

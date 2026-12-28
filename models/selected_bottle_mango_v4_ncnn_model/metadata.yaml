@@ -1,0 +1,20 @@
+description: Ultralytics YOLO11n model trained on /home/aigpu/mangolab-data/users/cmwnk6rjy0023fz7pz5d15ggx/projects/df742727-59c2-4e02-8296-61b553ae1f4b/HydroBots/dataset/bottle_v4/mixed.yaml
+author: Ultralytics
+date: "2026-12-28T01:05:19.199700+00:00"
+version: "8.4.255"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 960
+- 960
+names:
+  0: bottle
+args:
+  quantize: null
+  embed: null
+channels: 3
+end2end: false

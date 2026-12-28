@@ -1,0 +1,94 @@
+{
+  "source": "https://github.com/wangruichen01/FloatingWaste-I",
+  "revision": "5a9b169edbed5a176363772847fe82346e9fb174",
+  "citation": "Li et al., J. Mar. Sci. Eng. 2023, 11, 2234. doi:10.3390/jmse11122234",
+  "class_counts": {
+    "bottle": 3213,
+    "carton": 1302,
+    "plastic": 603,
+    "paper": 518
+  },
+  "splits": {
+    "test": 131,
+    "val": 265,
+    "train": 1225
+  },
+  "bottle_counts": {
+    "test": 278,
+    "val": 537,
+    "train": 2371
+  },
+  "replay": 500,
+  "missing_annotations": [],
+  "duplicate_pairs": [
+    [
+      "Image/106.jpg",
+      "dataset_test/images/105.jpg"
+    ],
+    [
+      "Image/803.jpg",
+      "dataset_test/images/804.jpg"
+    ],
+    [
+      "Image/809.jpg",
+      "dataset_test/images/810.jpg"
+    ],
+    [
+      "Image/1364.jpg",
+      "dataset_test/images/1352.jpg"
+    ],
+    [
+      "Image/1481.jpg",
+      "dataset_test/images/1479.jpg"
+    ],
+    [
+      "Image/328.jpg",
+      "dataset_test/images/329.jpg"
+    ],
+    [
+      "Image/484.jpg",
+      "dataset_test/images/483.jpg"
+    ],
+    [
+      "Image/495.jpg",
+      "dataset_test/images/497.jpg"
+    ],
+    [
+      "Image/496.jpg",
+      "dataset_test/images/497.jpg"
+    ],
+    [
+      "Image/499.jpg",
+      "dataset_test/images/497.jpg"
+    ],
+    [
+      "Image/542.jpg",
+      "dataset_test/images/543.jpg"
+    ],
+    [
+      "Image/600.jpg",
+      "dataset_test/images/601.jpg"
+    ],
+    [
+      "Image/654.jpg",
+      "dataset_test/images/543.jpg"
+    ],
+    [
+      "Image/655.jpg",
+      "dataset_test/images/543.jpg"
+    ],
+    [
+      "Image/656.jpg",
+      "dataset_test/images/543.jpg"
+    ],
+    [
+      "Image/686.jpg",
+      "Image/691.jpg"
+    ],
+    [
+      "Image/689.jpg",
+      "Image/690.jpg"
+    ]
+  ],
+  "grouping": "30 consecutive numeric image IDs; recording-session metadata unavailable"
+}

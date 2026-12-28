@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runs/
+*.cache
+*.log
+.env
+*.zip.part
+data/raw_videos/
+HydroBots/dataset/
+firmware/build/

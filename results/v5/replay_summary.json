@@ -1,0 +1,32 @@
+[
+  {
+    "video": "Sequence_102.avi",
+    "frames": 48,
+    "detection_frames": 11,
+    "observed_target_frames": 9,
+    "confirmed_target_frames": 0,
+    "longest_observed_run": 3,
+    "unique_target_ids": 3,
+    "motion_commands": 0
+  },
+  {
+    "video": "Sequence_24.avi",
+    "frames": 37,
+    "detection_frames": 36,
+    "observed_target_frames": 21,
+    "confirmed_target_frames": 1,
+    "longest_observed_run": 6,
+    "unique_target_ids": 1,
+    "motion_commands": 0
+  },
+  {
+    "video": "Sequence_85.avi",
+    "frames": 129,
+    "detection_frames": 62,
+    "observed_target_frames": 42,
+    "confirmed_target_frames": 15,
+    "longest_observed_run": 18,
+    "unique_target_ids": 3,
+    "motion_commands": 0
+  }
+]

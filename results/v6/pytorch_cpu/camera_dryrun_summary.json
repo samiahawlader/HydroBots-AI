@@ -1,0 +1,12 @@
+{
+  "model": "HydroBots/models/detection/selected_bottle_mango_v4.pt",
+  "source": "HydroBots/videos/original/Sequence_85.avi",
+  "device": "cpu",
+  "imgsz": 960,
+  "frames": 129,
+  "observed_frames": 42,
+  "confirmed_frames": 15,
+  "median_processing_ms": 189.463,
+  "approximate_fps": 6.124310488762081,
+  "motion_frames": 0
+}

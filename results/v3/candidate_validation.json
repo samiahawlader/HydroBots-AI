@@ -1,0 +1,74 @@
+{
+  "full_768_640": {
+    "weights": "HydroBots/experiments/mango_bottle_v3/runs/full_768/weights/best.pt",
+    "imgsz": 640,
+    "natural_val": {
+      "precision": 0.8166606208594095,
+      "recall": 0.6571428571428571,
+      "map50": 0.7351503122743346,
+      "map50_95": 0.36893871494707453,
+      "inference_ms_gpu": 1.5447862493086897
+    },
+    "all_val": {
+      "precision": 0.8412634227101392,
+      "recall": 0.695906432748538,
+      "map50": 0.769176650936893,
+      "map50_95": 0.4279437797177009,
+      "inference_ms_gpu": 1.2144786795486193
+    }
+  },
+  "full_768_768": {
+    "weights": "HydroBots/experiments/mango_bottle_v3/runs/full_768/weights/best.pt",
+    "imgsz": 768,
+    "natural_val": {
+      "precision": 0.8185543433681789,
+      "recall": 0.7257142857142858,
+      "map50": 0.7991528147523012,
+      "map50_95": 0.3992930644681926,
+      "inference_ms_gpu": 1.6099828397472427
+    },
+    "all_val": {
+      "precision": 0.8429912567764652,
+      "recall": 0.752046783625731,
+      "map50": 0.8273018184096426,
+      "map50_95": 0.4597107517614192,
+      "inference_ms_gpu": 1.4808674308724814
+    }
+  },
+  "natural_768_low_lr_640": {
+    "weights": "HydroBots/experiments/mango_bottle_v3/runs/natural_768_low_lr/weights/best.pt",
+    "imgsz": 640,
+    "natural_val": {
+      "precision": 0.8049627911633797,
+      "recall": 0.7057142857142857,
+      "map50": 0.7541533493584435,
+      "map50_95": 0.37267335982191424,
+      "inference_ms_gpu": 1.0223225679792904
+    },
+    "all_val": {
+      "precision": 0.8266295748983394,
+      "recall": 0.7228070175438597,
+      "map50": 0.7813463068840878,
+      "map50_95": 0.42640347697472886,
+      "inference_ms_gpu": 1.0246962786205922
+    }
+  },
+  "natural_768_low_lr_768": {
+    "weights": "HydroBots/experiments/mango_bottle_v3/runs/natural_768_low_lr/weights/best.pt",
+    "imgsz": 768,
+    "natural_val": {
+      "precision": 0.829061591626601,
+      "recall": 0.7571428571428571,
+      "map50": 0.8065616510177306,
+      "map50_95": 0.4052630430364178,
+      "inference_ms_gpu": 1.7995457537046988
+    },
+    "all_val": {
+      "precision": 0.8418212327463913,
+      "recall": 0.7742690058479532,
+      "map50": 0.8251156728893977,
+      "map50_95": 0.4569682620505529,
+      "inference_ms_gpu": 1.632075467596269
+    }
+  }
+}
