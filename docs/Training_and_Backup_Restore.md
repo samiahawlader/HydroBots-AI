@@ -1,6 +1,6 @@
 # Restore and reproduce the training experiments
 
-The full datasets and recovery archives are stored in the team's private [Google Drive backup folder](https://drive.google.com/drive/folders/1iS1OhZIrEO4PGE44vno1m-4ucN7LIYwu). Raw FloW original ZIPs are separately available [here](https://drive.google.com/drive/folders/1nOsSimgL7cOAQG3Jh_3BYqbN8eXlhiMD). Ask the project owner to grant your account access. Verify downloads against `data/HydroBots_Final_Backup_Manifest.csv` and `data/HydroBots_FloW_Raw_Video_Manifest.csv`.
+The full datasets and recovery archives are stored in the private [Google Drive backup folder](https://drive.google.com/drive/folders/1iS1OhZIrEO4PGE44vno1m-4ucN7LIYwu). Raw FloW original ZIPs are separately available [here](https://drive.google.com/drive/folders/1nOsSimgL7cOAQG3Jh_3BYqbN8eXlhiMD). Access to the private backup folder is required. Verify downloads against `data/HydroBots_Final_Backup_Manifest.csv` and `data/HydroBots_FloW_Raw_Video_Manifest.csv`.
 
 ## Prepared data and weights
 
@@ -34,3 +34,4 @@ python mango_resolution_audit.py
 MangoLab originally trained v3 in two stages (60 full-data epochs and 15 natural-water epochs) followed by 25 v4 transfer epochs. V4 was selected using validation data; final reported held-out results are preserved under `results/`. The v4 dataset preparation script expects the pinned FloatingWaste-I repository archive extracted to `~/hydrobots_v4_source/FloatingWaste-I-5a9b169edbed5a176363772847fe82346e9fb174` if the prepared metadata is absent. The exact publisher repository and revision are recorded in `data/v4/prepared.json`.
 
 The university GPU workspace quota is shared across projects; avoid storing repeated transfer archives alongside their extracted datasets. Keep Drive copies, checksums, and model artifacts before cleaning staging files. The existing MangoLab project already contains the prepared data, trained models, and v5/v6 software results. Hardware integration and research field testing are the next independent milestones.
+
