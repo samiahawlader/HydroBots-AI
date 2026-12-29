@@ -7,3 +7,10 @@ Source: [PoTATO](https://github.com/luisfelipewb/PoTATO), [Zenodo record 1711721
 The publisher reports 4,600 frames and 12,380 annotated bottles. The original archive is 16,084,835,869 bytes with MD5 `0d02d1695160025bc39caa088acd728a`. Acquire the archive in MangoLab scratch storage; verify the publisher checksum before conversion. Extract the RGB channel from the raw polarimetric mosaic using the authors' described demosaicing and averaging. Keep normalized bottle annotations only, validate label coordinates and record the source image identifier. Reserve full recording days for validation and test, then use the existing inland-water training set for replay to avoid regression. Save the compact RGB dataset, split manifest, candidate weights and evaluation results. Original archive can be re-acquired from its published DOI and checksum.
 
 The download has been started. The data are not yet incorporated into a trained model.
+
+## Concurrent visibility experiment
+
+A mild adaptive luminance contrast policy was tested on all 703 labelled validation images under five conditions using the existing YOLO11n v4 detector. Mean difficult-condition mAP50–95 changed by -0.30 percentage points, so the original image-processing policy remains selected. Detailed measurements are in `results/visibility_v8/comparison.json`.
+
+The long-running PoTATO task uses `training/download_potato.py` to acquire and verify the publisher archive and `training/mango_potato_v8.py` for RGB conversion, recording-day partitioning and candidate training. The prepared dataset and metrics are saved separately after successful completion.
+
