@@ -71,6 +71,9 @@ def prepare(scratch):
     rows=[]
     used=set()
     for official,document in annotation.items():
+        image_ids={record['id'] for record in document['images']}
+        if len(image_ids)!=len(document['images']):raise RuntimeError('Duplicate image IDs in source annotations')
+        if any(item['image_id'] not in image_ids for item in document['annotations']):raise RuntimeError('Orphan source annotation')
         categories={c['id']:c['name'].lower() for c in document['categories']}
         if set(categories.values())!={'bottle'}:raise RuntimeError('Unexpected categories')
         labels=defaultdict(list)
@@ -98,12 +101,17 @@ def prepare(scratch):
             label.write_text('\n'.join(boxes)+'\n')
             files[split].append(str(image))
             rows.append({'image':str(image.relative_to(data)),'source':record['file_name'],'day':day,'split':split,'published_split':official,'bottles':len(boxes),'sha256':hashlib.sha256(image.read_bytes()).hexdigest()})
-    if len(used)!=4600 or sum(r['bottles'] for r in rows)!=12380:raise RuntimeError('Unexpected publisher annotation totals')
+    source_images=sum(len(doc['images']) for doc in annotation.values())
+    source_bottles=sum(len(doc['annotations']) for doc in annotation.values())
+    if len(used)!=source_images or sum(r['bottles'] for r in rows)!=source_bottles:
+        raise RuntimeError('Prepared labels differ from the checksum-verified source')
+    if set(files)!={'train','val','test'} or any(not rows for rows in files.values()):raise RuntimeError('Missing recording-day partition')
+    print('SOURCE_TOTALS',source_images,source_bottles,'paper totals',4600,12380,flush=True)
     if used!=seen:print('Unannotated raw images excluded from explicit split lists:',len(seen-used),flush=True)
     for split,items in files.items():(data/f'{split}.txt').write_text('\n'.join(sorted(items))+'\n')
     with (data/'manifest.csv').open('w',newline='') as stream:
         writer=csv.DictWriter(stream,fieldnames=rows[0].keys());writer.writeheader();writer.writerows(rows)
-    metadata={'images':len(rows),'bottles':sum(r['bottles'] for r in rows),'splits':{k:len(v) for k,v in files.items()},'days':dict(Counter(r['day'] for r in rows)),'source_md5':SOURCE_MD5}
+    metadata={'images':len(rows),'bottles':sum(r['bottles'] for r in rows),'splits':{k:len(v) for k,v in files.items()},'days':dict(Counter(r['day'] for r in rows)),'source_md5':SOURCE_MD5,'published_paper_images':4600,'published_paper_bottles':12380,'archive_partition_counts':{k:{'images':len(v['images']),'bottles':len(v['annotations'])} for k,v in annotation.items()},'raw_images':len(seen)}
     marker.write_text(json.dumps(metadata,indent=2));print('PREPARED_POTATO',json.dumps(metadata),flush=True)
     return data
 
@@ -148,20 +156,36 @@ def main():
     run=args.scratch/'runs/potato_transfer'
     candidate=run/'weights/best.pt'
     marker=args.output/'training_complete.json'
+    def persist_checkpoint(trainer):
+        for source,destination in [(trainer.last,args.output/'last_checkpoint.pt'),(trainer.best,args.output/'best_checkpoint.pt')]:
+            if Path(source).is_file():
+                temporary=destination.with_suffix('.tmp')
+                shutil.copy2(source,temporary)
+                temporary.replace(destination)
+        if Path(trainer.csv).is_file():shutil.copy2(trainer.csv,args.output/'training_results.csv')
     if not marker.exists():
         last=run/'weights/last.pt'
+        if not last.exists() and (args.output/'last_checkpoint.pt').exists():
+            last=args.output/'last_checkpoint.pt'
         if last.exists():
             import torch
             state=torch.load(last,map_location='cpu',weights_only=False)
             resumable=state.get('optimizer') is not None and state.get('epoch',-1)>=0
             del state
-            if resumable:YOLO(str(last)).train(resume=True,device=args.device,workers=1)
-            elif not candidate.exists():raise RuntimeError('Missing best checkpoint')
+            if resumable:
+                model=YOLO(str(last))
+                model.add_callback('on_model_save',persist_checkpoint)
+                model.train(resume=True,data=str(config),device=args.device,workers=1)
+            elif not candidate.exists() and not (args.output/'best_checkpoint.pt').exists():raise RuntimeError('Missing best checkpoint')
         else:
-            YOLO(str(baseline)).train(data=str(config),epochs=args.epochs,imgsz=768,batch=8,workers=1,device=args.device,
+            model=YOLO(str(baseline))
+            model.add_callback('on_model_save',persist_checkpoint)
+            model.train(data=str(config),epochs=args.epochs,imgsz=768,batch=8,workers=1,device=args.device,
                 optimizer='AdamW',lr0=.00025,lrf=.1,warmup_epochs=1,seed=84,mosaic=.2,close_mosaic=3,
                 degrees=3,hsv_h=.015,hsv_s=.25,hsv_v=.3,fliplr=.5,flipud=0,cache=False,project=str(run.parent),name=run.name,exist_ok=True,save=True,plots=False)
+        if not candidate.exists() and (args.output/'best_checkpoint.pt').exists():candidate=args.output/'best_checkpoint.pt'
         marker.write_text(json.dumps({'candidate_sha256':hashlib.sha256(candidate.read_bytes()).hexdigest()}))
+    if not candidate.exists() and (args.output/'best_checkpoint.pt').exists():candidate=args.output/'best_checkpoint.pt'
     shutil.copy2(candidate,args.output/'potato_candidate.pt')
     if (run/'results.csv').exists():shutil.copy2(run/'results.csv',args.output/'training_results.csv')
     original=json.loads(baseline_json.read_text())
@@ -177,3 +201,5 @@ def main():
 
 
 if __name__=='__main__':main()
+
+

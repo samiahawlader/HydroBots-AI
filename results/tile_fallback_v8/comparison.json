@@ -1,0 +1,31 @@
+{
+  "domains": {
+    "natural": {
+      "images": 438,
+      "fallback_images": 86,
+      "baseline": {
+        "map50": 0.8474730013088102,
+        "map50_95": 0.4371021795611643
+      },
+      "tile_fallback": {
+        "map50": 0.8443995018016218,
+        "map50_95": 0.43615247600759643
+      }
+    },
+    "external": {
+      "images": 265,
+      "fallback_images": 45,
+      "baseline": {
+        "map50": 0.8862235215875536,
+        "map50_95": 0.46845438780501525
+      },
+      "tile_fallback": {
+        "map50": 0.8851195962867333,
+        "map50_95": 0.4681365939976205
+      }
+    }
+  },
+  "mean_gain": -0.0006337486804813275,
+  "selected": "baseline",
+  "deployment": "additional compute requires hardware latency measurement"
+}

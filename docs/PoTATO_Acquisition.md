@@ -19,3 +19,10 @@ The long-running PoTATO task uses `training/download_potato.py` to acquire and v
 
 An exploratory audit evaluated 38 fully received RGB validation images with 102 labelled bottles from the contiguous archive prefix. V4 achieved 38.08% mAP50 and 18.23% mAP50–95. V7 achieved 33.18% mAP50 and 15.23% mAP50–95. These results describe only the preliminary subset because the source archive download and overall checksum validation are still in progress. They motivate real-data transfer learning and do not enter model selection. Reproducible metrics are in `results/potato_v8/preliminary.json`.
 
+
+## Small-target inference and recovery
+
+The overlapping-crop fallback was evaluated on 703 labelled images. Its mean mAP50–95 change was -0.06 percentage points, so the full-frame baseline remains selected. See `results/tile_fallback_v8/comparison.json`.
+
+The first full PoTATO acquisition verified the publisher MD5 and converted over 4,500 RGB frames, but a paper-total assumption prevented the prepared manifest from being saved. The runtime was recycled. The recovery pipeline validates every labelled frame and annotation against the downloaded annotation JSONs, records release totals alongside reported paper totals, and copies model checkpoints to persistent project storage after each epoch.
+
