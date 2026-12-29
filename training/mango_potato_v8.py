@@ -144,8 +144,13 @@ def main():
     data=prepare(args.scratch.resolve())
     prior=(args.root/'dataset').resolve()
     baseline=(args.root/'models/detection/selected_bottle_mango_v4.pt').resolve()
-    mixed=(data/'train.txt').read_text()+(prior/'bottle_v4/mixed_train.txt').read_text()
-    (data/'mixed.txt').write_text(mixed)
+    new_images=(data/'train.txt').read_text().splitlines()
+    replay=(prior/'bottle_v4/mixed_train.txt').read_text().splitlines()
+    if not new_images or not replay:raise RuntimeError('Empty training domain')
+    ratio=(len(new_images)+len(replay)-1)//len(replay)
+    mixed=new_images+replay*max(1,ratio)
+    (data/'mixed.txt').write_text('\n'.join(mixed)+'\n')
+    print('BALANCED_TRAINING',len(new_images),len(replay),ratio,len(mixed),flush=True)
     config=data/'mixed.yaml'
     config.write_text(yaml.safe_dump({'path':str(data),'train':str(data/'mixed.txt'),'val':str(data/'val.txt'),'test':str(data/'test.txt'),'names':{0:'bottle'}}))
     shutil.copy2(data/'prepared.json',args.output/'prepared.json')
@@ -181,7 +186,7 @@ def main():
             model=YOLO(str(baseline))
             model.add_callback('on_model_save',persist_checkpoint)
             model.train(data=str(config),epochs=args.epochs,imgsz=768,batch=8,workers=1,device=args.device,
-                optimizer='AdamW',lr0=.00025,lrf=.1,warmup_epochs=1,seed=84,mosaic=.2,close_mosaic=3,
+                optimizer='AdamW',lr0=.00015,lrf=.1,warmup_epochs=1,seed=84,mosaic=.2,close_mosaic=3,
                 degrees=3,hsv_h=.015,hsv_s=.25,hsv_v=.3,fliplr=.5,flipud=0,cache=False,project=str(run.parent),name=run.name,exist_ok=True,save=True,plots=False)
         if not candidate.exists() and (args.output/'best_checkpoint.pt').exists():candidate=args.output/'best_checkpoint.pt'
         marker.write_text(json.dumps({'candidate_sha256':hashlib.sha256(candidate.read_bytes()).hexdigest()}))
@@ -201,5 +206,6 @@ def main():
 
 
 if __name__=='__main__':main()
+
 
 
