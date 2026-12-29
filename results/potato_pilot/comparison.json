@@ -1,0 +1,38 @@
+{
+  "preliminary": true,
+  "baseline": {
+    "potato_pilot": {
+      "images": 19,
+      "map50": 0.8294565577765226,
+      "map50_95": 0.40305132354443335
+    },
+    "natural": {
+      "images": 438,
+      "map50": 0.8474730013088102,
+      "map50_95": 0.4371021795611643
+    },
+    "external": {
+      "images": 265,
+      "map50": 0.8862235215875536,
+      "map50_95": 0.46845438780501525
+    }
+  },
+  "candidate": {
+    "potato_pilot": {
+      "images": 19,
+      "map50": 0.9296288698944186,
+      "map50_95": 0.5964171776172777
+    },
+    "natural": {
+      "images": 438,
+      "map50": 0.8208295184885309,
+      "map50_95": 0.40282267521710075
+    },
+    "external": {
+      "images": 265,
+      "map50": 0.8728324545375448,
+      "map50_95": 0.4579313394459388
+    }
+  },
+  "deployment": "existing model remains selected pending full source validation"
+}

@@ -40,3 +40,8 @@ python training/mango_potato_v8.py --scratch "$HOME/hydrobots_potato_v8" \
 ```
 
 The raw publisher archive is approximately 16 GB. The downloader resumes downloaded ranges and verifies the original archive MD5. During preparation, the RGB image is reconstructed from each raw mosaic, and the original bounding boxes are normalized using the released annotation dimensions. The original source metadata and actual release counts are preserved in the generated manifest. Run the experiment in a runtime with sufficient temporary storage, and preserve the prepared data or source URL for later reconstruction. Persistent model checkpoints are written to the experiment output after each epoch.
+
+## Rapid provisional transfer result
+
+A four-epoch pilot trained on 59 PoTATO RGB frames containing 160 bottles and an 800-image replay subset. Nineteen frames from different recording days containing 60 bottles served as provisional validation. V4 mAP50 improved from 82.95% to 92.96% on that subset, and mAP50–95 from 40.31% to 59.64%. The natural-water mAP50–95 declined from 43.71% to 40.28%, and the FloatingWaste-I validation mAP50–95 declined from 46.85% to 45.79%. The pilot therefore remains a research candidate until full-source validation. Candidate SHA256: 9533b211effc82f454cb26136fc1e92aabc8d38b979fc27645d78b8191f57fda. The detailed metrics and frame identifiers are under `results/potato_pilot/`.
+
