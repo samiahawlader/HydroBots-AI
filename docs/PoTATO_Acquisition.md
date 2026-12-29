@@ -26,3 +26,17 @@ The overlapping-crop fallback was evaluated on 703 labelled images. Its mean mAP
 
 The first full PoTATO acquisition verified the publisher MD5 and converted over 4,500 RGB frames, but a paper-total assumption prevented the prepared manifest from being saved. The runtime was recycled. The recovery pipeline validates every labelled frame and annotation against the downloaded annotation JSONs, records release totals alongside reported paper totals, and copies model checkpoints to persistent project storage after each epoch.
 
+
+## Reproduce in a Linux GPU workspace
+
+Restore the selected v4 model and the existing labelled dataset partitions described in [Training and Backup Restore](Training_and_Backup_Restore.md). Paths below assume the established MangoLab project layout. The PoTATO release is CC BY 4.0; cite Batista et al. (ECCV 2024 Workshops, 2025, DOI 10.1007/978-3-031-91569-7_13).
+
+```bash
+# Run from the project root with the MangoLab training scripts on PYTHONPATH.
+export PYTHONPATH="$PWD:$PWD/training"
+python training/download_potato.py --directory "$HOME/hydrobots_potato_v8" --workers 6
+python training/mango_potato_v8.py --scratch "$HOME/hydrobots_potato_v8" \
+  --output HydroBots/experiments/potato_v8 --device 0 --epochs 10
+```
+
+The raw publisher archive is approximately 16 GB. The downloader resumes downloaded ranges and verifies the original archive MD5. During preparation, the RGB image is reconstructed from each raw mosaic, and the original bounding boxes are normalized using the released annotation dimensions. The original source metadata and actual release counts are preserved in the generated manifest. Run the experiment in a runtime with sufficient temporary storage, and preserve the prepared data or source URL for later reconstruction. Persistent model checkpoints are written to the experiment output after each epoch.
