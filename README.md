@@ -12,6 +12,7 @@ The AI model, controller simulations and software deployment preparation have be
 | Published inland-water test set | 85.11% mAP50, 40.64% mAP50–95 |
 | NCNN deployment export | 84.90% mAP50, 40.90% mAP50–95 |
 | FloW video replay | 70/70 recordings, 7,704 frames; confirmed targets in 55 videos at 960 pixels |
+| Robustness validation | 703 labelled images, five conditions; v4 remains the selected model |
 | Controller simulation | 26/26 checks passed |
 | Closed-loop simulation | 9/9 scenarios passed; 7 simulated collections and 2 controlled fault stops |
 | Pi–ESP32 software protocol | 21/21 checks passed in MangoLab and locally |
@@ -99,6 +100,8 @@ The reference hardware architecture uses two reversible brushless thrusters driv
 
 Live hardware deployment requires an implementation of the physical motor and sensor interfaces, calibrated ESC and sensor settings, and independent stopping mechanisms. The provided bench software supports verification of the perception and communication layers before actuating thrusters.
 
+See [robustness validation](docs/Robustness_v7_Report.md) for the controlled stress tests and [additional dataset screening](docs/Additional_Inland_Water_Datasets.md) for future data selection.
+
 ## 4. Datasets
 
 - [RF100-VL Floating Waste](https://huggingface.co/datasets/gatilin/rf100-vl)
@@ -144,4 +147,5 @@ See [training restoration instructions](docs/Training_and_Backup_Restore.md) and
 - [Ultralytics Raspberry Pi deployment guide](https://docs.ultralytics.com/guides/raspberry-pi)
 
 Review dataset source permissions and applicable software and model licenses before external distribution or publication.
+
 
