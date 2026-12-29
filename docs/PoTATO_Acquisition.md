@@ -14,3 +14,8 @@ A mild adaptive luminance contrast policy was tested on all 703 labelled validat
 
 The long-running PoTATO task uses `training/download_potato.py` to acquire and verify the publisher archive and `training/mango_potato_v8.py` for RGB conversion, recording-day partitioning and candidate training. The prepared dataset and metrics are saved separately after successful completion.
 
+
+## Preliminary cross-camera evaluation
+
+An exploratory audit evaluated 38 fully received RGB validation images with 102 labelled bottles from the contiguous archive prefix. V4 achieved 38.08% mAP50 and 18.23% mAP50–95. V7 achieved 33.18% mAP50 and 15.23% mAP50–95. These results describe only the preliminary subset because the source archive download and overall checksum validation are still in progress. They motivate real-data transfer learning and do not enter model selection. Reproducible metrics are in `results/potato_v8/preliminary.json`.
+

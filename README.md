@@ -100,7 +100,7 @@ The reference hardware architecture uses two reversible brushless thrusters driv
 
 Live hardware deployment requires an implementation of the physical motor and sensor interfaces, calibrated ESC and sensor settings, and independent stopping mechanisms. The provided bench software supports verification of the perception and communication layers before actuating thrusters.
 
-See [robustness validation](docs/Robustness_v7_Report.md) for the controlled stress tests and [additional dataset screening](docs/Additional_Inland_Water_Datasets.md) for future data selection.
+See [PoTATO acquisition and preliminary evaluation](docs/PoTATO_Acquisition.md), [robustness validation](docs/Robustness_v7_Report.md) for the controlled stress tests and [additional dataset screening](docs/Additional_Inland_Water_Datasets.md) for future data selection.
 
 ## 4. Datasets
 
@@ -128,7 +128,7 @@ The template is intentionally unreviewed; scoring requires genuine ground-truth 
 
 ## 5. Backups, model files and reproduction
 
-The model files needed for inference are included in this repository. The larger prepared datasets, original recordings, training checkpoints, plots, prediction videos and complete experiment archives are stored separately. The dataset sources are listed above; the repository contains reproducibility metadata and model evaluation results.
+GitHub is the primary project source. The selected model files, inference and controller code, deployment artifacts, training scripts, and research results are included in this repository. Larger prepared datasets, original recordings and complete experiment archives are stored separately. Public dataset download sources, preparation scripts, and integrity checks enable reconstruction of the training data. The dataset sources are listed above; the repository contains reproducibility metadata and model evaluation results.
 
 - [Complete model, training and autonomy backups](https://drive.google.com/drive/folders/1iS1OhZIrEO4PGE44vno1m-4ucN7LIYwu)
 - [FloW video archive](https://drive.google.com/drive/folders/1nOsSimgL7cOAQG3Jh_3BYqbN8eXlhiMD)
@@ -147,5 +147,6 @@ See [training restoration instructions](docs/Training_and_Backup_Restore.md) and
 - [Ultralytics Raspberry Pi deployment guide](https://docs.ultralytics.com/guides/raspberry-pi)
 
 Review dataset source permissions and applicable software and model licenses before external distribution or publication.
+
 
 

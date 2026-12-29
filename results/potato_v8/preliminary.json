@@ -1,0 +1,57 @@
+{
+  "preliminary": true,
+  "full_archive_checksum_verified": false,
+  "prefix_bytes": 1006632960,
+  "images": 38,
+  "bottles": 102,
+  "frames": [
+    "exp05_frame017563",
+    "exp04_frame01023",
+    "exp04_frame00928",
+    "exp07_frame033283",
+    "exp03_frame00269",
+    "exp03_frame00227",
+    "exp06_frame017404",
+    "exp04_frame01077",
+    "exp04_frame00948",
+    "exp04_frame00989",
+    "exp04_frame01121",
+    "exp02_frame00596",
+    "exp07_frame035658",
+    "exp05_frame018748",
+    "exp07_frame034813",
+    "exp05_frame018763",
+    "exp05_frame017368",
+    "exp06_frame017439",
+    "exp04_frame00909",
+    "exp07_frame033243",
+    "exp06_frame018714",
+    "exp04_frame01153",
+    "exp05_frame016913",
+    "exp03_frame00231",
+    "exp05_frame016938",
+    "exp06_frame018774",
+    "exp07_frame033293",
+    "exp04_frame01052",
+    "exp05_frame017918",
+    "exp04_frame00890",
+    "exp05_frame016903",
+    "exp07_frame035293",
+    "exp04_frame00940",
+    "exp05_frame017923",
+    "exp04_frame00980",
+    "exp04_frame00915",
+    "exp04_frame01132",
+    "exp04_frame00998"
+  ],
+  "models": {
+    "v4": {
+      "map50": 0.38080310454617294,
+      "map50_95": 0.18225222455947512
+    },
+    "v7": {
+      "map50": 0.3318135908032286,
+      "map50_95": 0.15234936726178744
+    }
+  }
+}
