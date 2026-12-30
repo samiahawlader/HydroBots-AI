@@ -6,7 +6,7 @@ Source: [PoTATO](https://github.com/luisfelipewb/PoTATO), [Zenodo record 1711721
 
 The publisher reports 4,600 frames and 12,380 annotated bottles. The original archive is 16,084,835,869 bytes with MD5 `0d02d1695160025bc39caa088acd728a`. Acquire the archive in MangoLab scratch storage; verify the publisher checksum before conversion. Extract the RGB channel from the raw polarimetric mosaic using the authors' described demosaicing and averaging. Keep normalized bottle annotations only, validate label coordinates and record the source image identifier. Reserve full recording days for validation and test, then use the existing inland-water training set for replay to avoid regression. Save the compact RGB dataset, split manifest, candidate weights and evaluation results. Original archive can be re-acquired from its published DOI and checksum.
 
-The download has been started. The data are not yet incorporated into a trained model.
+The full source release has been acquired, verified, converted and trained. See the [complete V8 validation report](PoTATO_v8_Validation_Report.md).
 
 ## Concurrent visibility experiment
 
@@ -44,4 +44,10 @@ The raw publisher archive is approximately 16 GB. The downloader resumes downloa
 ## Rapid provisional transfer result
 
 A four-epoch pilot trained on 59 PoTATO RGB frames containing 160 bottles and an 800-image replay subset. Nineteen frames from different recording days containing 60 bottles served as provisional validation. V4 mAP50 improved from 82.95% to 92.96% on that subset, and mAP50–95 from 40.31% to 59.64%. The natural-water mAP50–95 declined from 43.71% to 40.28%, and the FloatingWaste-I validation mAP50–95 declined from 46.85% to 45.79%. The pilot therefore remains a research candidate until full-source validation. Candidate SHA256: 9533b211effc82f454cb26136fc1e92aabc8d38b979fc27645d78b8191f57fda. The detailed metrics and frame identifiers are under `results/potato_pilot/`.
+
+
+## Completed full experiment
+
+Source verification and ten-epoch balanced transfer training completed. The actual release contains 4,600 images and 12,378 annotations, and all recording-day split counts are recorded in the manifest. The archived V8 specialist achieved 90.36% mAP50 on the independent 978-image PoTATO holdout. The full selection, original-domain retention and test results are documented in [PoTATO V8 validation](PoTATO_v8_Validation_Report.md).
+
 

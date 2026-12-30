@@ -1,0 +1,36 @@
+{
+  "images": 4600,
+  "bottles": 12378,
+  "splits": {
+    "train": 3163,
+    "val": 459,
+    "test": 978
+  },
+  "days": {
+    "1": 27,
+    "2": 114,
+    "3": 462,
+    "4": 1658,
+    "5": 902,
+    "6": 459,
+    "7": 978
+  },
+  "source_md5": "0d02d1695160025bc39caa088acd728a",
+  "published_paper_images": 4600,
+  "published_paper_bottles": 12380,
+  "archive_partition_counts": {
+    "val_rgb.json": {
+      "images": 600,
+      "bottles": 1732
+    },
+    "train_rgb.json": {
+      "images": 2000,
+      "bottles": 5262
+    },
+    "test_rgb.json": {
+      "images": 2000,
+      "bottles": 5384
+    }
+  },
+  "raw_images": 4600
+}

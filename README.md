@@ -13,12 +13,13 @@ The AI model, controller simulations and software deployment preparation have be
 | NCNN deployment export | 84.90% mAP50, 40.90% mAP50–95 |
 | FloW video replay | 70/70 recordings, 7,704 frames; confirmed targets in 55 videos at 960 pixels |
 | Robustness validation | 703 labelled images, five conditions; v4 remains the selected model |
+| PoTATO low-angle freshwater benchmark | 90.36% mAP50 and 54.28% mAP50–95 on 978 held-out images with V8 specialist |
 | Controller simulation | 26/26 checks passed |
 | Closed-loop simulation | 9/9 scenarios passed; 7 simulated collections and 2 controlled fault stops |
 | Pi–ESP32 software protocol | 21/21 checks passed in MangoLab and locally |
 | ESP32-S3 bench firmware | Successfully compiled for generic ESP32S3 Dev Module, no hardware flashing yet |
 
-All 70 FloW recordings were decoded completely. The selected 960-pixel policy confirmed a target in 55 videos and 1,240 frames. An experimental 1280-pixel fallback confirmed targets in 61 videos and 1,652 frames, with almost identical labelled detection accuracy on 703 validation images. The 960-pixel policy remains the deployment default. Video replay metrics describe predicted tracking continuity because the recordings lack labelled bottle identities. The 85.11% mAP50 is measured detection average precision on the published inland-water image test set. Autonomous collection and regional field performance require physical validation.
+All 70 FloW recordings were decoded completely. The selected 960-pixel policy confirmed a target in 55 videos and 1,240 frames. An experimental 1280-pixel fallback confirmed targets in 61 videos and 1,652 frames, with almost identical labelled detection accuracy on 703 validation images. The 960-pixel policy remains the deployment default. Video replay metrics describe predicted tracking continuity because the recordings lack labelled bottle identities. The 85.11% mAP50 is measured detection average precision on the published inland-water image test set. The PoTATO specialist substantially improves the independent low-angle camera benchmark while falling slightly below the original-domain retention criterion. V4 remains the general deployment default; the V8 candidate and checkpoints are included for comparative testing. Autonomous collection and regional field performance require physical validation.
 
 ## Repository map
 
@@ -100,13 +101,14 @@ The reference hardware architecture uses two reversible brushless thrusters driv
 
 Live hardware deployment requires an implementation of the physical motor and sensor interfaces, calibrated ESC and sensor settings, and independent stopping mechanisms. The provided bench software supports verification of the perception and communication layers before actuating thrusters.
 
-See [PoTATO acquisition and preliminary evaluation](docs/PoTATO_Acquisition.md), [robustness validation](docs/Robustness_v7_Report.md) for the controlled stress tests and [additional dataset screening](docs/Additional_Inland_Water_Datasets.md) for future data selection.
+See [PoTATO full validation](docs/PoTATO_v8_Validation_Report.md), [acquisition and reproducibility](docs/PoTATO_Acquisition.md), [robustness validation](docs/Robustness_v7_Report.md) for the controlled stress tests and [additional dataset screening](docs/Additional_Inland_Water_Datasets.md) for future data selection.
 
 ## 4. Datasets
 
 - [RF100-VL Floating Waste](https://huggingface.co/datasets/gatilin/rf100-vl)
 - [FloatingWaste-I](https://github.com/wangruichen01/FloatingWaste-I)
 - [FloW: A Dataset and Benchmark for Floating Waste Detection in Inland Waters](https://github.com/ORCAUBOAT/FloW-Dataset)
+- [PoTATO](https://github.com/luisfelipewb/PoTATO)
 
 ### Video replay and tracking evaluation
 
@@ -147,6 +149,7 @@ See [training restoration instructions](docs/Training_and_Backup_Restore.md) and
 - [Ultralytics Raspberry Pi deployment guide](https://docs.ultralytics.com/guides/raspberry-pi)
 
 Review dataset source permissions and applicable software and model licenses before external distribution or publication.
+
 
 
 
