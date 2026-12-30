@@ -1,0 +1,129 @@
+nohup: ignoring input
+PROCESSING flow_v9_batch01.zip
+CLIP Sequence_54.avi 259 36 83
+CLIP Sequence_119.avi 52 11 11
+AGGREGATE {"completed_videos": 5, "frames": 439, "fallback_inference_frames": 325, "baseline": {"detection_frames": 223, "observed_target_frames": 150, "confirmed_target_frames": 60, "motion_commands": 0, "videos_with_confirmed_target": 4}, "fallback": {"detection_frames": 311, "observed_target_frames": 222, "confirmed_target_frames": 120, "motion_commands": 0, "videos_with_confirmed_target": 5}}
+FINISHED flow_v9_batch01.zip
+PROCESSING flow_v9_batch02.zip
+CLIP Sequence_140.avi 334 297 316
+CLIP Sequence_136.avi 58 23 23
+AGGREGATE {"completed_videos": 7, "frames": 831, "fallback_inference_frames": 339, "baseline": {"detection_frames": 613, "observed_target_frames": 523, "confirmed_target_frames": 380, "motion_commands": 0, "videos_with_confirmed_target": 6}, "fallback": {"detection_frames": 703, "observed_target_frames": 597, "confirmed_target_frames": 459, "motion_commands": 0, "videos_with_confirmed_target": 7}}
+FINISHED flow_v9_batch02.zip
+PROCESSING flow_v9_batch03.zip
+CLIP Sequence_82.avi 231 99 115
+CLIP Sequence_129.avi 103 95 95
+AGGREGATE {"completed_videos": 9, "frames": 1165, "fallback_inference_frames": 437, "baseline": {"detection_frames": 890, "observed_target_frames": 767, "confirmed_target_frames": 574, "motion_commands": 0, "videos_with_confirmed_target": 8}, "fallback": {"detection_frames": 1012, "observed_target_frames": 870, "confirmed_target_frames": 669, "motion_commands": 0, "videos_with_confirmed_target": 9}}
+FINISHED flow_v9_batch03.zip
+PROCESSING flow_v9_batch04.zip
+CLIP Sequence_30.avi 238 82 94
+CLIP Sequence_128.avi 151 117 117
+AGGREGATE {"completed_videos": 11, "frames": 1554, "fallback_inference_frames": 537, "baseline": {"detection_frames": 1218, "observed_target_frames": 1020, "confirmed_target_frames": 773, "motion_commands": 0, "videos_with_confirmed_target": 10}, "fallback": {"detection_frames": 1359, "observed_target_frames": 1131, "confirmed_target_frames": 880, "motion_commands": 0, "videos_with_confirmed_target": 11}}
+FINISHED flow_v9_batch04.zip
+PROCESSING flow_v9_batch05.zip
+CLIP Sequence_25.avi 193 141 141
+CLIP Sequence_123.avi 87 85 85
+AGGREGATE {"completed_videos": 13, "frames": 1834, "fallback_inference_frames": 538, "baseline": {"detection_frames": 1498, "observed_target_frames": 1273, "confirmed_target_frames": 999, "motion_commands": 0, "videos_with_confirmed_target": 12}, "fallback": {"detection_frames": 1639, "observed_target_frames": 1384, "confirmed_target_frames": 1106, "motion_commands": 0, "videos_with_confirmed_target": 13}}
+FINISHED flow_v9_batch05.zip
+PROCESSING flow_v9_batch06.zip
+CLIP Sequence_116.avi 179 174 174
+CLIP Sequence_9.avi 111 31 51
+AGGREGATE {"completed_videos": 15, "frames": 2124, "fallback_inference_frames": 605, "baseline": {"detection_frames": 1755, "observed_target_frames": 1497, "confirmed_target_frames": 1204, "motion_commands": 0, "videos_with_confirmed_target": 14}, "fallback": {"detection_frames": 1915, "observed_target_frames": 1627, "confirmed_target_frames": 1331, "motion_commands": 0, "videos_with_confirmed_target": 15}}
+FINISHED flow_v9_batch06.zip
+PROCESSING flow_v9_batch07.zip
+CLIP Sequence_111.avi 197 60 99
+CLIP Sequence_33.avi 171 81 97
+AGGREGATE {"completed_videos": 17, "frames": 2492, "fallback_inference_frames": 754, "baseline": {"detection_frames": 2038, "observed_target_frames": 1746, "confirmed_target_frames": 1345, "motion_commands": 0, "videos_with_confirmed_target": 16}, "fallback": {"detection_frames": 2244, "observed_target_frames": 1920, "confirmed_target_frames": 1527, "motion_commands": 0, "videos_with_confirmed_target": 17}}
+FINISHED flow_v9_batch07.zip
+PROCESSING flow_v9_batch08.zip
+CLIP Sequence_134.avi 153 8 35
+CLIP Sequence_114.avi 192 133 170
+AGGREGATE {"completed_videos": 19, "frames": 2837, "fallback_inference_frames": 891, "baseline": {"detection_frames": 2310, "observed_target_frames": 1965, "confirmed_target_frames": 1486, "motion_commands": 0, "videos_with_confirmed_target": 18}, "fallback": {"detection_frames": 2543, "observed_target_frames": 2179, "confirmed_target_frames": 1732, "motion_commands": 0, "videos_with_confirmed_target": 19}}
+FINISHED flow_v9_batch08.zip
+PROCESSING flow_v9_batch09.zip
+CLIP Sequence_19.avi 129 63 86
+CLIP Sequence_126.avi 120 118 118
+CLIP Sequence_133.avi 78 31 39
+AGGREGATE {"completed_videos": 22, "frames": 3164, "fallback_inference_frames": 960, "baseline": {"detection_frames": 2607, "observed_target_frames": 2253, "confirmed_target_frames": 1698, "motion_commands": 0, "videos_with_confirmed_target": 21}, "fallback": {"detection_frames": 2859, "observed_target_frames": 2481, "confirmed_target_frames": 1975, "motion_commands": 0, "videos_with_confirmed_target": 22}}
+FINISHED flow_v9_batch09.zip
+PROCESSING flow_v9_batch10.zip
+CLIP Sequence_44.avi 95 37 39
+CLIP Sequence_42.avi 185 25 74
+CLIP Sequence_4.avi 162 88 88
+AGGREGATE {"completed_videos": 25, "frames": 3606, "fallback_inference_frames": 1058, "baseline": {"detection_frames": 2982, "observed_target_frames": 2518, "confirmed_target_frames": 1848, "motion_commands": 0, "videos_with_confirmed_target": 24}, "fallback": {"detection_frames": 3247, "observed_target_frames": 2781, "confirmed_target_frames": 2176, "motion_commands": 0, "videos_with_confirmed_target": 25}}
+FINISHED flow_v9_batch10.zip
+PROCESSING flow_v9_batch11.zip
+CLIP Sequence_101.avi 167 41 51
+CLIP Sequence_85.avi 129 23 44
+CLIP Sequence_46.avi 106 30 34
+AGGREGATE {"completed_videos": 28, "frames": 4008, "fallback_inference_frames": 1279, "baseline": {"detection_frames": 3232, "observed_target_frames": 2690, "confirmed_target_frames": 1942, "motion_commands": 0, "videos_with_confirmed_target": 27}, "fallback": {"detection_frames": 3540, "observed_target_frames": 2984, "confirmed_target_frames": 2305, "motion_commands": 0, "videos_with_confirmed_target": 28}}
+FINISHED flow_v9_batch11.zip
+PROCESSING flow_v9_batch12.zip
+CLIP Sequence_8.avi 183 140 142
+CLIP Sequence_132.avi 146 105 110
+CLIP Sequence_31.avi 142 32 36
+AGGREGATE {"completed_videos": 31, "frames": 4479, "fallback_inference_frames": 1340, "baseline": {"detection_frames": 3683, "observed_target_frames": 3059, "confirmed_target_frames": 2219, "motion_commands": 0, "videos_with_confirmed_target": 30}, "fallback": {"detection_frames": 4000, "observed_target_frames": 3359, "confirmed_target_frames": 2593, "motion_commands": 0, "videos_with_confirmed_target": 31}}
+FINISHED flow_v9_batch12.zip
+PROCESSING flow_v9_batch13.zip
+CLIP Sequence_40.avi 163 81 91
+CLIP Sequence_109.avi 150 112 119
+CLIP Sequence_137.avi 102 55 1
+CLIP Sequence_24.avi 37 28 28
+AGGREGATE {"completed_videos": 35, "frames": 4931, "fallback_inference_frames": 1423, "baseline": {"detection_frames": 4123, "observed_target_frames": 3460, "confirmed_target_frames": 2495, "motion_commands": 0, "videos_with_confirmed_target": 34}, "fallback": {"detection_frames": 4445, "observed_target_frames": 3741, "confirmed_target_frames": 2832, "motion_commands": 0, "videos_with_confirmed_target": 35}}
+FINISHED flow_v9_batch13.zip
+PROCESSING flow_v9_batch14.zip
+CLIP Sequence_141.avi 103 98 98
+CLIP Sequence_107.avi 92 16 30
+CLIP Sequence_138.avi 77 27 55
+CLIP Sequence_135.avi 62 60 60
+AGGREGATE {"completed_videos": 39, "frames": 5265, "fallback_inference_frames": 1507, "baseline": {"detection_frames": 4416, "observed_target_frames": 3731, "confirmed_target_frames": 2696, "motion_commands": 0, "videos_with_confirmed_target": 38}, "fallback": {"detection_frames": 4773, "observed_target_frames": 4049, "confirmed_target_frames": 3075, "motion_commands": 0, "videos_with_confirmed_target": 39}}
+FINISHED flow_v9_batch14.zip
+PROCESSING flow_v9_batch15.zip
+CLIP Sequence_122.avi 117 83 85
+CLIP Sequence_45.avi 97 2 15
+CLIP Sequence_35.avi 101 45 64
+CLIP Sequence_115.avi 95 35 35
+AGGREGATE {"completed_videos": 43, "frames": 5675, "fallback_inference_frames": 1624, "baseline": {"detection_frames": 4760, "observed_target_frames": 4007, "confirmed_target_frames": 2861, "motion_commands": 0, "videos_with_confirmed_target": 42}, "fallback": {"detection_frames": 5149, "observed_target_frames": 4349, "confirmed_target_frames": 3274, "motion_commands": 0, "videos_with_confirmed_target": 43}}
+FINISHED flow_v9_batch15.zip
+PROCESSING flow_v9_batch16.zip
+CLIP Sequence_118.avi 104 76 77
+CLIP Sequence_21.avi 127 102 104
+CLIP Sequence_47.avi 74 0 0
+CLIP Sequence_104.avi 108 101 101
+AGGREGATE {"completed_videos": 47, "frames": 6088, "fallback_inference_frames": 1708, "baseline": {"detection_frames": 5113, "observed_target_frames": 4322, "confirmed_target_frames": 3140, "motion_commands": 0, "videos_with_confirmed_target": 45}, "fallback": {"detection_frames": 5525, "observed_target_frames": 4671, "confirmed_target_frames": 3556, "motion_commands": 0, "videos_with_confirmed_target": 46}}
+FINISHED flow_v9_batch16.zip
+PROCESSING flow_v9_batch17.zip
+CLIP Sequence_26.avi 64 26 33
+CLIP Sequence_130.avi 123 61 61
+CLIP Sequence_23.avi 78 68 71
+CLIP Sequence_105.avi 99 67 87
+CLIP Sequence_113.avi 62 53 53
+AGGREGATE {"completed_videos": 52, "frames": 6514, "fallback_inference_frames": 1764, "baseline": {"detection_frames": 5522, "observed_target_frames": 4675, "confirmed_target_frames": 3415, "motion_commands": 0, "videos_with_confirmed_target": 50}, "fallback": {"detection_frames": 5950, "observed_target_frames": 5034, "confirmed_target_frames": 3861, "motion_commands": 0, "videos_with_confirmed_target": 51}}
+FINISHED flow_v9_batch17.zip
+PROCESSING flow_v9_batch18.zip
+CLIP Sequence_139.avi 100 42 60
+CLIP Sequence_131.avi 86 59 70
+CLIP Sequence_112.avi 67 27 30
+CLIP Sequence_12.avi 95 81 84
+CLIP Sequence_117.avi 63 17 29
+AGGREGATE {"completed_videos": 57, "frames": 6925, "fallback_inference_frames": 1866, "baseline": {"detection_frames": 5902, "observed_target_frames": 5008, "confirmed_target_frames": 3641, "motion_commands": 0, "videos_with_confirmed_target": 55}, "fallback": {"detection_frames": 6347, "observed_target_frames": 5399, "confirmed_target_frames": 4134, "motion_commands": 0, "videos_with_confirmed_target": 56}}
+FINISHED flow_v9_batch18.zip
+PROCESSING flow_v9_batch19.zip
+CLIP Sequence_20.avi 50 0 0
+CLIP Sequence_108.avi 96 32 32
+CLIP Sequence_120.avi 52 41 45
+CLIP Sequence_142.avi 45 0 0
+CLIP Sequence_106.avi 53 28 28
+CLIP Sequence_3.avi 40 30 35
+AGGREGATE {"completed_videos": 63, "frames": 7261, "fallback_inference_frames": 1956, "baseline": {"detection_frames": 6180, "observed_target_frames": 5223, "confirmed_target_frames": 3772, "motion_commands": 0, "videos_with_confirmed_target": 59}, "fallback": {"detection_frames": 6642, "observed_target_frames": 5617, "confirmed_target_frames": 4274, "motion_commands": 0, "videos_with_confirmed_target": 60}}
+FINISHED flow_v9_batch19.zip
+PROCESSING flow_v9_batch20.zip
+CLIP Sequence_124.avi 70 12 18
+CLIP Sequence_121.avi 68 53 53
+CLIP Sequence_39.avi 73 24 40
+CLIP Sequence_32.avi 70 37 50
+CLIP Sequence_103.avi 57 12 12
+CLIP Sequence_127.avi 54 28 28
+CLIP Sequence_125.avi 51 18 18
+AGGREGATE {"completed_videos": 70, "frames": 7704, "fallback_inference_frames": 2053, "baseline": {"detection_frames": 6576, "observed_target_frames": 5519, "confirmed_target_frames": 3956, "motion_commands": 0, "videos_with_confirmed_target": 66}, "fallback": {"detection_frames": 7056, "observed_target_frames": 5949, "confirmed_target_frames": 4493, "motion_commands": 0, "videos_with_confirmed_target": 67}}
+FINISHED flow_v9_batch20.zip
+FLOW70_V9_COMPLETE

@@ -1,0 +1,8 @@
+nohup: ignoring input
+Creating new Ultralytics Settings v0.0.8 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/home/aigpu/mangolab-data/runtimes/53bdacbd9d54459d94a3507e91dc908d/home/.config/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+CLIP Sequence_38.avi 32 11 17
+CLIP Sequence_110.avi 48 0 5
+CLIP Sequence_102.avi 48 2 4
+AGGREGATE {"completed_videos": 3, "frames": 128, "fallback_inference_frames": 96, "baseline": {"detection_frames": 57, "observed_target_frames": 42, "confirmed_target_frames": 13, "motion_commands": 0, "videos_with_confirmed_target": 2}, "fallback": {"detection_frames": 69, "observed_target_frames": 53, "confirmed_target_frames": 26, "motion_commands": 0, "videos_with_confirmed_target": 3}}

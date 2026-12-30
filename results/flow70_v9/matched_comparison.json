@@ -1,0 +1,83 @@
+{
+  "matched_recordings": 70,
+  "decoded_frames": 7704,
+  "v4": {
+    "completed_videos": 70,
+    "frames": 7704,
+    "fallback_inference_frames": 4843,
+    "baseline": {
+      "detection_frames": 4530,
+      "observed_target_frames": 3108,
+      "confirmed_target_frames": 1240,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 55
+    },
+    "fallback": {
+      "detection_frames": 5495,
+      "observed_target_frames": 3718,
+      "confirmed_target_frames": 1652,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 61
+    }
+  },
+  "v9": {
+    "completed_videos": 70,
+    "frames": 7704,
+    "fallback_inference_frames": 2053,
+    "baseline": {
+      "detection_frames": 6576,
+      "observed_target_frames": 5519,
+      "confirmed_target_frames": 3956,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 66
+    },
+    "fallback": {
+      "detection_frames": 7056,
+      "observed_target_frames": 5949,
+      "confirmed_target_frames": 4493,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 67
+    }
+  },
+  "comparison": {
+    "baseline": {
+      "new_confirmed_target_videos": [
+        "Sequence_102.avi",
+        "Sequence_105.avi",
+        "Sequence_117.avi",
+        "Sequence_119.avi",
+        "Sequence_138.avi",
+        "Sequence_139.avi",
+        "Sequence_19.avi",
+        "Sequence_23.avi",
+        "Sequence_32.avi",
+        "Sequence_38.avi",
+        "Sequence_39.avi",
+        "Sequence_45.avi"
+      ],
+      "lost_confirmed_target_videos": [
+        "Sequence_47.avi"
+      ],
+      "delta_confirmed_target_frames": 2716,
+      "delta_confirmed_target_videos": 11
+    },
+    "fallback": {
+      "new_confirmed_target_videos": [
+        "Sequence_102.avi",
+        "Sequence_110.avi",
+        "Sequence_117.avi",
+        "Sequence_119.avi",
+        "Sequence_19.avi",
+        "Sequence_23.avi",
+        "Sequence_38.avi",
+        "Sequence_39.avi"
+      ],
+      "lost_confirmed_target_videos": [
+        "Sequence_142.avi",
+        "Sequence_47.avi"
+      ],
+      "delta_confirmed_target_frames": 2841,
+      "delta_confirmed_target_videos": 6
+    }
+  }
+}

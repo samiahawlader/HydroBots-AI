@@ -11,7 +11,7 @@ The AI model, controller simulations and software deployment preparation have be
 | Bottle detection | YOLO11n, selected V9 model at 960 pixels |
 | FloatingWaste-I held-out test | 81.60% mAP50, 39.98% mAP50–95 (V9) |
 | NCNN deployment export | 81.16% mAP50, 39.37% mAP50–95 (V9, same test) |
-| FloW video replay | V4: 70 recordings, 7,704 frames; V9: 3 available recordings, 214 frames |
+| FloW video replay | V9: 70/70 recordings, 7,704 frames; confirmed targets in 66 videos at 960 pixels and 67 with fallback |
 | Multi-domain validation | Seven candidates evaluated on 1,162 labelled images; V9 selected |
 | PoTATO low-angle freshwater benchmark | 90.01% mAP50, 53.58% mAP50–95 on 978 held-out images (V9) |
 | Controller simulation | 26/26 checks passed |
@@ -19,7 +19,7 @@ The AI model, controller simulations and software deployment preparation have be
 | Pi–ESP32 software protocol | 21/21 checks passed in MangoLab and locally |
 | ESP32-S3 bench firmware | Successfully compiled for generic ESP32S3 Dev Module, no hardware flashing yet |
 
-V9 combines 85% of V8's fine-tuned model weights with 15% of V4's weights. It was selected using equal-weight mean validation mAP50–95 across RF100-VL Floating Waste, FloatingWaste-I and PoTATO, subject to retaining each earlier validation domain within one percentage point of V4. Four additional replay-training epochs were also evaluated. See [the V9 report](docs/PoTATO_v9_Validation_Report.md) for validation and independent test comparisons. V4 and V8 remain available for comparative testing. All 70 FloW recordings were previously replayed with V4. V9 was evaluated on the three source recordings still available in MangoLab, increasing confirmed-target frames from 16 to 53. Video metrics measure predicted tracking continuity without ground-truth bottle identities. The 960-pixel policy remains the deployment default. Autonomous collection and regional field performance require physical validation.
+V9 combines 85% of V8's fine-tuned model weights with 15% of V4's weights. It was selected using equal-weight mean validation mAP50–95 across RF100-VL Floating Waste, FloatingWaste-I and PoTATO, subject to retaining each earlier validation domain within one percentage point of V4. Four additional replay-training epochs were also evaluated. See [the V9 report](docs/PoTATO_v9_Validation_Report.md) for validation and independent test comparisons. V4 and V8 remain available for comparative testing. V9 decoded all 70 FloW recordings, and source CRC, byte counts and frame counts match the V4 replay. At 960 pixels, confirmed-target frames increased from 1,240 to 3,956 and confirmed-target videos increased from 55 to 66. The optional 1280-pixel fallback confirms targets in 67 videos and 4,493 frames. Video metrics measure predicted tracking continuity without ground-truth bottle identities. The 960-pixel policy remains the deployment default. Autonomous collection and regional field performance require physical validation.
 
 ## Repository map
 
@@ -112,7 +112,7 @@ See [PoTATO full validation](docs/PoTATO_v8_Validation_Report.md), [acquisition 
 
 ### Video replay and tracking evaluation
 
-The batch replay utility processes FloW recordings one video at a time and writes resumable tracking results. See [the full-video validation report](docs/FloW_Validation_Report.md) and [the recorded measurements](results/flow70/aggregate.json). Unlabelled videos support qualitative testing; quantitative tracking evaluation requires independently annotated bottle identities and positions.
+The batch replay utility processes FloW recordings one video at a time and writes resumable tracking results. See [V9 full-video validation](docs/FloW_V9_Validation_Report.md), [the matched V4/V9 comparison](results/flow70_v9/matched_comparison.json) and [V9 per-clip measurements](results/flow70_v9/aggregate.json). Unlabelled videos support qualitative testing. Quantitative tracking evaluation requires independently annotated bottle identities and positions.
 
 ```bash
 python hydrobots_flow_zip_replay.py --archives /path/to/flow_videos.zip --output runs/flow_inventory --list-only

@@ -1,0 +1,7 @@
+{
+  "model_sha256": "e2c0b23f0fdd0f1d83b9f291f27a808c953693e10cd3540bac5f69a8badf020c",
+  "baseline_imgsz": 960,
+  "fallback_imgsz": 1280,
+  "fallback_trigger_confidence": 0.3,
+  "decode": "all native frames"
+}

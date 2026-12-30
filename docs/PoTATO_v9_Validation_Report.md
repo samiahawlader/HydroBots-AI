@@ -32,7 +32,7 @@ V9 improves PoTATO test mAP50 by 25.28 percentage points over V4 and improves Fl
 
 ## Tracking replay and deployment
 
-The three original FloW recordings available in MangoLab were decoded completely (214 frames per model). At 960 pixels the number of frames with confirmed predicted targets was 16 for V4, 25 for V8 and 53 for V9. V9 confirmed targets in all three clips. The full 70-recording V4 replay is preserved in the repository. A full V9 replay still requires restoration of the remaining 67 originals. There is no ground-truth target identity or physical collection success in this video replay.
+All 70 FloW recordings have now been independently replayed with V9 in MangoLab. The exact sources and 7,704 decoded frames match the V4 benchmark. At 960 pixels V9 confirms targets in 66 videos and 3,956 frames, compared with V4's 55 videos and 1,240 frames. The optional 1280-pixel fallback confirms targets in 67 videos and 4,493 frames. The earlier three-clip comparison with V8 is also retained. See [full V9 FloW validation](FloW_V9_Validation_Report.md). There is no ground-truth target identity or physical collection success in this video replay.
 
 The V9 NCNN export at 960 pixels scored 81.16% mAP50 and 39.37% mAP50–95 on the 131-image FloatingWaste-I test set. Pi 5 camera bench tests and supervised physical collection remain pending.
 
