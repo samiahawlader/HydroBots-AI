@@ -1,0 +1,12 @@
+{
+  "model": "HydroBots/experiments/potato_v9/selected_bottle_mango_v9_ncnn_model",
+  "source": "HydroBots/videos/original/Sequence_85.avi",
+  "device": "cpu",
+  "imgsz": 960,
+  "frames": 129,
+  "observed_frames": 58,
+  "confirmed_frames": 25,
+  "median_processing_ms": 485.1405,
+  "approximate_fps": 2.199032697056394,
+  "motion_frames": 0
+}

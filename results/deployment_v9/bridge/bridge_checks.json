@@ -1,0 +1,86 @@
+[
+  {
+    "name": "physical arm overrides Pi enable",
+    "passed": true
+  },
+  {
+    "name": "non-neutral startup rejected",
+    "passed": true
+  },
+  {
+    "name": "neutral startup handshake",
+    "passed": true
+  },
+  {
+    "name": "valid differential command accepted",
+    "passed": true
+  },
+  {
+    "name": "watchdog retains command only before expiry",
+    "passed": true
+  },
+  {
+    "name": "watchdog expiry forces neutral",
+    "passed": true
+  },
+  {
+    "name": "watchdog recovery requires neutral",
+    "passed": true
+  },
+  {
+    "name": "neutral rearm",
+    "passed": true
+  },
+  {
+    "name": "fresh sequence accepted",
+    "passed": true
+  },
+  {
+    "name": "duplicate sequence immediately stops",
+    "passed": true
+  },
+  {
+    "name": "CRC corruption rejects",
+    "passed": true
+  },
+  {
+    "name": "arming handshake after malformed packet",
+    "passed": true
+  },
+  {
+    "name": "net confirmation window has no motor output",
+    "passed": true
+  },
+  {
+    "name": "Pi disarm makes output neutral",
+    "passed": true
+  },
+  {
+    "name": "physical e-stop latches",
+    "passed": true
+  },
+  {
+    "name": "released e-stop stays latched",
+    "passed": true
+  },
+  {
+    "name": "reset while armed denied",
+    "passed": true
+  },
+  {
+    "name": "disarmed reset permitted",
+    "passed": true
+  },
+  {
+    "name": "explicit neutral required on reset",
+    "passed": true
+  },
+  {
+    "name": "neutral handshake after reset",
+    "passed": true
+  },
+  {
+    "name": "Pi fault propagates stop",
+    "passed": true
+  }
+]

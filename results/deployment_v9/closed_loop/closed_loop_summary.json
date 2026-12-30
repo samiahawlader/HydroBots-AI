@@ -1,0 +1,115 @@
+{
+  "plant": "illustrative differential thrust, current and ideal range sensor",
+  "scenarios": 9,
+  "passed": 9,
+  "results": [
+    {
+      "scenario": "centered_stationary",
+      "terminal": "COLLECTED",
+      "elapsed_s": 17.45,
+      "initial_range_m": 2.4,
+      "final_range_m": 0.27443127645871346,
+      "safety_violations": 0,
+      "confirmed_frames": 347,
+      "actuation_frames": 341,
+      "expected": "COLLECTED",
+      "passed": true
+    },
+    {
+      "scenario": "right_offset",
+      "terminal": "COLLECTED",
+      "elapsed_s": 18.5,
+      "initial_range_m": 2.419194080680589,
+      "final_range_m": 0.2739003399718428,
+      "safety_violations": 0,
+      "confirmed_frames": 368,
+      "actuation_frames": 362,
+      "expected": "COLLECTED",
+      "passed": true
+    },
+    {
+      "scenario": "left_offset",
+      "terminal": "COLLECTED",
+      "elapsed_s": 18.4,
+      "initial_range_m": 2.4041630560342613,
+      "final_range_m": 0.2735579887024004,
+      "safety_violations": 0,
+      "confirmed_frames": 366,
+      "actuation_frames": 360,
+      "expected": "COLLECTED",
+      "passed": true
+    },
+    {
+      "scenario": "drifting_bottle",
+      "terminal": "COLLECTED",
+      "elapsed_s": 23.15,
+      "initial_range_m": 2.1293040236189853,
+      "final_range_m": 0.2861591791717228,
+      "safety_violations": 0,
+      "confirmed_frames": 461,
+      "actuation_frames": 455,
+      "expected": "COLLECTED",
+      "passed": true
+    },
+    {
+      "scenario": "brief_occlusion",
+      "terminal": "COLLECTED",
+      "elapsed_s": 17.9,
+      "initial_range_m": 2.308679276123039,
+      "final_range_m": 0.27426593909863217,
+      "safety_violations": 0,
+      "confirmed_frames": 344,
+      "actuation_frames": 338,
+      "expected": "COLLECTED",
+      "passed": true
+    },
+    {
+      "scenario": "temporary_obstacle",
+      "terminal": "COLLECTED",
+      "elapsed_s": 19.45,
+      "initial_range_m": 2.214158982548453,
+      "final_range_m": 0.2742987167956534,
+      "safety_violations": 0,
+      "confirmed_frames": 387,
+      "actuation_frames": 331,
+      "expected": "COLLECTED",
+      "passed": true
+    },
+    {
+      "scenario": "stale_sensor",
+      "terminal": "COLLECTED",
+      "elapsed_s": 17.65,
+      "initial_range_m": 2.202271554554524,
+      "final_range_m": 0.2748320053451325,
+      "safety_violations": 0,
+      "confirmed_frames": 351,
+      "actuation_frames": 325,
+      "expected": "COLLECTED",
+      "passed": true
+    },
+    {
+      "scenario": "emergency_stop",
+      "terminal": "E_STOP_LATCHED",
+      "elapsed_s": 4.0,
+      "initial_range_m": 2.3194827009486403,
+      "final_range_m": 1.5811068640208064,
+      "safety_violations": 0,
+      "confirmed_frames": 78,
+      "actuation_frames": 77,
+      "expected": "E_STOP_LATCHED",
+      "passed": true
+    },
+    {
+      "scenario": "jammed_intake",
+      "terminal": "INTAKE_TIMEOUT_LATCHED",
+      "elapsed_s": 14.95,
+      "initial_range_m": 1.5,
+      "final_range_m": 0.2731517353998477,
+      "safety_violations": 0,
+      "confirmed_frames": 297,
+      "actuation_frames": 291,
+      "expected": "INTAKE_TIMEOUT_LATCHED",
+      "passed": true
+    }
+  ]
+}

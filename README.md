@@ -11,6 +11,7 @@ The AI model, controller simulations and software deployment preparation have be
 | Bottle detection | YOLO11n, selected V9 model at 960 pixels |
 | FloatingWaste-I held-out test | 81.60% mAP50, 39.98% mAP50–95 (V9) |
 | NCNN deployment export | 81.16% mAP50, 39.37% mAP50–95 (V9, same test) |
+| V9 disarmed deployment replay | PyTorch and NCNN each decoded 129 frames with zero motion commands |
 | FloW video replay | V9: 70/70 recordings, 7,704 frames; confirmed targets in 66 videos at 960 pixels and 67 with fallback |
 | Multi-domain validation | Seven candidates evaluated on 1,162 labelled images; V9 selected |
 | PoTATO low-angle freshwater benchmark | 90.01% mAP50, 53.58% mAP50–95 on 978 held-out images (V9) |

@@ -20,6 +20,8 @@ At the base resolution V9 produces 2,716 more confirmed target frames and a net 
 
 The replay uses a confidence threshold of 0.10, NMS IoU of 0.50 and a 1280-pixel fallback when the 960-pixel prediction has no confidence of at least 0.30. V9 at 960 pixels remains the default Raspberry Pi detector. Actual Pi frame rate and the fallback latency must be measured on hardware. The videos provide realistic tracking continuity evidence, but lack ground-truth bottle identities and vehicle position; these counts measure predicted target confirmations, and physical autonomous collection requires supervised tests.
 
+The deployment dry-run was repeated using both V9 formats with Sequence_85 in MangoLab. PyTorch and NCNN processed the same 129 frames, confirmed 23 and 25 frames respectively, and issued zero motor motion commands. The MangoLab CPU median processing times were 191.58 ms (PyTorch) and 485.14 ms (NCNN). These timings describe the university runtime. Actual Pi 5 measurements are required before selecting a hardware backend. The closed-loop controller and Pi–ESP32 protocol also passed all 9 and 21 software regression checks respectively. Full outputs are in `results/deployment_v9/`.
+
 ## Reproducibility and artifacts
 
 - Model SHA-256 `e2c0b23f0fdd0f1d83b9f291f27a808c953693e10cd3540bac5f69a8badf020c`.
