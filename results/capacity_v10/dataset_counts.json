@@ -1,0 +1,19 @@
+{
+  "train": [
+    1500,
+    1225,
+    3163,
+    29
+  ],
+  "validation": {
+    "natural": 438,
+    "external": 265,
+    "potato": 459
+  },
+  "test": {
+    "natural": 171,
+    "external": 131,
+    "potato": 978,
+    "regional": 7
+  }
+}

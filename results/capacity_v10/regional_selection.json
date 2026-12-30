@@ -1,0 +1,18 @@
+{
+  "revision": "76b84abc4c8180f7ee0a67abfee917185d925776",
+  "reviewed_images": 460,
+  "screened_candidates": 36,
+  "accepted": {
+    "train": 29,
+    "test": 7
+  },
+  "train_sessions": [
+    "018",
+    "034"
+  ],
+  "test_sessions": [
+    "031",
+    "033"
+  ],
+  "rule": "Riverbank or low-oblique view, ordinary inland water, bottle labels; exclude overhead, rotated, coastal, extreme waste, rocky shallow stream views; dHash distance <=3 filtered against established heldout and accepted regional images."
+}
