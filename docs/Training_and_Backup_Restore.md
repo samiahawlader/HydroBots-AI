@@ -14,7 +14,7 @@ The full datasets and recovery archives are stored in the private [Google Drive 
 | `MangoLab_v5_Validation_Results.tar.gz` | Tested controller, replay CSV files and closed-loop logs |
 | `MangoLab_v6_Deployment_Package.tar.gz`, `MangoLab_v6_Resolution_Benchmark.tar.gz` | NCNN export, CPU benchmarks, labelled holdout metrics, and deployment software |
 
-The current repo's `models/selected_bottle_mango_v4.pt` is the selected trained model. Its SHA-256 is `1e5be01ec849e5611d9172604cfc089b7aa57477f36161cdaca6df021623324b`.
+The current selected detector is `models/selected_bottle_mango_v9.pt`, with SHA-256 `e2c0b23f0fdd0f1d83b9f291f27a808c953693e10cd3540bac5f69a8badf020c`. The GitHub repository contains the model, NCNN export, research candidates, replay checkpoints, source code and evaluation results. V4 remains available for reproducing historical experiments. See [V9 validation](PoTATO_v9_Validation_Report.md) and [PoTATO acquisition](PoTATO_Acquisition.md).
 
 ## Restore into MangoLab or another GPU workspace
 

@@ -2,7 +2,7 @@
 
 ## Scope and hardware readiness
 
-The current software baseline is the selected v4 bottle detector, the v5 target lock and collection controller, and the v6 Pi–ESP32 command and camera bench-test software. The project hardware plan specifies Raspberry Pi 5, Camera Module 3, ESP32, two reversible thrusters and a passive net. Actual ESC pulse measurements, motor orientation, sensor selection, camera height, intake geometry, and battery specifications must be recorded before enabling movement.
+The current software baseline is the selected V9 bottle detector, the v5 target lock and collection controller, and the v6 Pi–ESP32 command and camera bench-test software. The project hardware plan specifies Raspberry Pi 5, Camera Module 3, ESP32, two reversible thrusters and a passive net. Actual ESC pulse measurements, motor orientation, sensor selection, camera height, intake geometry, and battery specifications must be recorded before enabling movement.
 
 ## Stage 1 — Disarmed perception bench
 

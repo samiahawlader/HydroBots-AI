@@ -1,0 +1,24 @@
+{
+  "video": "Sequence_102.avi",
+  "frames": 48,
+  "expected_frames": 48,
+  "fps": 20.0,
+  "fallback_inference_frames": 43,
+  "elapsed_seconds": 1.715,
+  "baseline": {
+    "detection_frames": 11,
+    "observed_target_frames": 9,
+    "confirmed_target_frames": 0,
+    "longest_observed_run": 3,
+    "unique_track_ids": 3,
+    "motion_commands": 0
+  },
+  "fallback": {
+    "detection_frames": 18,
+    "observed_target_frames": 9,
+    "confirmed_target_frames": 0,
+    "longest_observed_run": 3,
+    "unique_track_ids": 3,
+    "motion_commands": 0
+  }
+}

@@ -8,18 +8,18 @@ The AI model, controller simulations and software deployment preparation have be
 
 | Milestone | Verified result |
 |---|---|
-| Bottle detection | YOLO11n, 960-pixel selected v4 model |
-| Published inland-water test set | 85.11% mAP50, 40.64% mAP50–95 |
-| NCNN deployment export | 84.90% mAP50, 40.90% mAP50–95 |
-| FloW video replay | 70/70 recordings, 7,704 frames; confirmed targets in 55 videos at 960 pixels |
-| Robustness validation | 703 labelled images, five conditions; v4 remains the selected model |
-| PoTATO low-angle freshwater benchmark | 90.36% mAP50 and 54.28% mAP50–95 on 978 held-out images with V8 specialist |
+| Bottle detection | YOLO11n, selected V9 model at 960 pixels |
+| FloatingWaste-I held-out test | 81.60% mAP50, 39.98% mAP50–95 (V9) |
+| NCNN deployment export | 81.16% mAP50, 39.37% mAP50–95 (V9, same test) |
+| FloW video replay | V4: 70 recordings, 7,704 frames; V9: 3 available recordings, 214 frames |
+| Multi-domain validation | Seven candidates evaluated on 1,162 labelled images; V9 selected |
+| PoTATO low-angle freshwater benchmark | 90.01% mAP50, 53.58% mAP50–95 on 978 held-out images (V9) |
 | Controller simulation | 26/26 checks passed |
 | Closed-loop simulation | 9/9 scenarios passed; 7 simulated collections and 2 controlled fault stops |
 | Pi–ESP32 software protocol | 21/21 checks passed in MangoLab and locally |
 | ESP32-S3 bench firmware | Successfully compiled for generic ESP32S3 Dev Module, no hardware flashing yet |
 
-All 70 FloW recordings were decoded completely. The selected 960-pixel policy confirmed a target in 55 videos and 1,240 frames. An experimental 1280-pixel fallback confirmed targets in 61 videos and 1,652 frames, with almost identical labelled detection accuracy on 703 validation images. The 960-pixel policy remains the deployment default. Video replay metrics describe predicted tracking continuity because the recordings lack labelled bottle identities. The 85.11% mAP50 is measured detection average precision on the published inland-water image test set. The PoTATO specialist substantially improves the independent low-angle camera benchmark while falling slightly below the original-domain retention criterion. V4 remains the general deployment default; the V8 candidate and checkpoints are included for comparative testing. Autonomous collection and regional field performance require physical validation.
+V9 combines 85% of V8's fine-tuned model weights with 15% of V4's weights. It was selected using equal-weight mean validation mAP50–95 across RF100-VL Floating Waste, FloatingWaste-I and PoTATO, subject to retaining each earlier validation domain within one percentage point of V4. Four additional replay-training epochs were also evaluated. See [the V9 report](docs/PoTATO_v9_Validation_Report.md) for validation and independent test comparisons. V4 and V8 remain available for comparative testing. All 70 FloW recordings were previously replayed with V4. V9 was evaluated on the three source recordings still available in MangoLab, increasing confirmed-target frames from 16 to 53. Video metrics measure predicted tracking continuity without ground-truth bottle identities. The 960-pixel policy remains the deployment default. Autonomous collection and regional field performance require physical validation.
 
 ## Repository map
 
@@ -80,8 +80,8 @@ python -m pip install -r requirements-pi.txt
 Run both formats and compare their actual processing latency and confirmed-target coverage at 960 pixels. The code captures 1280 × 720 camera frames and resizes for inference. Both formats use the same trained detector.
 
 ```bash
-python hydrobots_pi_camera_dryrun.py --camera --model models/selected_bottle_mango_v4.pt --imgsz 960 --device cpu --limit 100 --output runs/pi_pytorch
-python hydrobots_pi_camera_dryrun.py --camera --model models/selected_bottle_mango_v4_ncnn_model --imgsz 960 --device cpu --limit 100 --output runs/pi_ncnn
+python hydrobots_pi_camera_dryrun.py --camera --model models/selected_bottle_mango_v9.pt --imgsz 960 --device cpu --limit 100 --output runs/pi_pytorch
+python hydrobots_pi_camera_dryrun.py --camera --model models/selected_bottle_mango_v9_ncnn_model --imgsz 960 --device cpu --limit 100 --output runs/pi_ncnn
 ```
 
 For a recorded clip on the Pi or PC, replace `--camera` with `--source /path/to/video.avi`. The output directories contain the frame-level CSV and a summary with processing time, target continuity and motion frames. Motion frames must be zero for these bench tests. If NCNN is unavailable, follow the current [Ultralytics Raspberry Pi guide](https://docs.ultralytics.com/guides/raspberry-pi) for your installed OS and keep the PyTorch model as a comparison.
@@ -116,13 +116,13 @@ The batch replay utility processes FloW recordings one video at a time and write
 
 ```bash
 python hydrobots_flow_zip_replay.py --archives /path/to/flow_videos.zip --output runs/flow_inventory --list-only
-python hydrobots_flow_zip_replay.py --archives /path/to/flow_videos.zip --model models/selected_bottle_mango_v4.pt --output runs/flow_replay --imgsz 960 --device 0
+python hydrobots_flow_zip_replay.py --archives /path/to/flow_videos.zip --model models/selected_bottle_mango_v9.pt --output runs/flow_replay --imgsz 960 --device 0
 ```
 
 Use one or more source archives; use `--device cpu` on a CPU-only computer. For identity-level evaluation, label a selected bottle consistently through each clip using `data/HydroBots_FloW_Track_Annotation_Template.csv`. Mark `status` as `visible`, `occluded`, `absent`, `ignore`, or `unreviewed`; for visible target frames include a stable `truth_id` and normalized `x1,y1,x2,y2` coordinates. Produce matching predictions and score the annotations:
 
 ```bash
-python hydrobots_tracking_eval.py replay --model models/selected_bottle_mango_v4.pt --videos /path/to/videos --output runs/predictions.csv --device 0
+python hydrobots_tracking_eval.py replay --model models/selected_bottle_mango_v9.pt --videos /path/to/videos --output runs/predictions.csv --device 0
 python hydrobots_tracking_eval.py score --truth data/HydroBots_FloW_Track_Annotation_Template.csv --predictions runs/predictions.csv --output runs/tracking_scores.json
 ```
 
