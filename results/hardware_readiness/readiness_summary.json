@@ -1,0 +1,16 @@
+{
+  "firmware_target": "esp32:esp32:esp32s3",
+  "esp32_core": "3.3.10",
+  "compiled": true,
+  "program_bytes": 291455,
+  "dynamic_memory_bytes": 22012,
+  "serial_transport_simulated_checks_passed": 9,
+  "combined_simulated_camera_serial_acknowledgements": 8,
+  "bridge_checks_passed": 21,
+  "controller_checks_passed": 26,
+  "closed_loop_scenarios_passed": 9,
+  "tracking_self_test_passed": true,
+  "physical_board_test": "pending",
+  "firmware_archive_sha256": "935e10abeb36a9834909a6f2d94e80b731f1fbce80f98bac15b8a8555a1ba7c2",
+  "firmware_bin_sha256": "c6027337ce2ffa8f0f5295df842ae278b22f285894e4da50634b4ee94b018c28"
+}

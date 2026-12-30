@@ -19,6 +19,7 @@ The AI model, controller simulations and software deployment preparation have be
 | Closed-loop simulation | 9/9 scenarios passed; 7 simulated collections and 2 controlled fault stops |
 | Pi–ESP32 software protocol | 21/21 checks passed in MangoLab and locally |
 | ESP32-S3 bench firmware | Successfully compiled for generic ESP32S3 Dev Module, no hardware flashing yet |
+| USB serial readiness | Nine simulated serial tests passed; real board bench ready |
 
 V9 combines 85% of V8's fine-tuned model weights with 15% of V4's weights. It was selected using equal-weight mean validation mAP50–95 across RF100-VL Floating Waste, FloatingWaste-I and PoTATO, subject to retaining each earlier validation domain within one percentage point of V4. Four additional replay-training epochs were also evaluated. See [the V9 report](docs/PoTATO_v9_Validation_Report.md) for validation and independent test comparisons. V4 and V8 remain available for comparative testing. V9 decoded all 70 FloW recordings, and source CRC, byte counts and frame counts match the V4 replay. At 960 pixels, confirmed-target frames increased from 1,240 to 3,956 and confirmed-target videos increased from 55 to 66. The optional 1280-pixel fallback confirms targets in 67 videos and 4,493 frames. Video metrics measure predicted tracking continuity without ground-truth bottle identities. The 960-pixel policy remains the deployment default. Autonomous collection and regional field performance require physical validation.
 
@@ -31,10 +32,12 @@ V9 combines 85% of V8's fine-tuned model weights with 15% of V4's weights. It wa
 | `hydrobots_closed_loop_sim.py` | Nine closed-loop simulation scenarios |
 | `hydrobots_pi_camera_dryrun.py` | Recorded-video or Pi camera bench test, always disarmed |
 | `hydrobots_pi_esp32_bridge.py` | Checksummed motor-command protocol and reference receiver |
+| `hydrobots_serial_bench.py` | Real disarmed USB serial acknowledgement test |
 | `hydrobots_tracking_eval.py` | Ground-truth tracking evaluation |
 | `hydrobots_flow_zip_replay.py` | Inventory and batch replay of raw FloW ZIP archives |
 | `firmware/HydroBots_ESP32_Bench/` | Arduino-compatible source and bench instructions |
 | `firmware/HydroBots_ESP32_Bench_Firmware_Backup.zip` | Generic compiled firmware and debug/build artifacts |
+| `firmware/HydroBots_ESP32_Serial_Bench_Firmware.zip` | Updated sequence-acknowledgement firmware and verified generic build |
 | `training/` | Colab notebooks and MangoLab training/evaluation sources |
 | `data/` | Dataset provenance, annotation template and backup integrity records |
 | `results/` | Recorded metrics, per-frame replay results, simulations and CPU measurements |
@@ -90,6 +93,8 @@ For a recorded clip on the Pi or PC, replace `--camera` with `--source /path/to/
 The 960-pixel model is the initial quality-first setting. On MangoLab, 640, 768 and 960 pixels achieved validation mAP50 of 77.72%, 85.47%, and 88.55% respectively. The actual Pi timing can differ from the university CPU. Record the Pi's processing latency and the vision-to-command timing budget before selecting a deployment setting.
 
 ## 3. ESP32-S3 bench, then hardware integration
+
+Start with the [Raspberry Pi and ESP32 hardware bring-up guide](docs/Hardware_Bringup.md), which includes a real disarmed USB serial test, combined camera-and-ESP32 test and hardware inventory. Use the current bench firmware source for the sequence-matched acknowledgements.
 
 The reference hardware architecture uses two reversible brushless thrusters driven by appropriate ESCs, an ESP32-S3 and a passive front collection net. The ESP32 bench firmware validates the C++ receiver protocol with physical actuation disarmed. See [the firmware README](firmware/HydroBots_ESP32_Bench/README.md).
 

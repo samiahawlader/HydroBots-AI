@@ -4,13 +4,13 @@ This sketch implements the Pi-to-ESP32 receiver protocol in C++ and compiles for
 
 ## Verified build
 
-The final source compiled successfully on the user's PC with Arduino CLI and FQBN `esp32:esp32:esp32s3`. It uses 291,315 bytes of program storage (22% of the default application partition) and 22,012 bytes of dynamic memory (6%). The hardware board is not connected yet, so the firmware has not been flashed and the onboard checks have not been executed. The separate Python reference's 21 checks have passed locally and in MangoLab.
+The sequence-acknowledgement firmware compiled successfully with Arduino CLI and FQBN `esp32:esp32:esp32s3`. It uses 291,455 bytes of program storage (22% of the default application partition) and 22,012 bytes of dynamic memory (6%). The verified build, exact sketch and receiver source are in [HydroBots_ESP32_Serial_Bench_Firmware.zip](../HydroBots_ESP32_Serial_Bench_Firmware.zip). The physical board has not been flashed or tested. The separate Python reference's 21 checks and nine simulated serial transport checks have passed.
 
 ## Bench operation once the board is available
 
 1. Confirm the exact ESP32-S3 CAM development board, flash and PSRAM configuration, and USB serial mode using its manufacturer documentation. In Arduino IDE, use the exact board profile or compatible board settings. The generic compilation is a preliminary compatibility check.
 2. Keep the ESCs, motor power, and any live actuators disconnected. This firmware does not initialize any motor PWM, arming GPIO or intake GPIO.
 3. Compile and upload the sketch to the connected board using Arduino IDE after confirming the board and port. Open the serial monitor at 115200 baud and reset the board if necessary. Capture its startup output; the target is `BENCH_RESULTS 21/21`.
-4. Check the serial command frames from `hydrobots_pi_esp32_bridge.py` against the disarmed receiver. All live receiver outputs must remain neutral. Preserve the console output and exact hardware configuration.
+4. Close the monitor and run the Pi's `hydrobots_serial_bench.py --port /dev/ttyACM0 --samples 20` using the actual detected USB port. Each valid packet receives a sequence-matched `ACK` with `PHYSICALLY_DISARMED` and neutral outputs. Follow [hardware bring-up](../../docs/Hardware_Bringup.md) for the combined camera-and-USB test.
 
 The `receiver_core.hpp` class is the component to adapt when actual physical arming, stop inputs and the independently implemented motor-output watchdog are available. Its logical outputs are normalized commands rather than ESC pulse widths. The supplied binary is for the generic compile target; verify the board configuration and rebuild before flashing it on a specific board.

@@ -5,12 +5,13 @@ import csv
 import json
 import statistics
 import time
+import math
 
 from hydrobots_autonomy_v5 import TargetLock, Detection, CollectionController, SensorPacket
 from hydrobots_pi_esp32_bridge import PiCommandBridge, ESP32ReferenceReceiver, encode
 
 
-def run(model_path,output,source=None,camera=False,imgsz=960,limit=100,device='cpu'):
+def run(model_path,output,source=None,camera=False,imgsz=960,limit=100,device='cpu',serial_transport=None):
     import cv2
     from ultralytics import YOLO
     model=YOLO(str(model_path),task='detect')
@@ -55,11 +56,14 @@ def run(model_path,output,source=None,camera=False,imgsz=960,limit=100,device='c
             wire=bridge.command(motion,operator_enable=False)
             response=receiver.receive(encode(wire),round(now*1000),physical_arm=False,physical_estop=False)
             assert not (response.left or response.right or response.net_window), 'dry-run must remain neutral'
+            acknowledgement=serial_transport.exchange(encode(wire)) if serial_transport else None
             elapsed=(time.monotonic()-tic)*1000
             records.append(dict(frame=len(records),timestamp=timestamp,detections=len(detections),
                                 observed=bool(target and target.observed),confirmed=bool(target and target.confirmed),
                                 processing_ms=round(elapsed,3),state=motion.state,receiver_state=response.status,
-                                left=response.left,right=response.right))
+                                left=response.left,right=response.right,
+                                serial_status=acknowledgement['status'] if acknowledgement else '',
+                                serial_ack_ms=acknowledgement['ack_ms'] if acknowledgement else ''))
     finally:
         if cap is not None: cap.release()
         if cam is not None: cam.stop();cam.close()
@@ -70,6 +74,8 @@ def run(model_path,output,source=None,camera=False,imgsz=960,limit=100,device='c
     summary=dict(model=str(model_path),source='Camera Module 3' if camera else str(source),device=device,imgsz=imgsz,
                  frames=len(records),observed_frames=sum(r['observed'] for r in records),
                  confirmed_frames=sum(r['confirmed'] for r in records),median_processing_ms=statistics.median(measured),
+                 p95_processing_ms=sorted(measured)[math.ceil(.95*len(measured))-1],
+                 serial_acknowledged_frames=sum(bool(r['serial_status']) for r in records),
                  approximate_fps=1000/statistics.mean(measured),motion_frames=sum(bool(r['left'] or r['right']) for r in records))
     (output/'camera_dryrun_summary.json').write_text(json.dumps(summary,indent=2))
     print(json.dumps(summary),flush=True)
@@ -86,6 +92,13 @@ if __name__=='__main__':
     p.add_argument('--imgsz',type=int,default=960)
     p.add_argument('--limit',type=int,default=100)
     p.add_argument('--device',default='cpu')
+    p.add_argument('--serial-port',help='USB port of flashed disarmed ESP32 bench firmware')
     a=p.parse_args()
     if a.limit<1: p.error('--limit must be positive')
-    run(a.model,a.output,a.source,a.camera,a.imgsz,a.limit,a.device)
+    if a.serial_port:
+        from hydrobots_serial_bench import SerialBenchTransport, open_serial
+        with open_serial(a.serial_port) as serial:
+            time.sleep(2)
+            run(a.model,a.output,a.source,a.camera,a.imgsz,a.limit,a.device,SerialBenchTransport(serial))
+    else:
+        run(a.model,a.output,a.source,a.camera,a.imgsz,a.limit,a.device)

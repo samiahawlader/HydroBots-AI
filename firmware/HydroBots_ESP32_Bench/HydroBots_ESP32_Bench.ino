@@ -9,9 +9,13 @@ char lineBuffer[512];
 size_t lineLength=0;
 bool overflow=false;
 
-void printOutput(const Output& result) {
-    Serial.printf("%s left=%d right=%d net_window=%d\n",
-                  result.status,result.left,result.right,result.netWindow);
+void printOutput(const Output& result, bool valid, uint32_t sequence) {
+    if (!valid) {
+        Serial.println("ACK seq=-1 status=PACKET_REJECTED left=0 right=0 net_window=0");
+        return;
+    }
+    Serial.printf("ACK seq=%lu status=%s left=%d right=%d net_window=%d\n",
+                  static_cast<unsigned long>(sequence),result.status,result.left,result.right,result.netWindow);
 }
 
 void runBenchChecks() {
@@ -87,8 +91,10 @@ void loop() {
         if (!overflow && lineLength<sizeof(lineBuffer)) lineBuffer[lineLength++]=c;
         else overflow=true;
         if (c=='\n') {
-            if (overflow) printOutput(receiver.receive(nullptr,0,millis(),physicalArm,physicalEstop));
-            else printOutput(receiver.receive(lineBuffer,lineLength,millis(),physicalArm,physicalEstop));
+            Packet packet{};
+            const bool valid=!overflow && decode(lineBuffer,lineLength,packet);
+            const Output result=receiver.receive(valid?lineBuffer:nullptr,valid?lineLength:0,millis(),physicalArm,physicalEstop);
+            printOutput(result,valid,packet.seq);
             lineLength=0; overflow=false;
         }
     }

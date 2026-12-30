@@ -1,2 +1,3 @@
 ultralytics==8.4.255
 ncnn
+pyserial==3.5
