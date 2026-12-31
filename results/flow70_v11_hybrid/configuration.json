@@ -1,0 +1,14 @@
+{
+  "primary_sha256": "e2c0b23f0fdd0f1d83b9f291f27a808c953693e10cd3540bac5f69a8badf020c",
+  "secondary_sha256": "e0851447ec77d171a04a3745b18953f22d785746e92fc882c7bf691189fb58d7",
+  "primary_imgsz": 960,
+  "secondary_imgsz": 960,
+  "burst_frames": 3,
+  "weak_streak": 2,
+  "weak_confidence": 0.3,
+  "policies": {
+    "budget15": 15,
+    "budget8": 8
+  },
+  "source": "all native frames"
+}

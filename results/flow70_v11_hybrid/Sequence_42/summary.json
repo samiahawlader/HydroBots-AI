@@ -1,0 +1,27 @@
+{
+  "video": "Sequence_42.avi",
+  "frames": 185,
+  "expected_frames": 185,
+  "fps": 20.0,
+  "elapsed_seconds": 4.474,
+  "budget15": {
+    "detection_frames": 125,
+    "observed_target_frames": 77,
+    "confirmed_target_frames": 25,
+    "secondary_inference_frames": 24,
+    "longest_observed_run": 16,
+    "unique_track_ids": 5,
+    "motion_commands": 0
+  },
+  "budget8": {
+    "detection_frames": 127,
+    "observed_target_frames": 82,
+    "confirmed_target_frames": 25,
+    "secondary_inference_frames": 35,
+    "longest_observed_run": 16,
+    "unique_track_ids": 4,
+    "motion_commands": 0
+  },
+  "source_crc32": "69f2c537",
+  "source_bytes": 67297000
+}

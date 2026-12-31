@@ -1,0 +1,89 @@
+{
+  "matched_videos": 70,
+  "decoded_frames": 7704,
+  "v9": {
+    "completed_videos": 70,
+    "frames": 7704,
+    "fallback_inference_frames": 2053,
+    "baseline": {
+      "detection_frames": 6576,
+      "observed_target_frames": 5519,
+      "confirmed_target_frames": 3956,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 66
+    },
+    "fallback": {
+      "detection_frames": 7056,
+      "observed_target_frames": 5949,
+      "confirmed_target_frames": 4493,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 67
+    }
+  },
+  "yolo11s": {
+    "completed_videos": 70,
+    "frames": 7704,
+    "fallback_inference_frames": 2471,
+    "baseline": {
+      "detection_frames": 6336,
+      "observed_target_frames": 5255,
+      "confirmed_target_frames": 3450,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 69
+    },
+    "fallback": {
+      "detection_frames": 6961,
+      "observed_target_frames": 5693,
+      "confirmed_target_frames": 4022,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 70
+    }
+  },
+  "hybrid": {
+    "completed_videos": 70,
+    "frames": 7704,
+    "budget15": {
+      "detection_frames": 6694,
+      "observed_target_frames": 5568,
+      "confirmed_target_frames": 3981,
+      "secondary_inference_frames": 464,
+      "motion_commands": 0,
+      "longest_observed_run": 3044,
+      "unique_track_ids": 133,
+      "videos_with_confirmed_target": 67
+    },
+    "budget8": {
+      "detection_frames": 6759,
+      "observed_target_frames": 5641,
+      "confirmed_target_frames": 4003,
+      "secondary_inference_frames": 742,
+      "motion_commands": 0,
+      "longest_observed_run": 3072,
+      "unique_track_ids": 129,
+      "videos_with_confirmed_target": 68
+    }
+  },
+  "policies": {
+    "budget15": {
+      "secondary_rate": 0.060228452751817235,
+      "new_confirmed_video_names": [
+        "Sequence_142.avi"
+      ],
+      "lost_confirmed_video_names": [],
+      "delta_confirmed_frames": 25,
+      "delta_detection_frames": 118,
+      "delta_observed_target_frames": 49
+    },
+    "budget8": {
+      "secondary_rate": 0.09631360332294912,
+      "new_confirmed_video_names": [
+        "Sequence_142.avi",
+        "Sequence_47.avi"
+      ],
+      "lost_confirmed_video_names": [],
+      "delta_confirmed_frames": 47,
+      "delta_detection_frames": 183,
+      "delta_observed_target_frames": 122
+    }
+  }
+}

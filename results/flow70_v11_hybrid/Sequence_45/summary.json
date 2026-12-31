@@ -1,0 +1,27 @@
+{
+  "video": "Sequence_45.avi",
+  "frames": 97,
+  "expected_frames": 97,
+  "fps": 20.0,
+  "elapsed_seconds": 2.332,
+  "budget15": {
+    "detection_frames": 55,
+    "observed_target_frames": 37,
+    "confirmed_target_frames": 4,
+    "secondary_inference_frames": 17,
+    "longest_observed_run": 6,
+    "unique_track_ids": 2,
+    "motion_commands": 0
+  },
+  "budget8": {
+    "detection_frames": 60,
+    "observed_target_frames": 38,
+    "confirmed_target_frames": 3,
+    "secondary_inference_frames": 28,
+    "longest_observed_run": 7,
+    "unique_track_ids": 2,
+    "motion_commands": 0
+  },
+  "source_crc32": "e4170318",
+  "source_bytes": 45745776
+}

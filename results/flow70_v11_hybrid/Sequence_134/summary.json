@@ -1,0 +1,27 @@
+{
+  "video": "Sequence_134.avi",
+  "frames": 153,
+  "expected_frames": 153,
+  "fps": 20.0,
+  "elapsed_seconds": 4.06,
+  "budget15": {
+    "detection_frames": 93,
+    "observed_target_frames": 64,
+    "confirmed_target_frames": 15,
+    "secondary_inference_frames": 28,
+    "longest_observed_run": 23,
+    "unique_track_ids": 5,
+    "motion_commands": 0
+  },
+  "budget8": {
+    "detection_frames": 100,
+    "observed_target_frames": 77,
+    "confirmed_target_frames": 18,
+    "secondary_inference_frames": 45,
+    "longest_observed_run": 23,
+    "unique_track_ids": 3,
+    "motion_commands": 0
+  },
+  "source_crc32": "db54fe34",
+  "source_bytes": 98348676
+}

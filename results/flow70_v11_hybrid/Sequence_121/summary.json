@@ -1,0 +1,27 @@
+{
+  "video": "Sequence_121.avi",
+  "frames": 68,
+  "expected_frames": 68,
+  "fps": 20.0,
+  "elapsed_seconds": 1.391,
+  "budget15": {
+    "detection_frames": 68,
+    "observed_target_frames": 57,
+    "confirmed_target_frames": 53,
+    "secondary_inference_frames": 0,
+    "longest_observed_run": 38,
+    "unique_track_ids": 2,
+    "motion_commands": 0
+  },
+  "budget8": {
+    "detection_frames": 68,
+    "observed_target_frames": 57,
+    "confirmed_target_frames": 53,
+    "secondary_inference_frames": 0,
+    "longest_observed_run": 38,
+    "unique_track_ids": 2,
+    "motion_commands": 0
+  },
+  "source_crc32": "68e8e750",
+  "source_bytes": 25989102
+}

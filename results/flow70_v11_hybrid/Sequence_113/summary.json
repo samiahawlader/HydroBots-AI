@@ -1,0 +1,27 @@
+{
+  "video": "Sequence_113.avi",
+  "frames": 62,
+  "expected_frames": 62,
+  "fps": 20.0,
+  "elapsed_seconds": 1.031,
+  "budget15": {
+    "detection_frames": 62,
+    "observed_target_frames": 61,
+    "confirmed_target_frames": 53,
+    "secondary_inference_frames": 0,
+    "longest_observed_run": 42,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "budget8": {
+    "detection_frames": 62,
+    "observed_target_frames": 61,
+    "confirmed_target_frames": 53,
+    "secondary_inference_frames": 0,
+    "longest_observed_run": 42,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "source_crc32": "fc03a73d",
+  "source_bytes": 28914850
+}
