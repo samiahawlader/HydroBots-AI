@@ -1,0 +1,82 @@
+{
+  "matched_recordings": 70,
+  "decoded_frames": 7704,
+  "v9": {
+    "completed_videos": 70,
+    "frames": 7704,
+    "fallback_inference_frames": 2053,
+    "baseline": {
+      "detection_frames": 6576,
+      "observed_target_frames": 5519,
+      "confirmed_target_frames": 3956,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 66
+    },
+    "fallback": {
+      "detection_frames": 7056,
+      "observed_target_frames": 5949,
+      "confirmed_target_frames": 4493,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 67
+    }
+  },
+  "yolo11s": {
+    "completed_videos": 70,
+    "frames": 7704,
+    "fallback_inference_frames": 2471,
+    "baseline": {
+      "detection_frames": 6336,
+      "observed_target_frames": 5255,
+      "confirmed_target_frames": 3450,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 69
+    },
+    "fallback": {
+      "detection_frames": 6961,
+      "observed_target_frames": 5693,
+      "confirmed_target_frames": 4022,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 70
+    }
+  },
+  "comparison": {
+    "baseline": {
+      "delta": {
+        "detection_frames": -240,
+        "observed_target_frames": -264,
+        "confirmed_target_frames": -506,
+        "motion_commands": 0,
+        "videos_with_confirmed_target": 3
+      },
+      "new_confirmed_target_videos": [
+        "Sequence_110.avi",
+        "Sequence_142.avi",
+        "Sequence_47.avi"
+      ],
+      "lost_confirmed_target_videos": [],
+      "v9_longest_observed_runs_sum": 2984,
+      "yolo11s_longest_observed_runs_sum": 2907,
+      "v9_unique_observed_track_ids_sum": 125,
+      "yolo11s_unique_observed_track_ids_sum": 124
+    },
+    "fallback": {
+      "delta": {
+        "detection_frames": -95,
+        "observed_target_frames": -256,
+        "confirmed_target_frames": -471,
+        "motion_commands": 0,
+        "videos_with_confirmed_target": 3
+      },
+      "new_confirmed_target_videos": [
+        "Sequence_142.avi",
+        "Sequence_20.avi",
+        "Sequence_47.avi"
+      ],
+      "lost_confirmed_target_videos": [],
+      "v9_longest_observed_runs_sum": 3533,
+      "yolo11s_longest_observed_runs_sum": 3340,
+      "v9_unique_observed_track_ids_sum": 126,
+      "yolo11s_unique_observed_track_ids_sum": 136
+    }
+  }
+}

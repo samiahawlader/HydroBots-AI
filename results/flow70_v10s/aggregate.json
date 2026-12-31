@@ -1,0 +1,1843 @@
+{
+  "totals": {
+    "completed_videos": 70,
+    "frames": 7704,
+    "fallback_inference_frames": 2471,
+    "baseline": {
+      "detection_frames": 6336,
+      "observed_target_frames": 5255,
+      "confirmed_target_frames": 3450,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 69
+    },
+    "fallback": {
+      "detection_frames": 6961,
+      "observed_target_frames": 5693,
+      "confirmed_target_frames": 4022,
+      "motion_commands": 0,
+      "videos_with_confirmed_target": 70
+    }
+  },
+  "clips": [
+    {
+      "video": "Sequence_101.avi",
+      "frames": 167,
+      "expected_frames": 167,
+      "fps": 20.0,
+      "fallback_inference_frames": 95,
+      "elapsed_seconds": 3.271,
+      "baseline": {
+        "detection_frames": 83,
+        "observed_target_frames": 67,
+        "confirmed_target_frames": 47,
+        "longest_observed_run": 18,
+        "unique_track_ids": 5,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 105,
+        "observed_target_frames": 84,
+        "confirmed_target_frames": 59,
+        "longest_observed_run": 19,
+        "unique_track_ids": 5,
+        "motion_commands": 0
+      },
+      "source_crc32": "92a59000",
+      "source_bytes": 66174624
+    },
+    {
+      "video": "Sequence_102.avi",
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": 20.0,
+      "fallback_inference_frames": 23,
+      "elapsed_seconds": 1.841,
+      "baseline": {
+        "detection_frames": 39,
+        "observed_target_frames": 26,
+        "confirmed_target_frames": 9,
+        "longest_observed_run": 10,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 48,
+        "observed_target_frames": 26,
+        "confirmed_target_frames": 8,
+        "longest_observed_run": 7,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "5d92f1fe",
+      "source_bytes": 17120864
+    },
+    {
+      "video": "Sequence_103.avi",
+      "frames": 57,
+      "expected_frames": 57,
+      "fps": 20.0,
+      "fallback_inference_frames": 1,
+      "elapsed_seconds": 0.923,
+      "baseline": {
+        "detection_frames": 57,
+        "observed_target_frames": 34,
+        "confirmed_target_frames": 23,
+        "longest_observed_run": 22,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 57,
+        "observed_target_frames": 34,
+        "confirmed_target_frames": 24,
+        "longest_observed_run": 22,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "source_crc32": "db154869",
+      "source_bytes": 23832476
+    },
+    {
+      "video": "Sequence_104.avi",
+      "frames": 108,
+      "expected_frames": 108,
+      "fps": 20.0,
+      "fallback_inference_frames": 48,
+      "elapsed_seconds": 2.172,
+      "baseline": {
+        "detection_frames": 94,
+        "observed_target_frames": 78,
+        "confirmed_target_frames": 30,
+        "longest_observed_run": 26,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 103,
+        "observed_target_frames": 74,
+        "confirmed_target_frames": 33,
+        "longest_observed_run": 29,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "84249470",
+      "source_bytes": 41730418
+    },
+    {
+      "video": "Sequence_105.avi",
+      "frames": 99,
+      "expected_frames": 99,
+      "fps": 20.0,
+      "fallback_inference_frames": 20,
+      "elapsed_seconds": 1.709,
+      "baseline": {
+        "detection_frames": 93,
+        "observed_target_frames": 90,
+        "confirmed_target_frames": 62,
+        "longest_observed_run": 48,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 98,
+        "observed_target_frames": 94,
+        "confirmed_target_frames": 71,
+        "longest_observed_run": 48,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "612c4a61",
+      "source_bytes": 38059628
+    },
+    {
+      "video": "Sequence_106.avi",
+      "frames": 53,
+      "expected_frames": 53,
+      "fps": 20.0,
+      "fallback_inference_frames": 2,
+      "elapsed_seconds": 0.931,
+      "baseline": {
+        "detection_frames": 53,
+        "observed_target_frames": 41,
+        "confirmed_target_frames": 32,
+        "longest_observed_run": 28,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 53,
+        "observed_target_frames": 41,
+        "confirmed_target_frames": 33,
+        "longest_observed_run": 27,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "b0033be8",
+      "source_bytes": 27841526
+    },
+    {
+      "video": "Sequence_107.avi",
+      "frames": 92,
+      "expected_frames": 92,
+      "fps": 20.0,
+      "fallback_inference_frames": 31,
+      "elapsed_seconds": 1.891,
+      "baseline": {
+        "detection_frames": 81,
+        "observed_target_frames": 43,
+        "confirmed_target_frames": 4,
+        "longest_observed_run": 7,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 92,
+        "observed_target_frames": 48,
+        "confirmed_target_frames": 9,
+        "longest_observed_run": 12,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "70fe704b",
+      "source_bytes": 53980820
+    },
+    {
+      "video": "Sequence_108.avi",
+      "frames": 96,
+      "expected_frames": 96,
+      "fps": 20.0,
+      "fallback_inference_frames": 3,
+      "elapsed_seconds": 1.487,
+      "baseline": {
+        "detection_frames": 95,
+        "observed_target_frames": 79,
+        "confirmed_target_frames": 34,
+        "longest_observed_run": 23,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 96,
+        "observed_target_frames": 80,
+        "confirmed_target_frames": 35,
+        "longest_observed_run": 23,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "edfc3b5b",
+      "source_bytes": 34961304
+    },
+    {
+      "video": "Sequence_109.avi",
+      "frames": 150,
+      "expected_frames": 150,
+      "fps": 20.0,
+      "fallback_inference_frames": 36,
+      "elapsed_seconds": 2.642,
+      "baseline": {
+        "detection_frames": 143,
+        "observed_target_frames": 109,
+        "confirmed_target_frames": 49,
+        "longest_observed_run": 25,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 149,
+        "observed_target_frames": 113,
+        "confirmed_target_frames": 70,
+        "longest_observed_run": 25,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "ad26df67",
+      "source_bytes": 55150744
+    },
+    {
+      "video": "Sequence_110.avi",
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": 20.0,
+      "fallback_inference_frames": 44,
+      "elapsed_seconds": 1.106,
+      "baseline": {
+        "detection_frames": 6,
+        "observed_target_frames": 3,
+        "confirmed_target_frames": 1,
+        "longest_observed_run": 3,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 27,
+        "observed_target_frames": 11,
+        "confirmed_target_frames": 1,
+        "longest_observed_run": 4,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "21c9aa15",
+      "source_bytes": 18228872
+    },
+    {
+      "video": "Sequence_111.avi",
+      "frames": 197,
+      "expected_frames": 197,
+      "fps": 20.0,
+      "fallback_inference_frames": 47,
+      "elapsed_seconds": 3.873,
+      "baseline": {
+        "detection_frames": 174,
+        "observed_target_frames": 174,
+        "confirmed_target_frames": 131,
+        "longest_observed_run": 93,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 188,
+        "observed_target_frames": 172,
+        "confirmed_target_frames": 154,
+        "longest_observed_run": 101,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "5c5b9097",
+      "source_bytes": 103663024
+    },
+    {
+      "video": "Sequence_112.avi",
+      "frames": 67,
+      "expected_frames": 67,
+      "fps": 20.0,
+      "fallback_inference_frames": 9,
+      "elapsed_seconds": 1.233,
+      "baseline": {
+        "detection_frames": 60,
+        "observed_target_frames": 38,
+        "confirmed_target_frames": 30,
+        "longest_observed_run": 29,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 61,
+        "observed_target_frames": 46,
+        "confirmed_target_frames": 39,
+        "longest_observed_run": 29,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "327ec381",
+      "source_bytes": 37560080
+    },
+    {
+      "video": "Sequence_113.avi",
+      "frames": 62,
+      "expected_frames": 62,
+      "fps": 20.0,
+      "fallback_inference_frames": 0,
+      "elapsed_seconds": 0.948,
+      "baseline": {
+        "detection_frames": 62,
+        "observed_target_frames": 62,
+        "confirmed_target_frames": 56,
+        "longest_observed_run": 62,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 62,
+        "observed_target_frames": 62,
+        "confirmed_target_frames": 56,
+        "longest_observed_run": 62,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "fc03a73d",
+      "source_bytes": 28914850
+    },
+    {
+      "video": "Sequence_114.avi",
+      "frames": 192,
+      "expected_frames": 192,
+      "fps": 20.0,
+      "fallback_inference_frames": 34,
+      "elapsed_seconds": 3.233,
+      "baseline": {
+        "detection_frames": 181,
+        "observed_target_frames": 175,
+        "confirmed_target_frames": 131,
+        "longest_observed_run": 72,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 192,
+        "observed_target_frames": 187,
+        "confirmed_target_frames": 173,
+        "longest_observed_run": 161,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "020f20e7",
+      "source_bytes": 72715736
+    },
+    {
+      "video": "Sequence_115.avi",
+      "frames": 95,
+      "expected_frames": 95,
+      "fps": 20.0,
+      "fallback_inference_frames": 4,
+      "elapsed_seconds": 1.746,
+      "baseline": {
+        "detection_frames": 95,
+        "observed_target_frames": 94,
+        "confirmed_target_frames": 84,
+        "longest_observed_run": 93,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 95,
+        "observed_target_frames": 94,
+        "confirmed_target_frames": 84,
+        "longest_observed_run": 93,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "4e3aee98",
+      "source_bytes": 45562544
+    },
+    {
+      "video": "Sequence_116.avi",
+      "frames": 179,
+      "expected_frames": 179,
+      "fps": 20.0,
+      "fallback_inference_frames": 5,
+      "elapsed_seconds": 3.28,
+      "baseline": {
+        "detection_frames": 178,
+        "observed_target_frames": 178,
+        "confirmed_target_frames": 167,
+        "longest_observed_run": 176,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 179,
+        "observed_target_frames": 179,
+        "confirmed_target_frames": 175,
+        "longest_observed_run": 179,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "ef204684",
+      "source_bytes": 105072236
+    },
+    {
+      "video": "Sequence_117.avi",
+      "frames": 63,
+      "expected_frames": 63,
+      "fps": 20.0,
+      "fallback_inference_frames": 26,
+      "elapsed_seconds": 6.701,
+      "baseline": {
+        "detection_frames": 50,
+        "observed_target_frames": 41,
+        "confirmed_target_frames": 26,
+        "longest_observed_run": 18,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 56,
+        "observed_target_frames": 53,
+        "confirmed_target_frames": 33,
+        "longest_observed_run": 33,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "63c1719c",
+      "source_bytes": 27958134
+    },
+    {
+      "video": "Sequence_118.avi",
+      "frames": 104,
+      "expected_frames": 104,
+      "fps": 20.0,
+      "fallback_inference_frames": 25,
+      "elapsed_seconds": 1.878,
+      "baseline": {
+        "detection_frames": 87,
+        "observed_target_frames": 85,
+        "confirmed_target_frames": 65,
+        "longest_observed_run": 70,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 95,
+        "observed_target_frames": 88,
+        "confirmed_target_frames": 77,
+        "longest_observed_run": 74,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "d8f3a81c",
+      "source_bytes": 43942930
+    },
+    {
+      "video": "Sequence_119.avi",
+      "frames": 52,
+      "expected_frames": 52,
+      "fps": 20.0,
+      "fallback_inference_frames": 35,
+      "elapsed_seconds": 1.147,
+      "baseline": {
+        "detection_frames": 27,
+        "observed_target_frames": 20,
+        "confirmed_target_frames": 11,
+        "longest_observed_run": 16,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 33,
+        "observed_target_frames": 25,
+        "confirmed_target_frames": 15,
+        "longest_observed_run": 19,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "19225568",
+      "source_bytes": 22990706
+    },
+    {
+      "video": "Sequence_12.avi",
+      "frames": 95,
+      "expected_frames": 95,
+      "fps": 20.0,
+      "fallback_inference_frames": 9,
+      "elapsed_seconds": 1.606,
+      "baseline": {
+        "detection_frames": 91,
+        "observed_target_frames": 91,
+        "confirmed_target_frames": 78,
+        "longest_observed_run": 83,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 92,
+        "observed_target_frames": 91,
+        "confirmed_target_frames": 78,
+        "longest_observed_run": 83,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "247af82c",
+      "source_bytes": 36876872
+    },
+    {
+      "video": "Sequence_120.avi",
+      "frames": 52,
+      "expected_frames": 52,
+      "fps": 20.0,
+      "fallback_inference_frames": 1,
+      "elapsed_seconds": 0.953,
+      "baseline": {
+        "detection_frames": 52,
+        "observed_target_frames": 52,
+        "confirmed_target_frames": 48,
+        "longest_observed_run": 52,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 52,
+        "observed_target_frames": 52,
+        "confirmed_target_frames": 50,
+        "longest_observed_run": 52,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "12b74b1a",
+      "source_bytes": 33323510
+    },
+    {
+      "video": "Sequence_121.avi",
+      "frames": 68,
+      "expected_frames": 68,
+      "fps": 20.0,
+      "fallback_inference_frames": 6,
+      "elapsed_seconds": 1.134,
+      "baseline": {
+        "detection_frames": 66,
+        "observed_target_frames": 51,
+        "confirmed_target_frames": 36,
+        "longest_observed_run": 20,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 66,
+        "observed_target_frames": 51,
+        "confirmed_target_frames": 36,
+        "longest_observed_run": 20,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "68e8e750",
+      "source_bytes": 25989102
+    },
+    {
+      "video": "Sequence_122.avi",
+      "frames": 117,
+      "expected_frames": 117,
+      "fps": 20.0,
+      "fallback_inference_frames": 45,
+      "elapsed_seconds": 2.203,
+      "baseline": {
+        "detection_frames": 92,
+        "observed_target_frames": 86,
+        "confirmed_target_frames": 40,
+        "longest_observed_run": 35,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 102,
+        "observed_target_frames": 98,
+        "confirmed_target_frames": 52,
+        "longest_observed_run": 57,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "79e523dd",
+      "source_bytes": 46521760
+    },
+    {
+      "video": "Sequence_123.avi",
+      "frames": 87,
+      "expected_frames": 87,
+      "fps": 20.0,
+      "fallback_inference_frames": 1,
+      "elapsed_seconds": 1.617,
+      "baseline": {
+        "detection_frames": 87,
+        "observed_target_frames": 87,
+        "confirmed_target_frames": 83,
+        "longest_observed_run": 87,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 87,
+        "observed_target_frames": 87,
+        "confirmed_target_frames": 85,
+        "longest_observed_run": 87,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "05f6ce6d",
+      "source_bytes": 57447228
+    },
+    {
+      "video": "Sequence_124.avi",
+      "frames": 70,
+      "expected_frames": 70,
+      "fps": 20.0,
+      "fallback_inference_frames": 53,
+      "elapsed_seconds": 1.573,
+      "baseline": {
+        "detection_frames": 25,
+        "observed_target_frames": 14,
+        "confirmed_target_frames": 4,
+        "longest_observed_run": 8,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 30,
+        "observed_target_frames": 26,
+        "confirmed_target_frames": 12,
+        "longest_observed_run": 15,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "2053bf5c",
+      "source_bytes": 26347784
+    },
+    {
+      "video": "Sequence_125.avi",
+      "frames": 51,
+      "expected_frames": 51,
+      "fps": 20.0,
+      "fallback_inference_frames": 12,
+      "elapsed_seconds": 0.915,
+      "baseline": {
+        "detection_frames": 47,
+        "observed_target_frames": 26,
+        "confirmed_target_frames": 8,
+        "longest_observed_run": 16,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 50,
+        "observed_target_frames": 27,
+        "confirmed_target_frames": 10,
+        "longest_observed_run": 17,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "8a5eb0bc",
+      "source_bytes": 19403644
+    },
+    {
+      "video": "Sequence_126.avi",
+      "frames": 120,
+      "expected_frames": 120,
+      "fps": 20.0,
+      "fallback_inference_frames": 44,
+      "elapsed_seconds": 2.483,
+      "baseline": {
+        "detection_frames": 102,
+        "observed_target_frames": 97,
+        "confirmed_target_frames": 62,
+        "longest_observed_run": 58,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 115,
+        "observed_target_frames": 101,
+        "confirmed_target_frames": 68,
+        "longest_observed_run": 75,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "602c4d8e",
+      "source_bytes": 69152012
+    },
+    {
+      "video": "Sequence_127.avi",
+      "frames": 54,
+      "expected_frames": 54,
+      "fps": 20.0,
+      "fallback_inference_frames": 3,
+      "elapsed_seconds": 0.981,
+      "baseline": {
+        "detection_frames": 54,
+        "observed_target_frames": 45,
+        "confirmed_target_frames": 38,
+        "longest_observed_run": 37,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 54,
+        "observed_target_frames": 45,
+        "confirmed_target_frames": 38,
+        "longest_observed_run": 37,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "07059742",
+      "source_bytes": 20344690
+    },
+    {
+      "video": "Sequence_128.avi",
+      "frames": 151,
+      "expected_frames": 151,
+      "fps": 20.0,
+      "fallback_inference_frames": 2,
+      "elapsed_seconds": 2.32,
+      "baseline": {
+        "detection_frames": 151,
+        "observed_target_frames": 118,
+        "confirmed_target_frames": 90,
+        "longest_observed_run": 47,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 151,
+        "observed_target_frames": 119,
+        "confirmed_target_frames": 92,
+        "longest_observed_run": 75,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "source_crc32": "2eba2352",
+      "source_bytes": 49666840
+    },
+    {
+      "video": "Sequence_129.avi",
+      "frames": 103,
+      "expected_frames": 103,
+      "fps": 20.0,
+      "fallback_inference_frames": 2,
+      "elapsed_seconds": 1.678,
+      "baseline": {
+        "detection_frames": 101,
+        "observed_target_frames": 101,
+        "confirmed_target_frames": 97,
+        "longest_observed_run": 101,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 102,
+        "observed_target_frames": 102,
+        "confirmed_target_frames": 97,
+        "longest_observed_run": 101,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "e378d6ab",
+      "source_bytes": 40541144
+    },
+    {
+      "video": "Sequence_130.avi",
+      "frames": 123,
+      "expected_frames": 123,
+      "fps": 20.0,
+      "fallback_inference_frames": 3,
+      "elapsed_seconds": 2.048,
+      "baseline": {
+        "detection_frames": 123,
+        "observed_target_frames": 74,
+        "confirmed_target_frames": 29,
+        "longest_observed_run": 19,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 123,
+        "observed_target_frames": 76,
+        "confirmed_target_frames": 30,
+        "longest_observed_run": 19,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "source_crc32": "2e04aaa3",
+      "source_bytes": 38336836
+    },
+    {
+      "video": "Sequence_131.avi",
+      "frames": 86,
+      "expected_frames": 86,
+      "fps": 20.0,
+      "fallback_inference_frames": 4,
+      "elapsed_seconds": 1.519,
+      "baseline": {
+        "detection_frames": 86,
+        "observed_target_frames": 86,
+        "confirmed_target_frames": 78,
+        "longest_observed_run": 86,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 86,
+        "observed_target_frames": 86,
+        "confirmed_target_frames": 82,
+        "longest_observed_run": 86,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "965debfd",
+      "source_bytes": 38039378
+    },
+    {
+      "video": "Sequence_132.avi",
+      "frames": 146,
+      "expected_frames": 146,
+      "fps": 20.0,
+      "fallback_inference_frames": 14,
+      "elapsed_seconds": 13.39,
+      "baseline": {
+        "detection_frames": 144,
+        "observed_target_frames": 124,
+        "confirmed_target_frames": 105,
+        "longest_observed_run": 79,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 146,
+        "observed_target_frames": 125,
+        "confirmed_target_frames": 115,
+        "longest_observed_run": 79,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "8a5e906c",
+      "source_bytes": 55734138
+    },
+    {
+      "video": "Sequence_133.avi",
+      "frames": 78,
+      "expected_frames": 78,
+      "fps": 20.0,
+      "fallback_inference_frames": 16,
+      "elapsed_seconds": 1.52,
+      "baseline": {
+        "detection_frames": 70,
+        "observed_target_frames": 57,
+        "confirmed_target_frames": 33,
+        "longest_observed_run": 26,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 77,
+        "observed_target_frames": 61,
+        "confirmed_target_frames": 42,
+        "longest_observed_run": 37,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "63258fd4",
+      "source_bytes": 44795450
+    },
+    {
+      "video": "Sequence_134.avi",
+      "frames": 153,
+      "expected_frames": 153,
+      "fps": 20.0,
+      "fallback_inference_frames": 68,
+      "elapsed_seconds": 3.349,
+      "baseline": {
+        "detection_frames": 106,
+        "observed_target_frames": 68,
+        "confirmed_target_frames": 50,
+        "longest_observed_run": 54,
+        "unique_track_ids": 4,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 125,
+        "observed_target_frames": 89,
+        "confirmed_target_frames": 60,
+        "longest_observed_run": 58,
+        "unique_track_ids": 4,
+        "motion_commands": 0
+      },
+      "source_crc32": "db54fe34",
+      "source_bytes": 98348676
+    },
+    {
+      "video": "Sequence_135.avi",
+      "frames": 62,
+      "expected_frames": 62,
+      "fps": 20.0,
+      "fallback_inference_frames": 5,
+      "elapsed_seconds": 1.01,
+      "baseline": {
+        "detection_frames": 61,
+        "observed_target_frames": 60,
+        "confirmed_target_frames": 51,
+        "longest_observed_run": 41,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 62,
+        "observed_target_frames": 62,
+        "confirmed_target_frames": 54,
+        "longest_observed_run": 62,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "09f81cb8",
+      "source_bytes": 21347086
+    },
+    {
+      "video": "Sequence_136.avi",
+      "frames": 58,
+      "expected_frames": 58,
+      "fps": 20.0,
+      "fallback_inference_frames": 34,
+      "elapsed_seconds": 1.216,
+      "baseline": {
+        "detection_frames": 34,
+        "observed_target_frames": 30,
+        "confirmed_target_frames": 17,
+        "longest_observed_run": 16,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 38,
+        "observed_target_frames": 33,
+        "confirmed_target_frames": 20,
+        "longest_observed_run": 16,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "cb1f48b0",
+      "source_bytes": 24077960
+    },
+    {
+      "video": "Sequence_137.avi",
+      "frames": 102,
+      "expected_frames": 102,
+      "fps": 20.0,
+      "fallback_inference_frames": 53,
+      "elapsed_seconds": 2.161,
+      "baseline": {
+        "detection_frames": 81,
+        "observed_target_frames": 54,
+        "confirmed_target_frames": 11,
+        "longest_observed_run": 17,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 89,
+        "observed_target_frames": 72,
+        "confirmed_target_frames": 27,
+        "longest_observed_run": 47,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "384aad3a",
+      "source_bytes": 54788294
+    },
+    {
+      "video": "Sequence_138.avi",
+      "frames": 77,
+      "expected_frames": 77,
+      "fps": 20.0,
+      "fallback_inference_frames": 26,
+      "elapsed_seconds": 1.637,
+      "baseline": {
+        "detection_frames": 61,
+        "observed_target_frames": 60,
+        "confirmed_target_frames": 42,
+        "longest_observed_run": 40,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 72,
+        "observed_target_frames": 65,
+        "confirmed_target_frames": 61,
+        "longest_observed_run": 62,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "a067a120",
+      "source_bytes": 52824692
+    },
+    {
+      "video": "Sequence_139.avi",
+      "frames": 100,
+      "expected_frames": 100,
+      "fps": 20.0,
+      "fallback_inference_frames": 30,
+      "elapsed_seconds": 1.841,
+      "baseline": {
+        "detection_frames": 90,
+        "observed_target_frames": 85,
+        "confirmed_target_frames": 44,
+        "longest_observed_run": 41,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 98,
+        "observed_target_frames": 96,
+        "confirmed_target_frames": 73,
+        "longest_observed_run": 76,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "3d37e308",
+      "source_bytes": 38049364
+    },
+    {
+      "video": "Sequence_140.avi",
+      "frames": 334,
+      "expected_frames": 334,
+      "fps": 20.0,
+      "fallback_inference_frames": 59,
+      "elapsed_seconds": 31.095,
+      "baseline": {
+        "detection_frames": 321,
+        "observed_target_frames": 295,
+        "confirmed_target_frames": 165,
+        "longest_observed_run": 72,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 332,
+        "observed_target_frames": 312,
+        "confirmed_target_frames": 239,
+        "longest_observed_run": 97,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "947f285f",
+      "source_bytes": 158990150
+    },
+    {
+      "video": "Sequence_141.avi",
+      "frames": 103,
+      "expected_frames": 103,
+      "fps": 20.0,
+      "fallback_inference_frames": 35,
+      "elapsed_seconds": 2.209,
+      "baseline": {
+        "detection_frames": 101,
+        "observed_target_frames": 91,
+        "confirmed_target_frames": 31,
+        "longest_observed_run": 26,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 103,
+        "observed_target_frames": 99,
+        "confirmed_target_frames": 57,
+        "longest_observed_run": 48,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "07395ce8",
+      "source_bytes": 54196382
+    },
+    {
+      "video": "Sequence_142.avi",
+      "frames": 45,
+      "expected_frames": 45,
+      "fps": 20.0,
+      "fallback_inference_frames": 28,
+      "elapsed_seconds": 1.172,
+      "baseline": {
+        "detection_frames": 22,
+        "observed_target_frames": 20,
+        "confirmed_target_frames": 8,
+        "longest_observed_run": 10,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 28,
+        "observed_target_frames": 24,
+        "confirmed_target_frames": 15,
+        "longest_observed_run": 12,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "c39b97a9",
+      "source_bytes": 33095428
+    },
+    {
+      "video": "Sequence_19.avi",
+      "frames": 129,
+      "expected_frames": 129,
+      "fps": 20.0,
+      "fallback_inference_frames": 57,
+      "elapsed_seconds": 2.77,
+      "baseline": {
+        "detection_frames": 106,
+        "observed_target_frames": 99,
+        "confirmed_target_frames": 45,
+        "longest_observed_run": 40,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 120,
+        "observed_target_frames": 117,
+        "confirmed_target_frames": 75,
+        "longest_observed_run": 73,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "ac42d2ad",
+      "source_bytes": 69385224
+    },
+    {
+      "video": "Sequence_20.avi",
+      "frames": 50,
+      "expected_frames": 50,
+      "fps": 20.0,
+      "fallback_inference_frames": 50,
+      "elapsed_seconds": 1.339,
+      "baseline": {
+        "detection_frames": 21,
+        "observed_target_frames": 0,
+        "confirmed_target_frames": 0,
+        "longest_observed_run": 0,
+        "unique_track_ids": 0,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 40,
+        "observed_target_frames": 11,
+        "confirmed_target_frames": 1,
+        "longest_observed_run": 4,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "source_crc32": "e0d2d95b",
+      "source_bytes": 35240930
+    },
+    {
+      "video": "Sequence_21.avi",
+      "frames": 127,
+      "expected_frames": 127,
+      "fps": 20.0,
+      "fallback_inference_frames": 9,
+      "elapsed_seconds": 2.012,
+      "baseline": {
+        "detection_frames": 127,
+        "observed_target_frames": 111,
+        "confirmed_target_frames": 91,
+        "longest_observed_run": 51,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 127,
+        "observed_target_frames": 112,
+        "confirmed_target_frames": 97,
+        "longest_observed_run": 51,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "00551e1d",
+      "source_bytes": 43922450
+    },
+    {
+      "video": "Sequence_23.avi",
+      "frames": 78,
+      "expected_frames": 78,
+      "fps": 20.0,
+      "fallback_inference_frames": 5,
+      "elapsed_seconds": 1.351,
+      "baseline": {
+        "detection_frames": 75,
+        "observed_target_frames": 73,
+        "confirmed_target_frames": 63,
+        "longest_observed_run": 52,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 77,
+        "observed_target_frames": 75,
+        "confirmed_target_frames": 66,
+        "longest_observed_run": 52,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "c9f975f0",
+      "source_bytes": 38079728
+    },
+    {
+      "video": "Sequence_24.avi",
+      "frames": 37,
+      "expected_frames": 37,
+      "fps": 20.0,
+      "fallback_inference_frames": 5,
+      "elapsed_seconds": 0.612,
+      "baseline": {
+        "detection_frames": 35,
+        "observed_target_frames": 22,
+        "confirmed_target_frames": 1,
+        "longest_observed_run": 6,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 37,
+        "observed_target_frames": 26,
+        "confirmed_target_frames": 2,
+        "longest_observed_run": 6,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "fc1fa19f",
+      "source_bytes": 17140072
+    },
+    {
+      "video": "Sequence_25.avi",
+      "frames": 193,
+      "expected_frames": 193,
+      "fps": 20.0,
+      "fallback_inference_frames": 0,
+      "elapsed_seconds": 3.494,
+      "baseline": {
+        "detection_frames": 193,
+        "observed_target_frames": 169,
+        "confirmed_target_frames": 159,
+        "longest_observed_run": 141,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 193,
+        "observed_target_frames": 169,
+        "confirmed_target_frames": 159,
+        "longest_observed_run": 141,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "8d406285",
+      "source_bytes": 123009480
+    },
+    {
+      "video": "Sequence_26.avi",
+      "frames": 64,
+      "expected_frames": 64,
+      "fps": 20.0,
+      "fallback_inference_frames": 40,
+      "elapsed_seconds": 1.518,
+      "baseline": {
+        "detection_frames": 53,
+        "observed_target_frames": 28,
+        "confirmed_target_frames": 4,
+        "longest_observed_run": 8,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 64,
+        "observed_target_frames": 23,
+        "confirmed_target_frames": 7,
+        "longest_observed_run": 14,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "1471a1dd",
+      "source_bytes": 39648778
+    },
+    {
+      "video": "Sequence_3.avi",
+      "frames": 40,
+      "expected_frames": 40,
+      "fps": 20.0,
+      "fallback_inference_frames": 16,
+      "elapsed_seconds": 0.78,
+      "baseline": {
+        "detection_frames": 31,
+        "observed_target_frames": 31,
+        "confirmed_target_frames": 17,
+        "longest_observed_run": 23,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 37,
+        "observed_target_frames": 35,
+        "confirmed_target_frames": 26,
+        "longest_observed_run": 26,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "0195b8f8",
+      "source_bytes": 18722670
+    },
+    {
+      "video": "Sequence_30.avi",
+      "frames": 238,
+      "expected_frames": 238,
+      "fps": 20.0,
+      "fallback_inference_frames": 83,
+      "elapsed_seconds": 26.586,
+      "baseline": {
+        "detection_frames": 175,
+        "observed_target_frames": 127,
+        "confirmed_target_frames": 101,
+        "longest_observed_run": 35,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 188,
+        "observed_target_frames": 137,
+        "confirmed_target_frames": 115,
+        "longest_observed_run": 71,
+        "unique_track_ids": 4,
+        "motion_commands": 0
+      },
+      "source_crc32": "b6f89b13",
+      "source_bytes": 132926322
+    },
+    {
+      "video": "Sequence_31.avi",
+      "frames": 142,
+      "expected_frames": 142,
+      "fps": 20.0,
+      "fallback_inference_frames": 60,
+      "elapsed_seconds": 2.99,
+      "baseline": {
+        "detection_frames": 104,
+        "observed_target_frames": 69,
+        "confirmed_target_frames": 34,
+        "longest_observed_run": 25,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 117,
+        "observed_target_frames": 87,
+        "confirmed_target_frames": 41,
+        "longest_observed_run": 29,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "source_crc32": "5bd86ab8",
+      "source_bytes": 55724826
+    },
+    {
+      "video": "Sequence_32.avi",
+      "frames": 70,
+      "expected_frames": 70,
+      "fps": 20.0,
+      "fallback_inference_frames": 5,
+      "elapsed_seconds": 1.155,
+      "baseline": {
+        "detection_frames": 69,
+        "observed_target_frames": 69,
+        "confirmed_target_frames": 57,
+        "longest_observed_run": 67,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 69,
+        "observed_target_frames": 69,
+        "confirmed_target_frames": 63,
+        "longest_observed_run": 67,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "47187c68",
+      "source_bytes": 25346184
+    },
+    {
+      "video": "Sequence_33.avi",
+      "frames": 171,
+      "expected_frames": 171,
+      "fps": 20.0,
+      "fallback_inference_frames": 37,
+      "elapsed_seconds": 3.017,
+      "baseline": {
+        "detection_frames": 149,
+        "observed_target_frames": 135,
+        "confirmed_target_frames": 88,
+        "longest_observed_run": 70,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 158,
+        "observed_target_frames": 141,
+        "confirmed_target_frames": 97,
+        "longest_observed_run": 70,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "a0f4ece2",
+      "source_bytes": 79203700
+    },
+    {
+      "video": "Sequence_35.avi",
+      "frames": 101,
+      "expected_frames": 101,
+      "fps": 20.0,
+      "fallback_inference_frames": 62,
+      "elapsed_seconds": 2.166,
+      "baseline": {
+        "detection_frames": 87,
+        "observed_target_frames": 54,
+        "confirmed_target_frames": 2,
+        "longest_observed_run": 9,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 95,
+        "observed_target_frames": 65,
+        "confirmed_target_frames": 18,
+        "longest_observed_run": 23,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "5d4836f9",
+      "source_bytes": 45668592
+    },
+    {
+      "video": "Sequence_38.avi",
+      "frames": 32,
+      "expected_frames": 32,
+      "fps": 20.0,
+      "fallback_inference_frames": 4,
+      "elapsed_seconds": 0.604,
+      "baseline": {
+        "detection_frames": 29,
+        "observed_target_frames": 29,
+        "confirmed_target_frames": 25,
+        "longest_observed_run": 29,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 30,
+        "observed_target_frames": 29,
+        "confirmed_target_frames": 27,
+        "longest_observed_run": 29,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "e01e4bbc",
+      "source_bytes": 19094954
+    },
+    {
+      "video": "Sequence_39.avi",
+      "frames": 73,
+      "expected_frames": 73,
+      "fps": 20.0,
+      "fallback_inference_frames": 27,
+      "elapsed_seconds": 1.384,
+      "baseline": {
+        "detection_frames": 64,
+        "observed_target_frames": 62,
+        "confirmed_target_frames": 36,
+        "longest_observed_run": 28,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 71,
+        "observed_target_frames": 70,
+        "confirmed_target_frames": 52,
+        "longest_observed_run": 32,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "11a966a1",
+      "source_bytes": 25803318
+    },
+    {
+      "video": "Sequence_4.avi",
+      "frames": 162,
+      "expected_frames": 162,
+      "fps": 20.0,
+      "fallback_inference_frames": 33,
+      "elapsed_seconds": 14.19,
+      "baseline": {
+        "detection_frames": 145,
+        "observed_target_frames": 113,
+        "confirmed_target_frames": 78,
+        "longest_observed_run": 47,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 153,
+        "observed_target_frames": 104,
+        "confirmed_target_frames": 76,
+        "longest_observed_run": 34,
+        "unique_track_ids": 5,
+        "motion_commands": 0
+      },
+      "source_crc32": "4625f6fb",
+      "source_bytes": 47398478
+    },
+    {
+      "video": "Sequence_40.avi",
+      "frames": 163,
+      "expected_frames": 163,
+      "fps": 20.0,
+      "fallback_inference_frames": 63,
+      "elapsed_seconds": 3.048,
+      "baseline": {
+        "detection_frames": 147,
+        "observed_target_frames": 127,
+        "confirmed_target_frames": 80,
+        "longest_observed_run": 50,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 160,
+        "observed_target_frames": 152,
+        "confirmed_target_frames": 99,
+        "longest_observed_run": 68,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "source_crc32": "fb47ddf1",
+      "source_bytes": 55551264
+    },
+    {
+      "video": "Sequence_42.avi",
+      "frames": 185,
+      "expected_frames": 185,
+      "fps": 20.0,
+      "fallback_inference_frames": 139,
+      "elapsed_seconds": 3.958,
+      "baseline": {
+        "detection_frames": 81,
+        "observed_target_frames": 60,
+        "confirmed_target_frames": 19,
+        "longest_observed_run": 16,
+        "unique_track_ids": 6,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 109,
+        "observed_target_frames": 67,
+        "confirmed_target_frames": 24,
+        "longest_observed_run": 15,
+        "unique_track_ids": 6,
+        "motion_commands": 0
+      },
+      "source_crc32": "69f2c537",
+      "source_bytes": 67297000
+    },
+    {
+      "video": "Sequence_44.avi",
+      "frames": 95,
+      "expected_frames": 95,
+      "fps": 20.0,
+      "fallback_inference_frames": 3,
+      "elapsed_seconds": 1.917,
+      "baseline": {
+        "detection_frames": 95,
+        "observed_target_frames": 82,
+        "confirmed_target_frames": 68,
+        "longest_observed_run": 72,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 95,
+        "observed_target_frames": 82,
+        "confirmed_target_frames": 68,
+        "longest_observed_run": 72,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "cc9025d3",
+      "source_bytes": 67427442
+    },
+    {
+      "video": "Sequence_45.avi",
+      "frames": 97,
+      "expected_frames": 97,
+      "fps": 20.0,
+      "fallback_inference_frames": 66,
+      "elapsed_seconds": 2.106,
+      "baseline": {
+        "detection_frames": 70,
+        "observed_target_frames": 33,
+        "confirmed_target_frames": 3,
+        "longest_observed_run": 9,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 82,
+        "observed_target_frames": 60,
+        "confirmed_target_frames": 17,
+        "longest_observed_run": 17,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "e4170318",
+      "source_bytes": 45745776
+    },
+    {
+      "video": "Sequence_46.avi",
+      "frames": 106,
+      "expected_frames": 106,
+      "fps": 20.0,
+      "fallback_inference_frames": 41,
+      "elapsed_seconds": 2.164,
+      "baseline": {
+        "detection_frames": 80,
+        "observed_target_frames": 54,
+        "confirmed_target_frames": 34,
+        "longest_observed_run": 23,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 87,
+        "observed_target_frames": 52,
+        "confirmed_target_frames": 38,
+        "longest_observed_run": 23,
+        "unique_track_ids": 4,
+        "motion_commands": 0
+      },
+      "source_crc32": "75a6cdde",
+      "source_bytes": 49309922
+    },
+    {
+      "video": "Sequence_47.avi",
+      "frames": 74,
+      "expected_frames": 74,
+      "fps": 20.0,
+      "fallback_inference_frames": 52,
+      "elapsed_seconds": 1.853,
+      "baseline": {
+        "detection_frames": 39,
+        "observed_target_frames": 19,
+        "confirmed_target_frames": 4,
+        "longest_observed_run": 6,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 55,
+        "observed_target_frames": 20,
+        "confirmed_target_frames": 5,
+        "longest_observed_run": 6,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "source_crc32": "ffd96b82",
+      "source_bytes": 43220422
+    },
+    {
+      "video": "Sequence_54.avi",
+      "frames": 259,
+      "expected_frames": 259,
+      "fps": 20.0,
+      "fallback_inference_frames": 221,
+      "elapsed_seconds": 5.909,
+      "baseline": {
+        "detection_frames": 87,
+        "observed_target_frames": 35,
+        "confirmed_target_frames": 1,
+        "longest_observed_run": 5,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 138,
+        "observed_target_frames": 76,
+        "confirmed_target_frames": 6,
+        "longest_observed_run": 9,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "source_crc32": "d335e28b",
+      "source_bytes": 160458526
+    },
+    {
+      "video": "Sequence_8.avi",
+      "frames": 183,
+      "expected_frames": 183,
+      "fps": 20.0,
+      "fallback_inference_frames": 24,
+      "elapsed_seconds": 3.089,
+      "baseline": {
+        "detection_frames": 177,
+        "observed_target_frames": 170,
+        "confirmed_target_frames": 130,
+        "longest_observed_run": 135,
+        "unique_track_ids": 1,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 179,
+        "observed_target_frames": 131,
+        "confirmed_target_frames": 70,
+        "longest_observed_run": 41,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "source_crc32": "7e324f56",
+      "source_bytes": 60674832
+    },
+    {
+      "video": "Sequence_82.avi",
+      "frames": 231,
+      "expected_frames": 231,
+      "fps": 20.0,
+      "fallback_inference_frames": 134,
+      "elapsed_seconds": 26.196,
+      "baseline": {
+        "detection_frames": 158,
+        "observed_target_frames": 118,
+        "confirmed_target_frames": 65,
+        "longest_observed_run": 32,
+        "unique_track_ids": 4,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 208,
+        "observed_target_frames": 156,
+        "confirmed_target_frames": 84,
+        "longest_observed_run": 40,
+        "unique_track_ids": 4,
+        "motion_commands": 0
+      },
+      "source_crc32": "7b34bac3",
+      "source_bytes": 142508982
+    },
+    {
+      "video": "Sequence_85.avi",
+      "frames": 129,
+      "expected_frames": 129,
+      "fps": 20.0,
+      "fallback_inference_frames": 98,
+      "elapsed_seconds": 2.728,
+      "baseline": {
+        "detection_frames": 60,
+        "observed_target_frames": 32,
+        "confirmed_target_frames": 4,
+        "longest_observed_run": 12,
+        "unique_track_ids": 2,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 108,
+        "observed_target_frames": 62,
+        "confirmed_target_frames": 32,
+        "longest_observed_run": 17,
+        "unique_track_ids": 4,
+        "motion_commands": 0
+      },
+      "source_crc32": "8d303da2",
+      "source_bytes": 65810058
+    },
+    {
+      "video": "Sequence_9.avi",
+      "frames": 111,
+      "expected_frames": 111,
+      "fps": 20.0,
+      "fallback_inference_frames": 96,
+      "elapsed_seconds": 2.804,
+      "baseline": {
+        "detection_frames": 53,
+        "observed_target_frames": 25,
+        "confirmed_target_frames": 1,
+        "longest_observed_run": 6,
+        "unique_track_ids": 4,
+        "motion_commands": 0
+      },
+      "fallback": {
+        "detection_frames": 95,
+        "observed_target_frames": 55,
+        "confirmed_target_frames": 15,
+        "longest_observed_run": 25,
+        "unique_track_ids": 3,
+        "motion_commands": 0
+      },
+      "source_crc32": "1f5334e0",
+      "source_bytes": 76652542
+    }
+  ]
+}

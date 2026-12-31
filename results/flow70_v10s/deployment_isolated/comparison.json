@@ -1,0 +1,66 @@
+{
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cpu_affinity_count": 32,
+  "cgroup_cpu_max": null,
+  "source_sha256": "0fdc8e9222776bc164d22deaf8618d128bb0c02d394673578c17cca8ff94ee08",
+  "note": "Sequential disarmed CPU replay after GPU evaluation, MangoLab x86_64 proxy. Physical Raspberry Pi 5 testing pending.",
+  "models": {
+    "v9_pytorch": {
+      "model": "HydroBots/experiments/potato_v9/selected_bottle_mango_v9.pt",
+      "source": "HydroBots/videos/original/Sequence_85.avi",
+      "device": "cpu",
+      "imgsz": 960,
+      "frames": 129,
+      "observed_frames": 58,
+      "confirmed_frames": 23,
+      "median_processing_ms": 194.059,
+      "approximate_fps": 5.666307770995817,
+      "motion_frames": 0,
+      "p95_processing_ms": 206.119,
+      "measured_torch_threads": 8
+    },
+    "yolo11s_pytorch": {
+      "model": "HydroBots/experiments/capacity_v10/yolo11s_candidate.pt",
+      "source": "HydroBots/videos/original/Sequence_85.avi",
+      "device": "cpu",
+      "imgsz": 960,
+      "frames": 129,
+      "observed_frames": 32,
+      "confirmed_frames": 4,
+      "median_processing_ms": 393.49199999999996,
+      "approximate_fps": 2.6607402004626612,
+      "motion_frames": 0,
+      "p95_processing_ms": 483.209,
+      "measured_torch_threads": 8
+    },
+    "v9_ncnn": {
+      "model": "HydroBots/experiments/potato_v9/selected_bottle_mango_v9_ncnn_model",
+      "source": "HydroBots/videos/original/Sequence_85.avi",
+      "device": "cpu",
+      "imgsz": 960,
+      "frames": 129,
+      "observed_frames": 58,
+      "confirmed_frames": 25,
+      "median_processing_ms": 502.933,
+      "approximate_fps": 1.9511590143683655,
+      "motion_frames": 0,
+      "p95_processing_ms": 590.33,
+      "measured_torch_threads": 8
+    },
+    "yolo11s_ncnn": {
+      "model": "HydroBots/experiments/flow70_v10s/deployment/yolo11s_ncnn_model",
+      "source": "HydroBots/videos/original/Sequence_85.avi",
+      "device": "cpu",
+      "imgsz": 960,
+      "frames": 129,
+      "observed_frames": 22,
+      "confirmed_frames": 7,
+      "median_processing_ms": 910.337,
+      "approximate_fps": 1.0683122235950775,
+      "motion_frames": 0,
+      "p95_processing_ms": 998.224,
+      "measured_torch_threads": 8
+    }
+  }
+}

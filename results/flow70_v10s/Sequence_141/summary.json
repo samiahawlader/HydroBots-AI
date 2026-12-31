@@ -1,0 +1,26 @@
+{
+  "video": "Sequence_141.avi",
+  "frames": 103,
+  "expected_frames": 103,
+  "fps": 20.0,
+  "fallback_inference_frames": 35,
+  "elapsed_seconds": 2.209,
+  "baseline": {
+    "detection_frames": 101,
+    "observed_target_frames": 91,
+    "confirmed_target_frames": 31,
+    "longest_observed_run": 26,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "fallback": {
+    "detection_frames": 103,
+    "observed_target_frames": 99,
+    "confirmed_target_frames": 57,
+    "longest_observed_run": 48,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "source_crc32": "07395ce8",
+  "source_bytes": 54196382
+}

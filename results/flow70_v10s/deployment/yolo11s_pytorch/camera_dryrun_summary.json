@@ -1,0 +1,12 @@
+{
+  "model": "HydroBots/experiments/capacity_v10/yolo11s_candidate.pt",
+  "source": "HydroBots/videos/original/Sequence_85.avi",
+  "device": "cpu",
+  "imgsz": 960,
+  "frames": 129,
+  "observed_frames": 32,
+  "confirmed_frames": 4,
+  "median_processing_ms": 303.82050000000004,
+  "approximate_fps": 3.075851187147594,
+  "motion_frames": 0
+}

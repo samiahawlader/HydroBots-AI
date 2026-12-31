@@ -1,0 +1,26 @@
+{
+  "video": "Sequence_135.avi",
+  "frames": 62,
+  "expected_frames": 62,
+  "fps": 20.0,
+  "fallback_inference_frames": 5,
+  "elapsed_seconds": 1.01,
+  "baseline": {
+    "detection_frames": 61,
+    "observed_target_frames": 60,
+    "confirmed_target_frames": 51,
+    "longest_observed_run": 41,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "fallback": {
+    "detection_frames": 62,
+    "observed_target_frames": 62,
+    "confirmed_target_frames": 54,
+    "longest_observed_run": 62,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "source_crc32": "09f81cb8",
+  "source_bytes": 21347086
+}

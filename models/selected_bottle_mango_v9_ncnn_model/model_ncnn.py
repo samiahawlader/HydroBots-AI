@@ -1,3 +1,4 @@
+from pathlib import Path
 import numpy as np
 import ncnn
 import torch
@@ -8,8 +9,8 @@ def test_inference():
     out = []
 
     with ncnn.Net() as net:
-        net.load_param("HydroBots/experiments/potato_v9/selected_bottle_mango_v9_ncnn_model/model.ncnn.param")
-        net.load_model("HydroBots/experiments/potato_v9/selected_bottle_mango_v9_ncnn_model/model.ncnn.bin")
+        net.load_param(str(Path(__file__).resolve().parent / "model.ncnn.param"))
+        net.load_model(str(Path(__file__).resolve().parent / "model.ncnn.bin"))
 
         with net.create_extractor() as ex:
             ex.input("in0", ncnn.Mat(in0.squeeze(0).numpy()).clone())

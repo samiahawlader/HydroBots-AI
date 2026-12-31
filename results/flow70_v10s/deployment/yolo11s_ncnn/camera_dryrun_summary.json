@@ -1,0 +1,12 @@
+{
+  "model": "HydroBots/experiments/flow70_v10s/deployment/yolo11s_ncnn_model",
+  "source": "HydroBots/videos/original/Sequence_85.avi",
+  "device": "cpu",
+  "imgsz": 960,
+  "frames": 129,
+  "observed_frames": 22,
+  "confirmed_frames": 7,
+  "median_processing_ms": 986.113,
+  "approximate_fps": 1.013468417271836,
+  "motion_frames": 0
+}
