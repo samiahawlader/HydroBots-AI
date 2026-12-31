@@ -13,7 +13,7 @@ The AI model, controller simulations and software deployment preparation have be
 | NCNN deployment export | 81.16% mAP50, 39.37% mAP50–95 (V9, same test) |
 | V9 disarmed deployment replay | PyTorch and NCNN each decoded 129 frames with zero motion commands |
 | FloW video replay | V9: 70/70 recordings, 7,704 frames; confirmed targets in 66 videos at 960 pixels and 67 with fallback |
-| Multi-domain validation | Seven candidates evaluated on 1,162 labelled images; V9 selected |
+| Multi-domain validation | YOLO11n, YOLO11s and YOLO11m compared on 1,162 validation and 1,287 held-out images; V9 remains selected for deployment |
 | PoTATO low-angle freshwater benchmark | 90.01% mAP50, 53.58% mAP50–95 on 978 held-out images (V9) |
 | Controller simulation | 26/26 checks passed |
 | Closed-loop simulation | 9/9 scenarios passed; 7 simulated collections and 2 controlled fault stops |
@@ -22,6 +22,8 @@ The AI model, controller simulations and software deployment preparation have be
 | USB serial readiness | Nine simulated serial tests passed; real board bench ready |
 
 V9 combines 85% of V8's fine-tuned model weights with 15% of V4's weights. It was selected using equal-weight mean validation mAP50–95 across RF100-VL Floating Waste, FloatingWaste-I and PoTATO, subject to retaining each earlier validation domain within one percentage point of V4. Four additional replay-training epochs were also evaluated. See [the V9 report](docs/PoTATO_v9_Validation_Report.md) for validation and independent test comparisons. V4 and V8 remain available for comparative testing. V9 decoded all 70 FloW recordings, and source CRC, byte counts and frame counts match the V4 replay. At 960 pixels, confirmed-target frames increased from 1,240 to 3,956 and confirmed-target videos increased from 55 to 66. The optional 1280-pixel fallback confirms targets in 67 videos and 4,493 frames. Video metrics measure predicted tracking continuity without ground-truth bottle identities. The 960-pixel policy remains the deployment default. Autonomous collection and regional field performance require physical validation.
+
+The V10 capacity experiment compared larger YOLO11s and YOLO11m models against V9. YOLO11s achieved the highest equal-weight validation mean (47.57% mAP50–95) and improved PoTATO and the regional test. V9 remains selected under the per-domain preservation rule. See [the V10 capacity comparison](docs/YOLO11_Capacity_V10_Report.md).
 
 ## Repository map
 
@@ -115,6 +117,7 @@ See [PoTATO full validation](docs/PoTATO_v8_Validation_Report.md), [acquisition 
 - [FloatingWaste-I](https://github.com/wangruichen01/FloatingWaste-I)
 - [FloW: A Dataset and Benchmark for Floating Waste Detection in Inland Waters](https://github.com/ORCAUBOAT/FloW-Dataset)
 - [PoTATO](https://github.com/luisfelipewb/PoTATO)
+- [Plastic Bottles in Rivers Dataset](https://github.com/m0-n/Plastic-Bottles-Dataset)
 
 ### Video replay and tracking evaluation
 
@@ -155,6 +158,7 @@ See [training restoration instructions](docs/Training_and_Backup_Restore.md) and
 - [Ultralytics Raspberry Pi deployment guide](https://docs.ultralytics.com/guides/raspberry-pi)
 
 Review dataset source permissions and applicable software and model licenses before external distribution or publication.
+
 
 
 

@@ -1,0 +1,61 @@
+{
+  "selected": "v9",
+  "eligible": [
+    "v9"
+  ],
+  "validation": {
+    "yolo11s": {
+      "natural": {
+        "images": 438,
+        "map50": 0.8552031217856328,
+        "map50_95": 0.4295513923275595
+      },
+      "external": {
+        "images": 265,
+        "map50": 0.8679607479240621,
+        "map50_95": 0.45017446912269954
+      },
+      "potato": {
+        "images": 459,
+        "map50": 0.8680621349597605,
+        "map50_95": 0.5472563194480481
+      }
+    },
+    "yolo11m": {
+      "natural": {
+        "images": 438,
+        "map50": 0.8402171412427146,
+        "map50_95": 0.41213547469956147
+      },
+      "external": {
+        "images": 265,
+        "map50": 0.8771378282696142,
+        "map50_95": 0.4478163904565161
+      },
+      "potato": {
+        "images": 459,
+        "map50": 0.8686718967779448,
+        "map50_95": 0.5410949509661755
+      }
+    },
+    "v9": {
+      "natural": {
+        "images": 438,
+        "map50": 0.8368973668728463,
+        "map50_95": 0.43025306734664887
+      },
+      "external": {
+        "images": 265,
+        "map50": 0.8790684023985857,
+        "map50_95": 0.4700187047941305
+      },
+      "potato": {
+        "images": 459,
+        "map50": 0.7967747187902583,
+        "map50_95": 0.48130204611316507
+      }
+    }
+  },
+  "selection_rule": "Highest equally weighted validation mAP50-95, with each domain within one percentage point of V9.",
+  "sha256": "e2c0b23f0fdd0f1d83b9f291f27a808c953693e10cd3540bac5f69a8badf020c"
+}
