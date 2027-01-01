@@ -11,14 +11,14 @@ from hydrobots_autonomy_v5 import TargetLock, Detection, CollectionController, S
 from hydrobots_pi_esp32_bridge import PiCommandBridge, ESP32ReferenceReceiver, encode
 
 
-def run(model_path,output,source=None,camera=False,imgsz=960,limit=100,device='cpu',serial_transport=None,secondary_model_path=None,gap_frames=15):
+def run(model_path,output,source=None,camera=False,imgsz=960,limit=100,device='cpu',serial_transport=None,secondary_model_path=None,gap_frames=15,secondary_imgsz=None,burst_frames=3):
     import cv2
     from ultralytics import YOLO
     if secondary_model_path is None:
         model=YOLO(str(model_path),task='detect')
     else:
         from hydrobots_hybrid import HybridDetector
-        model=HybridDetector(model_path,secondary_model_path,device,imgsz,gap_frames)
+        model=HybridDetector(model_path,secondary_model_path,device,imgsz,gap_frames,secondary_imgsz,burst_frames)
     output.mkdir(parents=True,exist_ok=True)
     tracker=TargetLock()
     controller=CollectionController()
@@ -91,6 +91,7 @@ def run(model_path,output,source=None,camera=False,imgsz=960,limit=100,device='c
                  approximate_fps=1000/statistics.mean(measured),motion_frames=sum(bool(r['left'] or r['right']) for r in records))
     if secondary_model_path is not None:
         summary.update(secondary_model=str(secondary_model_path),gap_frames=gap_frames,
+                       secondary_imgsz=imgsz if secondary_imgsz is None else secondary_imgsz, burst_frames=burst_frames,
                        secondary_inference_frames=sum(r['secondary_called'] for r in records))
     (output/'camera_dryrun_summary.json').write_text(json.dumps(summary,indent=2))
     print(json.dumps(summary),flush=True)
@@ -109,6 +110,8 @@ if __name__=='__main__':
     p.add_argument('--device',default='cpu')
     p.add_argument('--secondary-model',type=Path,help='Optional YOLO11s search-assistance model')
     p.add_argument('--gap-frames',type=int,default=15,help='Minimum frame interval between search bursts')
+    p.add_argument('--secondary-imgsz',type=int,help='Inference size for optional search-assistance model')
+    p.add_argument('--burst-frames',type=int,default=3,help='Maximum consecutive search-assistance frames')
     p.add_argument('--serial-port',help='USB port of flashed disarmed ESP32 bench firmware')
     a=p.parse_args()
     if a.limit<1: p.error('--limit must be positive')
@@ -116,6 +119,6 @@ if __name__=='__main__':
         from hydrobots_serial_bench import SerialBenchTransport, open_serial
         with open_serial(a.serial_port) as serial:
             time.sleep(2)
-            run(a.model,a.output,a.source,a.camera,a.imgsz,a.limit,a.device,SerialBenchTransport(serial),a.secondary_model,a.gap_frames)
+            run(a.model,a.output,a.source,a.camera,a.imgsz,a.limit,a.device,SerialBenchTransport(serial),a.secondary_model,a.gap_frames,a.secondary_imgsz,a.burst_frames)
     else:
-        run(a.model,a.output,a.source,a.camera,a.imgsz,a.limit,a.device,secondary_model_path=a.secondary_model,gap_frames=a.gap_frames)
+        run(a.model,a.output,a.source,a.camera,a.imgsz,a.limit,a.device,secondary_model_path=a.secondary_model,gap_frames=a.gap_frames,secondary_imgsz=a.secondary_imgsz,burst_frames=a.burst_frames)

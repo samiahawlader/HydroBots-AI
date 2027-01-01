@@ -63,18 +63,19 @@ def merge_boxes(primary, secondary):
 
 
 class HybridDetector:
-    def __init__(self, primary_path, secondary_path, device='cpu', imgsz=960, gap_frames=15):
+    def __init__(self, primary_path, secondary_path, device='cpu', imgsz=960, gap_frames=15, secondary_imgsz=None, burst_frames=3):
         from ultralytics import YOLO
         self.primary=YOLO(str(primary_path), task='detect')
         self.secondary=YOLO(str(secondary_path), task='detect')
         self.device=device
         self.imgsz=imgsz
-        self.gate=SearchGate(gap_frames=gap_frames)
+        self.secondary_imgsz=imgsz if secondary_imgsz is None else secondary_imgsz
+        self.gate=SearchGate(gap_frames=gap_frames, burst_frames=burst_frames)
 
     def predict(self, frame, previous):
         primary=predict_boxes(self.primary,frame,self.imgsz,self.device)
         requested=self.gate.request(primary,previous)
         if requested:
-            secondary=predict_boxes(self.secondary,frame,self.imgsz,self.device)
+            secondary=predict_boxes(self.secondary,frame,self.secondary_imgsz,self.device)
             return merge_boxes(primary,secondary), True
         return primary, False
