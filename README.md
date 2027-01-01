@@ -13,6 +13,7 @@ The AI model, controller simulations and software deployment preparation have be
 | NCNN deployment export | 81.16% mAP50, 39.37% mAP50–95 (V9, same test) |
 | V9 disarmed deployment replay | PyTorch and NCNN each decoded 129 frames with zero motion commands |
 | FloW video replay | Both V9 and YOLO11s: 70/70 recordings, 7,704 frames; V9 confirms targets in 66/70 videos at 960 pixels and YOLO11s in 69/70 (70/70 with fallback) |
+| Adaptive V11 full replay | 70/70 recordings, 67 confirmed-target videos, 3,987 confirmed frames; secondary inference on 3.21% of frames |
 | Multi-domain validation | YOLO11n, YOLO11s and YOLO11m compared on 1,162 validation and 1,287 held-out images; V9 remains selected for deployment |
 | PoTATO low-angle freshwater benchmark | 90.01% mAP50, 53.58% mAP50–95 on 978 held-out images (V9) |
 | Controller simulation | 26/26 checks passed |
@@ -27,7 +28,7 @@ The V10 capacity experiment compared larger YOLO11s and YOLO11m models against V
 
 The V11 hybrid uses V9 for continuous detection and invokes YOLO11s selectively during target reacquisition. Across all 70 FloW recordings, the conservative 15-frame policy confirmed targets in 67 recordings and 3,981 frames, using YOLO11s on 6.02% of frames. V9 remains the default until Raspberry Pi timing is verified. See [the hybrid tracking and deployment report](docs/V11_Hybrid_Tracking_Deployment_Report.md).
 
-The adaptive V11 Pi experiment preserves the original hybrid confirmed-frame counts on all ten challenge recordings while reducing secondary calls by 46.7%. MangoLab CPU proxy throughput improved by 13.5% in PyTorch and 12.2% in NCNN. A seven-image labeled Bangladesh screening favored full-resolution search assistance. See [the V11 Pi optimization report](docs/V11_Pi_Optimization_Report.md). The adaptive policy is available for disarmed Pi benchmarking.
+Adaptive V11 is the preferred hybrid for disarmed Raspberry Pi 5 benchmarking. On all 70 FloW recordings (7,704 frames), it confirmed targets in 67 recordings and 3,987 frames, retained every recording confirmed by the original conservative hybrid, and reduced YOLO11s search calls from 464 to 247 (46.8%). MangoLab CPU proxy throughput improved by 13.5% in PyTorch and 12.2% in NCNN. V9 remains the initial integrated-control default until device-specific timing is validated. See [the full adaptive evaluation](docs/FloW70_V11_Adaptive_Report.md) and [the initial Pi optimization report](docs/V11_Pi_Optimization_Report.md).
 
 ## Repository map
 

@@ -1,0 +1,36 @@
+{
+  "video": "Sequence_102.avi",
+  "frames": 48,
+  "expected_frames": 48,
+  "fps": 20.0,
+  "elapsed_seconds": 0.778,
+  "budget15": {
+    "detection_frames": 24,
+    "observed_target_frames": 15,
+    "confirmed_target_frames": 3,
+    "secondary_inference_frames": 8,
+    "longest_observed_run": 6,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "budget8": {
+    "detection_frames": 29,
+    "observed_target_frames": 21,
+    "confirmed_target_frames": 3,
+    "secondary_inference_frames": 17,
+    "longest_observed_run": 6,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "adaptive960": {
+    "detection_frames": 22,
+    "observed_target_frames": 15,
+    "confirmed_target_frames": 3,
+    "secondary_inference_frames": 5,
+    "longest_observed_run": 6,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "source_crc32": "5d92f1fe",
+  "source_bytes": 17120864
+}

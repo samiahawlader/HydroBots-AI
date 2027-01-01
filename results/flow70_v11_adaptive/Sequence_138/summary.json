@@ -1,0 +1,36 @@
+{
+  "video": "Sequence_138.avi",
+  "frames": 77,
+  "expected_frames": 77,
+  "fps": 20.0,
+  "elapsed_seconds": 1.376,
+  "budget15": {
+    "detection_frames": 61,
+    "observed_target_frames": 55,
+    "confirmed_target_frames": 29,
+    "secondary_inference_frames": 9,
+    "longest_observed_run": 23,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "budget8": {
+    "detection_frames": 64,
+    "observed_target_frames": 59,
+    "confirmed_target_frames": 33,
+    "secondary_inference_frames": 14,
+    "longest_observed_run": 30,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "adaptive960": {
+    "detection_frames": 60,
+    "observed_target_frames": 54,
+    "confirmed_target_frames": 29,
+    "secondary_inference_frames": 5,
+    "longest_observed_run": 23,
+    "unique_track_ids": 1,
+    "motion_commands": 0
+  },
+  "source_crc32": "a067a120",
+  "source_bytes": 52824692
+}

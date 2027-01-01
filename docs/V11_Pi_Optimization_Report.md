@@ -21,7 +21,7 @@ Ten native FloW recordings (608 frames) were evaluated in MangoLab, including th
 | Secondary 640, two frames | 7/10 | 188 | 319 | 414 | 44 |
 | Secondary 960, two frames | 7/10 | 188 | 324 | 418 | 44 |
 
-Adaptive 960 preserves the original V11 confirmed-frame count on every clip and reduces secondary calls by 46.7% (60 to 32), from 9.87% to 5.26% of challenge frames. All V9-confirmed clips are retained. Adaptive 640 recovers Sequence_47.avi but loses Sequence_142.avi and one confirmed frame on Sequence_102.avi. Since the subset is intentionally challenging and the recordings lack independent frame-level box and identity labels, these are prediction-continuity metrics. Generalization across the complete 70-video set requires an additional full replay.
+Adaptive 960 preserves the original V11 confirmed-frame count on every clip and reduces secondary calls by 46.7% (60 to 32), from 9.87% to 5.26% of challenge frames. All V9-confirmed clips are retained. Adaptive 640 recovers Sequence_47.avi but loses Sequence_142.avi and one confirmed frame on Sequence_102.avi. Since the subset is intentionally challenging and the recordings lack independent frame-level box and identity labels, these are prediction-continuity metrics. The subsequent [full 70-video adaptive replay](FloW70_V11_Adaptive_Report.md) verifies the selection across all source-matched recordings.
 
 ## Labeled Bangladesh image check
 
