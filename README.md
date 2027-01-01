@@ -25,6 +25,8 @@ V9 combines 85% of V8's fine-tuned model weights with 15% of V4's weights. It wa
 
 The V10 capacity experiment compared larger YOLO11s and YOLO11m models against V9. YOLO11s achieved the highest equal-weight validation mean (47.57% mAP50–95) and improved PoTATO and the regional test. V9 remains selected under the per-domain preservation rule. See [the V10 capacity comparison](docs/YOLO11_Capacity_V10_Report.md).
 
+The V11 hybrid uses V9 for continuous detection and invokes YOLO11s selectively during target reacquisition. Across all 70 FloW recordings, the conservative 15-frame policy confirmed targets in 67 recordings and 3,981 frames, using YOLO11s on 6.02% of frames. V9 remains the default until Raspberry Pi timing is verified. See [the hybrid tracking and deployment report](docs/V11_Hybrid_Tracking_Deployment_Report.md).
+
 ## Repository map
 
 | File or folder | Purpose |
