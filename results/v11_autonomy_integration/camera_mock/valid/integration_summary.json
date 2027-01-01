@@ -1,0 +1,15 @@
+{
+  "source": "Camera Module 3",
+  "frames": 3,
+  "observed_frames": 0,
+  "confirmed_frames": 0,
+  "secondary_calls": 0,
+  "median_processing_ms": 0.34299999999999997,
+  "approximate_fps": 2915.451895043732,
+  "stale_frame_count": 0,
+  "max_frame_age_ms": 1.058,
+  "p95_frame_age_ms": 1.058,
+  "serial_acks": 3,
+  "shutdown_ack": true,
+  "motion_frames": 0
+}

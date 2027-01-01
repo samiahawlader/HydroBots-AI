@@ -2,12 +2,12 @@
 
 ## Scope and hardware readiness
 
-The current software baseline is the selected V9 bottle detector, the v5 target lock and collection controller, and the v6 Pi–ESP32 command and camera bench-test software. The project hardware plan specifies Raspberry Pi 5, Camera Module 3, ESP32, two reversible thrusters and a passive net. Actual ESC pulse measurements, motor orientation, sensor selection, camera height, intake geometry, and battery specifications must be recorded before enabling movement.
+The current software baseline is the selected V9 bottle detector and adaptive V11 search assistance, the v5 target lock and collection controller, and the Pi–ESP32 command protocol. The [integrated V11 disarmed bench](V11_Autonomy_Integration_Report.md) has passed software and simulated serial testing. The project hardware plan specifies Raspberry Pi 5, Camera Module 3, ESP32, two reversible thrusters and a passive net. Actual ESC pulse measurements, motor orientation, sensor selection, camera height, intake geometry, and battery specifications must be recorded before enabling movement.
 
 ## Stage 1 — Disarmed perception bench
 
 1. Install the Raspberry Pi camera and chosen inference backend using their supported software packages.
-2. Run the v6 camera dry-run for at least 100 frames in each backend at 960 pixels. Record median and 95th-percentile frame processing time, confirmed-target continuity and process failures.
+2. Run the integrated V11 camera bench for at least 100 frames in each backend at 960 pixels and compare V9. Record median and 95th-percentile frame age, stale-frame count, confirmed-target continuity and process failures. Run the optional USB bench with the actual disarmed ESP32-S3 and verify neutral acknowledgements.
 3. Repeat on a bottle at several measured distances and locations within the camera view. Keep all motor outputs disconnected and record the capture timestamps, lighting and camera geometry.
 4. Compare backend speed and detection quality on the Pi. Select the backend based on observed performance and the control-system timing budget.
 

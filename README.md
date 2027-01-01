@@ -30,6 +30,8 @@ The V11 hybrid uses V9 for continuous detection and invokes YOLO11s selectively 
 
 Adaptive V11 is the preferred hybrid for disarmed Raspberry Pi 5 benchmarking. On all 70 FloW recordings (7,704 frames), it confirmed targets in 67 recordings and 3,987 frames, retained every recording confirmed by the original conservative hybrid, and reduced YOLO11s search calls from 464 to 247 (46.8%). MangoLab CPU proxy throughput improved by 13.5% in PyTorch and 12.2% in NCNN. V9 remains the initial integrated-control default until device-specific timing is validated. See [the full adaptive evaluation](docs/FloW70_V11_Adaptive_Report.md) and [the initial Pi optimization report](docs/V11_Pi_Optimization_Report.md).
 
+Adaptive V11 is integrated with the target tracker, collection controller and Pi–ESP32 command protocol. MangoLab passed 15 focused integration checks, ten simulated collection/fault scenarios, three mocked camera-adapter checks and 7,109 host-native C++ receiver parity events. All 608 real-video frames received neutral loopback acknowledgements. The integrated Raspberry Pi entry point is `hydrobots_v11_autonomy.py`. See [the autonomy integration and deployment report](docs/V11_Autonomy_Integration_Report.md).
+
 ## Repository map
 
 | File or folder | Purpose |
@@ -38,6 +40,7 @@ Adaptive V11 is the preferred hybrid for disarmed Raspberry Pi 5 benchmarking. O
 | `hydrobots_autonomy_v5.py` | Target lock, reacquisition and collection-controller state machine |
 | `hydrobots_closed_loop_sim.py` | Nine closed-loop simulation scenarios |
 | `hydrobots_pi_camera_dryrun.py` | Recorded-video or Pi camera bench test, always disarmed |
+| `hydrobots_v11_autonomy.py` | Integrated adaptive V11 perception, target lock, controller and disarmed ESP32 bench |
 | `hydrobots_pi_esp32_bridge.py` | Checksummed motor-command protocol and reference receiver |
 | `hydrobots_serial_bench.py` | Real disarmed USB serial acknowledgement test |
 | `hydrobots_tracking_eval.py` | Ground-truth tracking evaluation |
@@ -111,6 +114,18 @@ python hydrobots_pi_camera_dryrun.py --camera --model models/selected_bottle_man
 For a recorded clip on the Pi or PC, replace `--camera` with `--source /path/to/video.avi`. The output directories contain the frame-level CSV and a summary with processing time, target continuity and motion frames. Motion frames must be zero for these bench tests. If NCNN is unavailable, follow the current [Ultralytics Raspberry Pi guide](https://docs.ultralytics.com/guides/raspberry-pi) for your installed OS and keep the PyTorch model as a comparison.
 
 The 960-pixel model is the initial quality-first setting. On MangoLab, 640, 768 and 960 pixels achieved validation mAP50 of 77.72%, 85.47%, and 88.55% respectively. The actual Pi timing can differ from the university CPU. Record the Pi's processing latency and the vision-to-command timing budget before selecting a deployment setting.
+
+### Integrated V11 autonomy bench
+
+Run the adaptive V11 perception-to-command pipeline disarmed. The real camera adapter records capture metadata and frame age. For the optional flashed ESP32-S3 bench connection, use the serial device shown by the Pi.
+
+```bash
+python hydrobots_v11_autonomy.py --camera --device cpu --limit 100 --output runs/v11_autonomy
+ls -l /dev/serial/by-id/
+python hydrobots_v11_autonomy.py --camera --device cpu --serial-port /dev/ttyACM0 --limit 100 --output runs/v11_esp32_disarmed
+```
+
+Substitute the actual serial device. The benchmark logs target tracking, freshness and receiver acknowledgements, and sends a final neutral command. The MangoLab CPU proxy recorded nine stale PyTorch frames and 129 stale NCNN frames out of 129; verify the real Pi timing before enabling physical autonomy. See [the integration report](docs/V11_Autonomy_Integration_Report.md).
 
 ## 3. ESP32-S3 bench, then hardware integration
 

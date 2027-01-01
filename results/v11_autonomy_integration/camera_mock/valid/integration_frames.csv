@@ -1,0 +1,4 @@
+frame,observed,confirmed,track_id,detection_count,secondary_called,frame_age_ms,processing_ms,state,sequence,ttl_ms,receiver_state,left,right,net_window,serial_ack_ms
+0,False,False,,0,0,1.058,0.667,DISARMED,1,150,PHYSICALLY_DISARMED,0,0,0,0.139
+1,False,False,,0,0,1.036,0.401,DISARMED,2,150,PHYSICALLY_DISARMED,0,0,0,0.107
+2,False,False,,0,0,1.026,0.285,DISARMED,3,150,PHYSICALLY_DISARMED,0,0,0,0.053

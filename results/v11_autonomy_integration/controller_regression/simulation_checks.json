@@ -1,0 +1,106 @@
+[
+  {
+    "name": "three-hit acquisition",
+    "passed": true
+  },
+  {
+    "name": "occlusion retains identity but removes control confidence",
+    "passed": true
+  },
+  {
+    "name": "reacquisition retains target identity",
+    "passed": true
+  },
+  {
+    "name": "distant distractor cannot steal lock",
+    "passed": true
+  },
+  {
+    "name": "rightward alignment",
+    "passed": true
+  },
+  {
+    "name": "centered approach",
+    "passed": true
+  },
+  {
+    "name": "lost observation stops propulsion",
+    "passed": true
+  },
+  {
+    "name": "clearance interlock",
+    "passed": true
+  },
+  {
+    "name": "geofence interlock",
+    "passed": true
+  },
+  {
+    "name": "stale sensor interlock",
+    "passed": true
+  },
+  {
+    "name": "unassociated range interlock",
+    "passed": true
+  },
+  {
+    "name": "already-blocked intake is not a collection",
+    "passed": true
+  },
+  {
+    "name": "intake alignment hold",
+    "passed": true
+  },
+  {
+    "name": "intake activation with stopped thrusters",
+    "passed": true
+  },
+  {
+    "name": "single beam transition is insufficient",
+    "passed": true
+  },
+  {
+    "name": "two consecutive confirmed beam samples complete collection",
+    "passed": true
+  },
+  {
+    "name": "completion remains latched",
+    "passed": true
+  },
+  {
+    "name": "emergency overrides completion",
+    "passed": true
+  },
+  {
+    "name": "emergency persists after release",
+    "passed": true
+  },
+  {
+    "name": "cannot reset while armed",
+    "passed": true
+  },
+  {
+    "name": "disarmed explicit reset",
+    "passed": true
+  },
+  {
+    "name": "future sensor packet rejected",
+    "passed": true
+  },
+  {
+    "name": "near approach restarts after reset",
+    "passed": true
+  },
+  {
+    "name": "intake starts",
+    "passed": true
+  },
+  {
+    "name": "stuck intake latches timeout",
+    "passed": true
+  },
+  {
+    "name": "no movement after intake timeout",
+    "passed": true
+  }
+]

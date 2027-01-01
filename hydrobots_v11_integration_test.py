@@ -6,6 +6,8 @@ import json
 import math
 from pathlib import Path
 import random
+import time
+from types import SimpleNamespace
 from unittest.mock import patch
 import zlib
 
@@ -184,9 +186,12 @@ def focused_checks(trace):
 
 class LoopbackPort:
     """Protocol loopback for disarmed serial integration; no physical port."""
+    def __init__(self):
+        self.writes=[]
     def write(self, wire):
         packet=decode(wire)
         assert not (packet.armed or packet.left or packet.right or packet.net_window)
+        self.writes.append(packet)
         self.reply=f'ACK seq={packet.seq} status=PHYSICALLY_DISARMED left=0 right=0 net_window=0\n'.encode()
         return len(wire)
     def flush(self):
@@ -196,14 +201,82 @@ class LoopbackPort:
         return reply
 
 
+def camera_adapter_checks(output):
+    """Exercise capture metadata, release and shutdown without camera hardware."""
+    import cv2  # Load native modules before patching sys.modules.
+    class Request:
+        def __init__(self, metadata):
+            self.metadata=metadata
+            self.released=False
+        def make_array(self, stream):
+            assert stream=='main'
+            return None
+        def get_metadata(self):
+            return self.metadata
+        def release(self):
+            self.released=True
+
+    class Camera:
+        def __init__(self, mode):
+            self.mode=mode
+            self.requests=[]
+            self.stopped=self.closed=False
+        def create_video_configuration(self, **kwargs):
+            assert kwargs['queue'] is False
+            return kwargs
+        def configure(self, configuration):
+            pass
+        def start(self):
+            pass
+        def capture_request(self, flush):
+            assert flush is True
+            now=time.clock_gettime_ns(time.CLOCK_BOOTTIME)
+            metadata={'SensorTimestamp':now,'ExposureTime':1000}
+            if self.mode=='future':
+                metadata['SensorTimestamp']+=10_000_000_000
+            if self.mode=='missing':
+                del metadata['SensorTimestamp']
+            request=Request(metadata)
+            self.requests.append(request)
+            return request
+        def stop(self):
+            self.stopped=True
+        def close(self):
+            self.closed=True
+
+    detector=SimpleNamespace(predict=lambda frame,previous:([],False))
+    checks=[]
+    for mode in ('valid','future','missing'):
+        camera=Camera(mode)
+        port=LoopbackPort()
+        with patch.dict('sys.modules', {'picamera2':SimpleNamespace(Picamera2=lambda:camera)}):
+            try:
+                result=run_bench(detector,output/'camera_mock'/mode,camera=True,limit=3,
+                                 serial_transport=SerialBenchTransport(port))
+            except (RuntimeError,KeyError):
+                assert mode!='valid'
+                assert len(port.writes)==1, 'invalid metadata must send only shutdown neutral'
+            else:
+                assert mode=='valid' and result['frames']==result['serial_acks']==3 and result['shutdown_ack']
+                assert len(port.writes)==4 and result['motion_frames']==0
+            assert camera.stopped and camera.closed and all(request.released for request in camera.requests)
+            checks.append(dict(metadata=mode,passed=True,neutral_packets=len(port.writes)))
+    (output/'camera_adapter_checks.json').write_text(json.dumps(checks,indent=2))
+    print('CAMERA_ADAPTER_CHECKS',len(checks),'passed',flush=True)
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--output',type=Path,required=True)
     parser.add_argument('--models-root',type=Path)
     parser.add_argument('--videos',type=Path,action='append',default=[])
     parser.add_argument('--device',default='0')
+    parser.add_argument('--camera-self-test',action='store_true')
     args=parser.parse_args()
     args.output.mkdir(parents=True,exist_ok=True)
+    if args.camera_self_test:
+        camera_adapter_checks(args.output)
+        return
     scenarios=[(Scenario('centered_stationary',2.4,0.),'COLLECTED'),
                (Scenario('right_offset',2.3,.75),'COLLECTED'),(Scenario('left_offset',2.3,-.70),'COLLECTED'),
                (Scenario('drifting_bottle',2.1,.35,bottle_vx=.009,bottle_vy=-.013,current_y=.007),'COLLECTED'),

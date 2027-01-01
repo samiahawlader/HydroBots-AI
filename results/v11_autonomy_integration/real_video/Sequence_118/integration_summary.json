@@ -1,0 +1,15 @@
+{
+  "source": "/home/aigpu/mangolab-data/runtimes/26c26577febd420e8cdbecb8abe7d19f/home/hydrobots_pi_opt/challenge/Sequence_118.avi",
+  "frames": 104,
+  "observed_frames": 74,
+  "confirmed_frames": 64,
+  "secondary_calls": 1,
+  "median_processing_ms": 14.29,
+  "approximate_fps": 67.40568602954987,
+  "stale_frame_count": 0,
+  "max_frame_age_ms": 81.449,
+  "p95_frame_age_ms": 14.854,
+  "serial_acks": 104,
+  "shutdown_ack": true,
+  "motion_frames": 0
+}

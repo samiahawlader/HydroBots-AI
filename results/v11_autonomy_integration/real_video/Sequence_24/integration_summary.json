@@ -1,0 +1,15 @@
+{
+  "source": "HydroBots/videos/original/Sequence_24.avi",
+  "frames": 37,
+  "observed_frames": 37,
+  "confirmed_frames": 28,
+  "secondary_calls": 0,
+  "median_processing_ms": 14.3895,
+  "approximate_fps": 69.19869829559762,
+  "stale_frame_count": 0,
+  "max_frame_age_ms": 70.367,
+  "p95_frame_age_ms": 15.163,
+  "serial_acks": 37,
+  "shutdown_ack": true,
+  "motion_frames": 0
+}

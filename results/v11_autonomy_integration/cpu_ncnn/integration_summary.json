@@ -1,0 +1,15 @@
+{
+  "source": "HydroBots/videos/original/Sequence_85.avi",
+  "frames": 129,
+  "observed_frames": 0,
+  "confirmed_frames": 0,
+  "secondary_calls": 6,
+  "median_processing_ms": 497.1685,
+  "approximate_fps": 1.8909318207690908,
+  "stale_frame_count": 129,
+  "max_frame_age_ms": 1795.602,
+  "p95_frame_age_ms": 772.22,
+  "serial_acks": 0,
+  "shutdown_ack": false,
+  "motion_frames": 0
+}

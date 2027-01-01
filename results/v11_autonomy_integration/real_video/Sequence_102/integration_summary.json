@@ -1,0 +1,15 @@
+{
+  "source": "HydroBots/videos/original/Sequence_102.avi",
+  "frames": 48,
+  "observed_frames": 15,
+  "confirmed_frames": 3,
+  "secondary_calls": 5,
+  "median_processing_ms": 13.251,
+  "approximate_fps": 55.32080179851457,
+  "stale_frame_count": 1,
+  "max_frame_age_ms": 787.034,
+  "p95_frame_age_ms": 21.525,
+  "serial_acks": 48,
+  "shutdown_ack": true,
+  "motion_frames": 0
+}

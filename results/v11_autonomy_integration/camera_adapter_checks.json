@@ -1,0 +1,17 @@
+[
+  {
+    "metadata": "valid",
+    "passed": true,
+    "neutral_packets": 4
+  },
+  {
+    "metadata": "future",
+    "passed": true,
+    "neutral_packets": 1
+  },
+  {
+    "metadata": "missing",
+    "passed": true,
+    "neutral_packets": 1
+  }
+]
