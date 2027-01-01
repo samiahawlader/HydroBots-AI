@@ -27,6 +27,8 @@ The V10 capacity experiment compared larger YOLO11s and YOLO11m models against V
 
 The V11 hybrid uses V9 for continuous detection and invokes YOLO11s selectively during target reacquisition. Across all 70 FloW recordings, the conservative 15-frame policy confirmed targets in 67 recordings and 3,981 frames, using YOLO11s on 6.02% of frames. V9 remains the default until Raspberry Pi timing is verified. See [the hybrid tracking and deployment report](docs/V11_Hybrid_Tracking_Deployment_Report.md).
 
+The adaptive V11 Pi experiment preserves the original hybrid confirmed-frame counts on all ten challenge recordings while reducing secondary calls by 46.7%. MangoLab CPU proxy throughput improved by 13.5% in PyTorch and 12.2% in NCNN. A seven-image labeled Bangladesh screening favored full-resolution search assistance. See [the V11 Pi optimization report](docs/V11_Pi_Optimization_Report.md). The adaptive policy is available for disarmed Pi benchmarking.
+
 ## Repository map
 
 | File or folder | Purpose |
@@ -97,6 +99,12 @@ For a disarmed comparison with the larger YOLO11s research candidate, run the sa
 ```bash
 python hydrobots_pi_camera_dryrun.py --camera --model models/candidate_bottle_yolo11s_v10.pt --imgsz 960 --device cpu --limit 100 --output runs/pi_yolo11s_pytorch
 python hydrobots_pi_camera_dryrun.py --camera --model models/yolo11s_ncnn_model --imgsz 960 --device cpu --limit 100 --output runs/pi_yolo11s_ncnn
+```
+
+For the adaptive V11 disarmed benchmark, use the full-resolution search with early termination of unsuccessful bursts.
+
+```bash
+python hydrobots_pi_camera_dryrun.py --camera --model models/selected_bottle_mango_v9.pt --secondary-model models/candidate_bottle_yolo11s_v10.pt --imgsz 960 --secondary-imgsz 960 --gap-frames 15 --burst-frames 3 --abort-empty-burst --device cpu --limit 100 --output runs/pi_v11_adaptive
 ```
 
 For a recorded clip on the Pi or PC, replace `--camera` with `--source /path/to/video.avi`. The output directories contain the frame-level CSV and a summary with processing time, target continuity and motion frames. Motion frames must be zero for these bench tests. If NCNN is unavailable, follow the current [Ultralytics Raspberry Pi guide](https://docs.ultralytics.com/guides/raspberry-pi) for your installed OS and keep the PyTorch model as a comparison.

@@ -1,0 +1,19 @@
+{
+  "model": "HydroBots/experiments/potato_v9/selected_bottle_mango_v9.pt",
+  "source": "HydroBots/videos/original/Sequence_85.avi",
+  "device": "cpu",
+  "imgsz": 960,
+  "frames": 129,
+  "observed_frames": 59,
+  "confirmed_frames": 23,
+  "median_processing_ms": 189.23,
+  "p95_processing_ms": 199.814,
+  "serial_acknowledged_frames": 0,
+  "approximate_fps": 6.036735231716781,
+  "motion_frames": 0,
+  "secondary_model": "HydroBots/experiments/capacity_v10/yolo11s_candidate.pt",
+  "gap_frames": 15,
+  "secondary_imgsz": 768,
+  "burst_frames": 1,
+  "secondary_inference_frames": 6
+}

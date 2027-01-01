@@ -1,0 +1,44 @@
+{
+  "video": "Sequence_24.avi",
+  "frames": 37,
+  "source_crc32": "fc1fa19f",
+  "source_bytes": 17140072,
+  "elapsed_seconds": 0.54,
+  "policies": {
+    "abort960": {
+      "detection_frames": 37,
+      "observed_frames": 37,
+      "confirmed_frames": 28,
+      "secondary_calls": 0,
+      "motion_commands": 0
+    },
+    "abort768": {
+      "detection_frames": 37,
+      "observed_frames": 37,
+      "confirmed_frames": 28,
+      "secondary_calls": 0,
+      "motion_commands": 0
+    },
+    "abort640": {
+      "detection_frames": 37,
+      "observed_frames": 37,
+      "confirmed_frames": 28,
+      "secondary_calls": 0,
+      "motion_commands": 0
+    },
+    "two640": {
+      "detection_frames": 37,
+      "observed_frames": 37,
+      "confirmed_frames": 28,
+      "secondary_calls": 0,
+      "motion_commands": 0
+    },
+    "two960": {
+      "detection_frames": 37,
+      "observed_frames": 37,
+      "confirmed_frames": 28,
+      "secondary_calls": 0,
+      "motion_commands": 0
+    }
+  }
+}

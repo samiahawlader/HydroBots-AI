@@ -18,6 +18,9 @@ POLICIES = {'v9': (None, 3), 'v11': (960, 3), 'secondary768': (768, 3),
             'secondary640': (640, 3), 'secondary768_short': (768, 1)}
 
 
+FOLLOWUP_POLICIES = {'abort960': (960, 3), 'abort768': (768, 3), 'abort640': (640, 3), 'two640': (640, 2), 'two960': (960, 2)}
+
+
 def write_json(path, data):
     temp = path.with_suffix('.tmp')
     temp.write_text(json.dumps(data, indent=2))
@@ -62,6 +65,8 @@ def replay(root, out, videos, device):
                 for key, tracker in trackers.items():
                     called = requested.get(key, False)
                     boxes = merge_boxes(first, second[POLICIES[key][0]]) if called else first
+                    if called and key.startswith('abort'):
+                        gates[key].observe_secondary(second[POLICIES[key][0]])
                     target = tracker.update([Detection(*box) for box in boxes], (frame+1)/fps)
                     previous[key] = target
                     records[key].append(dict(frame=frame, detection_count=len(boxes), secondary_called=int(called),
@@ -106,7 +111,7 @@ def benchmark(root, out, backend):
         torch.set_num_threads(2)
         dest = out/key
         result = run(primary, dest, source=source, imgsz=960, limit=129, device='cpu',
-                     secondary_model_path=secondary if size else None, secondary_imgsz=size, burst_frames=burst)
+                     secondary_model_path=secondary if size else None, secondary_imgsz=size, burst_frames=burst, abort_empty_burst=key.startswith('abort'))
         with (dest/'camera_dryrun_frames.csv').open(newline='') as stream:
             rows = list(csv.DictReader(stream))
         assert len(rows) == 129 and result['motion_frames'] == 0 and all(float(row['left']) == float(row['right']) == 0 for row in rows)
@@ -119,13 +124,22 @@ def benchmark(root, out, backend):
 
 
 def main():
+    global POLICIES
     parser = argparse.ArgumentParser()
     parser.add_argument('mode', choices=('replay', 'pytorch', 'ncnn'))
     parser.add_argument('--videos', type=Path)
     parser.add_argument('--device', default='0')
+    parser.add_argument('--followup', action='store_true')
+    parser.add_argument('--policy', action='append', help='Limit benchmark to the specified policies')
     args = parser.parse_args()
+    if args.followup:
+        POLICIES = FOLLOWUP_POLICIES
+    if args.policy:
+        if args.mode == 'replay' or not set(args.policy) <= set(POLICIES):
+            parser.error('--policy is only available for known benchmark policies')
+        POLICIES = {name: POLICIES[name] for name in args.policy}
     root = Path('HydroBots').resolve()
-    out = root/'experiments/v11_pi_optimize'/args.mode
+    out = root/'experiments'/('v11_pi_optimize_followup' if args.followup else 'v11_pi_optimize')/args.mode
     out.mkdir(parents=True, exist_ok=True)
     if args.mode == 'replay':
         replay(root, out, args.videos or root/'videos/original', args.device)

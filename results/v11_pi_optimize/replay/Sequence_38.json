@@ -1,0 +1,44 @@
+{
+  "video": "Sequence_38.avi",
+  "frames": 32,
+  "source_crc32": "e01e4bbc",
+  "source_bytes": 19094954,
+  "elapsed_seconds": 0.53,
+  "policies": {
+    "v9": {
+      "detection_frames": 27,
+      "observed_frames": 19,
+      "confirmed_frames": 11,
+      "secondary_calls": 0,
+      "motion_commands": 0
+    },
+    "v11": {
+      "detection_frames": 27,
+      "observed_frames": 20,
+      "confirmed_frames": 11,
+      "secondary_calls": 1,
+      "motion_commands": 0
+    },
+    "secondary768": {
+      "detection_frames": 27,
+      "observed_frames": 20,
+      "confirmed_frames": 11,
+      "secondary_calls": 1,
+      "motion_commands": 0
+    },
+    "secondary640": {
+      "detection_frames": 27,
+      "observed_frames": 20,
+      "confirmed_frames": 11,
+      "secondary_calls": 1,
+      "motion_commands": 0
+    },
+    "secondary768_short": {
+      "detection_frames": 27,
+      "observed_frames": 20,
+      "confirmed_frames": 11,
+      "secondary_calls": 1,
+      "motion_commands": 0
+    }
+  }
+}

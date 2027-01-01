@@ -1,0 +1,44 @@
+{
+  "video": "Sequence_47.avi",
+  "frames": 74,
+  "source_crc32": "ffd96b82",
+  "source_bytes": 43220422,
+  "elapsed_seconds": 1.31,
+  "policies": {
+    "abort960": {
+      "detection_frames": 27,
+      "observed_frames": 9,
+      "confirmed_frames": 0,
+      "secondary_calls": 8,
+      "motion_commands": 0
+    },
+    "abort768": {
+      "detection_frames": 26,
+      "observed_frames": 9,
+      "confirmed_frames": 0,
+      "secondary_calls": 7,
+      "motion_commands": 0
+    },
+    "abort640": {
+      "detection_frames": 26,
+      "observed_frames": 9,
+      "confirmed_frames": 1,
+      "secondary_calls": 7,
+      "motion_commands": 0
+    },
+    "two640": {
+      "detection_frames": 26,
+      "observed_frames": 10,
+      "confirmed_frames": 0,
+      "secondary_calls": 10,
+      "motion_commands": 0
+    },
+    "two960": {
+      "detection_frames": 27,
+      "observed_frames": 11,
+      "confirmed_frames": 0,
+      "secondary_calls": 10,
+      "motion_commands": 0
+    }
+  }
+}

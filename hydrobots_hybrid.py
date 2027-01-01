@@ -20,6 +20,10 @@ class SearchGate:
         if not 1 <= self.burst_frames <= self.gap_frames:
             raise ValueError('The burst must fit within its frame budget')
 
+    def observe_secondary(self, secondary):
+        if not any(box[4] >= self.weak_threshold for box in secondary):
+            self.remaining = 0
+
     def request(self, primary, previous):
         self.frame_index += 1
         if any(box[4] >= self.weak_threshold for box in primary):
@@ -63,7 +67,7 @@ def merge_boxes(primary, secondary):
 
 
 class HybridDetector:
-    def __init__(self, primary_path, secondary_path, device='cpu', imgsz=960, gap_frames=15, secondary_imgsz=None, burst_frames=3):
+    def __init__(self, primary_path, secondary_path, device='cpu', imgsz=960, gap_frames=15, secondary_imgsz=None, burst_frames=3, abort_empty_burst=False):
         from ultralytics import YOLO
         self.primary=YOLO(str(primary_path), task='detect')
         self.secondary=YOLO(str(secondary_path), task='detect')
@@ -71,11 +75,14 @@ class HybridDetector:
         self.imgsz=imgsz
         self.secondary_imgsz=imgsz if secondary_imgsz is None else secondary_imgsz
         self.gate=SearchGate(gap_frames=gap_frames, burst_frames=burst_frames)
+        self.abort_empty_burst=abort_empty_burst
 
     def predict(self, frame, previous):
         primary=predict_boxes(self.primary,frame,self.imgsz,self.device)
         requested=self.gate.request(primary,previous)
         if requested:
             secondary=predict_boxes(self.secondary,frame,self.secondary_imgsz,self.device)
+            if self.abort_empty_burst:
+                self.gate.observe_secondary(secondary)
             return merge_boxes(primary,secondary), True
         return primary, False

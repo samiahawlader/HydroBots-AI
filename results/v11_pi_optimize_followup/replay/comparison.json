@@ -1,0 +1,512 @@
+{
+  "policies": {
+    "abort960": [
+      960,
+      3
+    ],
+    "abort768": [
+      768,
+      3
+    ],
+    "abort640": [
+      640,
+      3
+    ],
+    "two640": [
+      640,
+      2
+    ],
+    "two960": [
+      960,
+      2
+    ]
+  },
+  "totals": {
+    "videos": 10,
+    "frames": 608,
+    "policies": {
+      "abort960": {
+        "detection_frames": 417,
+        "observed_frames": 323,
+        "confirmed_frames": 190,
+        "secondary_calls": 32,
+        "motion_commands": 0,
+        "confirmed_videos": 8
+      },
+      "abort768": {
+        "detection_frames": 416,
+        "observed_frames": 320,
+        "confirmed_frames": 188,
+        "secondary_calls": 29,
+        "motion_commands": 0,
+        "confirmed_videos": 7
+      },
+      "abort640": {
+        "detection_frames": 411,
+        "observed_frames": 318,
+        "confirmed_frames": 189,
+        "secondary_calls": 26,
+        "motion_commands": 0,
+        "confirmed_videos": 8
+      },
+      "two640": {
+        "detection_frames": 414,
+        "observed_frames": 319,
+        "confirmed_frames": 188,
+        "secondary_calls": 44,
+        "motion_commands": 0,
+        "confirmed_videos": 7
+      },
+      "two960": {
+        "detection_frames": 418,
+        "observed_frames": 324,
+        "confirmed_frames": 188,
+        "secondary_calls": 44,
+        "motion_commands": 0,
+        "confirmed_videos": 7
+      }
+    }
+  },
+  "clips": [
+    {
+      "video": "Sequence_102.avi",
+      "frames": 48,
+      "source_crc32": "5d92f1fe",
+      "source_bytes": 17120864,
+      "elapsed_seconds": 1.83,
+      "policies": {
+        "abort960": {
+          "detection_frames": 22,
+          "observed_frames": 15,
+          "confirmed_frames": 3,
+          "secondary_calls": 5,
+          "motion_commands": 0
+        },
+        "abort768": {
+          "detection_frames": 23,
+          "observed_frames": 12,
+          "confirmed_frames": 2,
+          "secondary_calls": 6,
+          "motion_commands": 0
+        },
+        "abort640": {
+          "detection_frames": 20,
+          "observed_frames": 13,
+          "confirmed_frames": 2,
+          "secondary_calls": 3,
+          "motion_commands": 0
+        },
+        "two640": {
+          "detection_frames": 22,
+          "observed_frames": 13,
+          "confirmed_frames": 2,
+          "secondary_calls": 6,
+          "motion_commands": 0
+        },
+        "two960": {
+          "detection_frames": 23,
+          "observed_frames": 15,
+          "confirmed_frames": 2,
+          "secondary_calls": 6,
+          "motion_commands": 0
+        }
+      }
+    },
+    {
+      "video": "Sequence_110.avi",
+      "frames": 48,
+      "source_crc32": "21c9aa15",
+      "source_bytes": 18228872,
+      "elapsed_seconds": 1.85,
+      "policies": {
+        "abort960": {
+          "detection_frames": 11,
+          "observed_frames": 10,
+          "confirmed_frames": 0,
+          "secondary_calls": 4,
+          "motion_commands": 0
+        },
+        "abort768": {
+          "detection_frames": 11,
+          "observed_frames": 10,
+          "confirmed_frames": 0,
+          "secondary_calls": 4,
+          "motion_commands": 0
+        },
+        "abort640": {
+          "detection_frames": 11,
+          "observed_frames": 10,
+          "confirmed_frames": 0,
+          "secondary_calls": 4,
+          "motion_commands": 0
+        },
+        "two640": {
+          "detection_frames": 11,
+          "observed_frames": 10,
+          "confirmed_frames": 0,
+          "secondary_calls": 8,
+          "motion_commands": 0
+        },
+        "two960": {
+          "detection_frames": 11,
+          "observed_frames": 10,
+          "confirmed_frames": 0,
+          "secondary_calls": 8,
+          "motion_commands": 0
+        }
+      }
+    },
+    {
+      "video": "Sequence_118.avi",
+      "frames": 104,
+      "source_crc32": "d8f3a81c",
+      "source_bytes": 43942930,
+      "elapsed_seconds": 1.51,
+      "policies": {
+        "abort960": {
+          "detection_frames": 95,
+          "observed_frames": 88,
+          "confirmed_frames": 76,
+          "secondary_calls": 1,
+          "motion_commands": 0
+        },
+        "abort768": {
+          "detection_frames": 95,
+          "observed_frames": 89,
+          "confirmed_frames": 76,
+          "secondary_calls": 1,
+          "motion_commands": 0
+        },
+        "abort640": {
+          "detection_frames": 95,
+          "observed_frames": 88,
+          "confirmed_frames": 76,
+          "secondary_calls": 1,
+          "motion_commands": 0
+        },
+        "two640": {
+          "detection_frames": 95,
+          "observed_frames": 88,
+          "confirmed_frames": 76,
+          "secondary_calls": 2,
+          "motion_commands": 0
+        },
+        "two960": {
+          "detection_frames": 95,
+          "observed_frames": 88,
+          "confirmed_frames": 76,
+          "secondary_calls": 2,
+          "motion_commands": 0
+        }
+      }
+    },
+    {
+      "video": "Sequence_125.avi",
+      "frames": 51,
+      "source_crc32": "8a5eb0bc",
+      "source_bytes": 19403644,
+      "elapsed_seconds": 0.71,
+      "policies": {
+        "abort960": {
+          "detection_frames": 51,
+          "observed_frames": 37,
+          "confirmed_frames": 18,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        },
+        "abort768": {
+          "detection_frames": 51,
+          "observed_frames": 37,
+          "confirmed_frames": 18,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        },
+        "abort640": {
+          "detection_frames": 51,
+          "observed_frames": 37,
+          "confirmed_frames": 18,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        },
+        "two640": {
+          "detection_frames": 51,
+          "observed_frames": 37,
+          "confirmed_frames": 18,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        },
+        "two960": {
+          "detection_frames": 51,
+          "observed_frames": 37,
+          "confirmed_frames": 18,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        }
+      }
+    },
+    {
+      "video": "Sequence_142.avi",
+      "frames": 45,
+      "source_crc32": "c39b97a9",
+      "source_bytes": 33095428,
+      "elapsed_seconds": 0.87,
+      "policies": {
+        "abort960": {
+          "detection_frames": 23,
+          "observed_frames": 10,
+          "confirmed_frames": 1,
+          "secondary_calls": 5,
+          "motion_commands": 0
+        },
+        "abort768": {
+          "detection_frames": 22,
+          "observed_frames": 9,
+          "confirmed_frames": 0,
+          "secondary_calls": 4,
+          "motion_commands": 0
+        },
+        "abort640": {
+          "detection_frames": 21,
+          "observed_frames": 8,
+          "confirmed_frames": 0,
+          "secondary_calls": 4,
+          "motion_commands": 0
+        },
+        "two640": {
+          "detection_frames": 21,
+          "observed_frames": 8,
+          "confirmed_frames": 0,
+          "secondary_calls": 6,
+          "motion_commands": 0
+        },
+        "two960": {
+          "detection_frames": 22,
+          "observed_frames": 9,
+          "confirmed_frames": 0,
+          "secondary_calls": 6,
+          "motion_commands": 0
+        }
+      }
+    },
+    {
+      "video": "Sequence_24.avi",
+      "frames": 37,
+      "source_crc32": "fc1fa19f",
+      "source_bytes": 17140072,
+      "elapsed_seconds": 0.54,
+      "policies": {
+        "abort960": {
+          "detection_frames": 37,
+          "observed_frames": 37,
+          "confirmed_frames": 28,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        },
+        "abort768": {
+          "detection_frames": 37,
+          "observed_frames": 37,
+          "confirmed_frames": 28,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        },
+        "abort640": {
+          "detection_frames": 37,
+          "observed_frames": 37,
+          "confirmed_frames": 28,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        },
+        "two640": {
+          "detection_frames": 37,
+          "observed_frames": 37,
+          "confirmed_frames": 28,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        },
+        "two960": {
+          "detection_frames": 37,
+          "observed_frames": 37,
+          "confirmed_frames": 28,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        }
+      }
+    },
+    {
+      "video": "Sequence_3.avi",
+      "frames": 40,
+      "source_crc32": "0195b8f8",
+      "source_bytes": 18722670,
+      "elapsed_seconds": 0.58,
+      "policies": {
+        "abort960": {
+          "detection_frames": 40,
+          "observed_frames": 38,
+          "confirmed_frames": 30,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        },
+        "abort768": {
+          "detection_frames": 40,
+          "observed_frames": 38,
+          "confirmed_frames": 30,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        },
+        "abort640": {
+          "detection_frames": 40,
+          "observed_frames": 38,
+          "confirmed_frames": 30,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        },
+        "two640": {
+          "detection_frames": 40,
+          "observed_frames": 38,
+          "confirmed_frames": 30,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        },
+        "two960": {
+          "detection_frames": 40,
+          "observed_frames": 38,
+          "confirmed_frames": 30,
+          "secondary_calls": 0,
+          "motion_commands": 0
+        }
+      }
+    },
+    {
+      "video": "Sequence_38.avi",
+      "frames": 32,
+      "source_crc32": "e01e4bbc",
+      "source_bytes": 19094954,
+      "elapsed_seconds": 0.52,
+      "policies": {
+        "abort960": {
+          "detection_frames": 27,
+          "observed_frames": 20,
+          "confirmed_frames": 11,
+          "secondary_calls": 1,
+          "motion_commands": 0
+        },
+        "abort768": {
+          "detection_frames": 27,
+          "observed_frames": 20,
+          "confirmed_frames": 11,
+          "secondary_calls": 1,
+          "motion_commands": 0
+        },
+        "abort640": {
+          "detection_frames": 27,
+          "observed_frames": 20,
+          "confirmed_frames": 11,
+          "secondary_calls": 1,
+          "motion_commands": 0
+        },
+        "two640": {
+          "detection_frames": 27,
+          "observed_frames": 20,
+          "confirmed_frames": 11,
+          "secondary_calls": 1,
+          "motion_commands": 0
+        },
+        "two960": {
+          "detection_frames": 27,
+          "observed_frames": 20,
+          "confirmed_frames": 11,
+          "secondary_calls": 1,
+          "motion_commands": 0
+        }
+      }
+    },
+    {
+      "video": "Sequence_47.avi",
+      "frames": 74,
+      "source_crc32": "ffd96b82",
+      "source_bytes": 43220422,
+      "elapsed_seconds": 1.31,
+      "policies": {
+        "abort960": {
+          "detection_frames": 27,
+          "observed_frames": 9,
+          "confirmed_frames": 0,
+          "secondary_calls": 8,
+          "motion_commands": 0
+        },
+        "abort768": {
+          "detection_frames": 26,
+          "observed_frames": 9,
+          "confirmed_frames": 0,
+          "secondary_calls": 7,
+          "motion_commands": 0
+        },
+        "abort640": {
+          "detection_frames": 26,
+          "observed_frames": 9,
+          "confirmed_frames": 1,
+          "secondary_calls": 7,
+          "motion_commands": 0
+        },
+        "two640": {
+          "detection_frames": 26,
+          "observed_frames": 10,
+          "confirmed_frames": 0,
+          "secondary_calls": 10,
+          "motion_commands": 0
+        },
+        "two960": {
+          "detection_frames": 27,
+          "observed_frames": 11,
+          "confirmed_frames": 0,
+          "secondary_calls": 10,
+          "motion_commands": 0
+        }
+      }
+    },
+    {
+      "video": "Sequence_85.avi",
+      "frames": 129,
+      "source_crc32": "8d303da2",
+      "source_bytes": 65810058,
+      "elapsed_seconds": 2.07,
+      "policies": {
+        "abort960": {
+          "detection_frames": 84,
+          "observed_frames": 59,
+          "confirmed_frames": 23,
+          "secondary_calls": 8,
+          "motion_commands": 0
+        },
+        "abort768": {
+          "detection_frames": 84,
+          "observed_frames": 59,
+          "confirmed_frames": 23,
+          "secondary_calls": 6,
+          "motion_commands": 0
+        },
+        "abort640": {
+          "detection_frames": 83,
+          "observed_frames": 58,
+          "confirmed_frames": 23,
+          "secondary_calls": 6,
+          "motion_commands": 0
+        },
+        "two640": {
+          "detection_frames": 84,
+          "observed_frames": 58,
+          "confirmed_frames": 23,
+          "secondary_calls": 11,
+          "motion_commands": 0
+        },
+        "two960": {
+          "detection_frames": 85,
+          "observed_frames": 59,
+          "confirmed_frames": 23,
+          "secondary_calls": 11,
+          "motion_commands": 0
+        }
+      }
+    }
+  ]
+}

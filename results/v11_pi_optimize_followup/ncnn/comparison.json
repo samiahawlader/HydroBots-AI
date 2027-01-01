@@ -1,0 +1,50 @@
+{
+  "machine": "x86_64",
+  "source_sha256": "0fdc8e9222776bc164d22deaf8618d128bb0c02d394673578c17cca8ff94ee08",
+  "cpu_affinity": 32,
+  "backend": "ncnn",
+  "models": {
+    "abort960": {
+      "model": "HydroBots/experiments/potato_v9/selected_bottle_mango_v9_ncnn_model",
+      "source": "HydroBots/videos/original/Sequence_85.avi",
+      "device": "cpu",
+      "imgsz": 960,
+      "frames": 129,
+      "observed_frames": 59,
+      "confirmed_frames": 26,
+      "median_processing_ms": 410.8995,
+      "p95_processing_ms": 499.287,
+      "serial_acknowledged_frames": 0,
+      "approximate_fps": 2.0871586698622586,
+      "motion_frames": 0,
+      "secondary_model": "HydroBots/experiments/flow70_v10s/deployment/yolo11s_ncnn_model",
+      "gap_frames": 15,
+      "secondary_imgsz": 960,
+      "burst_frames": 3,
+      "abort_empty_burst": true,
+      "secondary_inference_frames": 6,
+      "torch_threads": 8
+    },
+    "abort640": {
+      "model": "HydroBots/experiments/potato_v9/selected_bottle_mango_v9_ncnn_model",
+      "source": "HydroBots/videos/original/Sequence_85.avi",
+      "device": "cpu",
+      "imgsz": 960,
+      "frames": 129,
+      "observed_frames": 59,
+      "confirmed_frames": 26,
+      "median_processing_ms": 408.74199999999996,
+      "p95_processing_ms": 499.351,
+      "serial_acknowledged_frames": 0,
+      "approximate_fps": 2.1118916145545037,
+      "motion_frames": 0,
+      "secondary_model": "HydroBots/experiments/flow70_v10s/deployment/yolo11s_ncnn_model",
+      "gap_frames": 15,
+      "secondary_imgsz": 640,
+      "burst_frames": 3,
+      "abort_empty_burst": true,
+      "secondary_inference_frames": 6,
+      "torch_threads": 8
+    }
+  }
+}
